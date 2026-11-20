@@ -13,6 +13,7 @@ from cogs.download_cog import (
     map_download_error,
     _cookies_file,
     _format_range,
+    _is_allowed_download_target,
     _is_douyin_url,
     _is_spotify_url,
     _parse_clip_args,
@@ -245,3 +246,25 @@ class TestErrorMapping:
         msg = map_download_error(RuntimeError("SECRET_URL https://weird.example/xyz"))
         assert "weird.example" not in msg
         assert len(msg) > 0
+
+
+class TestDownloadTargetGuard:
+    """Users must not make the bot fetch private or host-local addresses."""
+
+    @pytest.mark.parametrize("url", [
+        "http://127.0.0.1:8080/x",
+        "http://localhost/admin",
+        "http://10.0.0.5/video.mp4",
+        "http://192.168.1.10/",
+        "http://169.254.169.254/latest/meta-data",
+        "file:///etc/passwd",
+        "ftp://example.com/a.mp4",
+    ])
+    def test_blocks_private_and_non_web_links(self, url):
+        assert _is_allowed_download_target(url) is False
+
+    def test_allows_public_https_and_spotify_search(self):
+        with patch("cogs.download_cog.socket.getaddrinfo",
+                   return_value=[(2, 1, 6, "", ("93.184.216.34", 0))]):
+            assert _is_allowed_download_target("https://example.com/video") is True
+        assert _is_allowed_download_target("ytsearch1:artist song") is True

@@ -17,8 +17,10 @@ sent.
 from __future__ import annotations
 
 import asyncio
+import ipaddress
 import os
 import re
+import socket
 import shutil
 import subprocess
 import sys
@@ -202,6 +204,28 @@ _NETWORK_KEYWORDS = (
 
 
 
+
+
+def _is_allowed_download_target(url: str) -> bool:
+    """Only public http(s) links, or the ytsearch query Spotify tracks are turned into.
+
+    Blocks private, loopback and link-local addresses so users can't make the bot
+    fetch services on the host's own network.
+    """
+    if url.startswith("ytsearch1:"):
+        return True
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme not in ("http", "https") or not parsed.hostname:
+        return False
+    try:
+        addresses = socket.getaddrinfo(parsed.hostname, None)
+    except socket.gaierror:
+        return False
+    for *_, sockaddr in addresses:
+        ip = ipaddress.ip_address(sockaddr[0].split("%")[0])
+        if ip.is_private or ip.is_loopback or ip.is_link_local or ip.is_reserved or ip.is_multicast or ip.is_unspecified:
+            return False
+    return True
 
 
 class DownloadError(Exception):
@@ -1178,6 +1202,8 @@ class DownloadCog(commands.Cog):
 
         if _is_douyin_url(url):
             raise DownloadError(_DOUYIN_UNSUPPORTED_MESSAGE)
+        if not _is_allowed_download_target(url):
+            raise DownloadError("That link isn't a public web address, so I can't download it.")
         tiktok_message = _tiktok_unsupported_message(url)
         if tiktok_message is not None:
             raise DownloadError(tiktok_message)
