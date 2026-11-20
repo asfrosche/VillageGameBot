@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from config import OWNER_ID_BIDET
 import re
 import sqlite3
 from contextlib import contextmanager
@@ -17,7 +18,7 @@ from utils.paths import DB_DIR
 
 DB_PATH = os.path.join(DB_DIR, "calendario_it.db")
 VIEW_TIMEOUT = 86400          # 10 minuti
-GLOBAL_ADMINS: list[int] = [450772749829537793]
+GLOBAL_ADMINS: list[int] = [OWNER_ID_BIDET]
 
 BRAND_COLOUR = discord.Colour(0xFF3FB9)
 

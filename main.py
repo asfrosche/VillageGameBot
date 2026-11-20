@@ -13,15 +13,10 @@ from cogs.data_utils import (
     base_variables,
     delete_guild_data,
     delete_guild_deadlist,
-    delete_guild_invites,
-    init_deadlist_db,
-    init_invites_db,
     load_guild_data,
-    load_invites,
     save_guild_data,
-    save_invites,
 )
-from utils.bot_db import delete_target_channel
+from utils.bot_db import delete_guild_invites, delete_target_channel, load_invites, save_invites
 from cogs.game_manager import GameManager
 from cogs.game_manager_en import GameManagerEn
 from cogs.game_manager_it import GameManagerIt
@@ -49,7 +44,7 @@ from cogs.status_panel_cog import StatusPanel
 from cogs.sticky_cog import StickyCog
 from cogs.pins_cog import PinsCog
 from cogs.voting_cog import Voting
-from config import PREFIX, TOKEN
+from config import OWNER_ID_BIDET, PREFIX, TOKEN
 from utils.embeds import error_embed, info_embed, plain_embed
 from utils.discord_safe import install_embed_guard, user_facing_message
 
@@ -59,6 +54,7 @@ from cogs.item_drop_cog import ItemDrop
 from cogs.channel_cog import ChannelMap
 from cogs.surveillance_cog import Surveillance
 from cogs.download_cog import DownloadCog
+from cogs.games_cog import GamesCog
 import sys as _sys
 _main_dir = os.path.dirname(os.path.abspath(__file__))
 if _main_dir not in _sys.path:
@@ -94,9 +90,6 @@ if DASHBOARD_PASSWORD and not os.getenv("ANALYTICS_DASHBOARD_PASSWORD"):
     _analytics_config.dashboard_password = DASHBOARD_PASSWORD
 _analytics_service = init_analytics(_analytics_config)
 
-# Initialize databases on startup
-init_invites_db()
-init_deadlist_db()
 
 # Report missing optional runtime dependencies (yt-dlp, ffmpeg) at boot so the
 # host admin sees them in the console without every .dl failing mysteriously.
@@ -165,7 +158,7 @@ async def on_ready():
 # ── Event: on_guild_join ─────────────────────────────────────────────────────
 @bot.event
 async def on_guild_join(guild):
-    bidet = bot.get_user(450772749829537793)
+    bidet = bot.get_user(OWNER_ID_BIDET)
     if bidet:
         await bidet.send(f"Bot joined a new server: {guild.name}")
     welcome_channel = guild.system_channel
@@ -206,7 +199,7 @@ async def on_guild_join(guild):
 # ── Event: on_guild_remove ───────────────────────────────────────────────────
 @bot.event
 async def on_guild_remove(guild):
-    bidet = bot.get_user(450772749829537793)
+    bidet = bot.get_user(OWNER_ID_BIDET)
     if bidet:
         await bidet.send(f"Bot left a server: {guild.name}")
 
@@ -702,6 +695,7 @@ async def startcog():
     await bot.add_cog(Presets(bot))
     await bot.add_cog(Voting(bot))
     await bot.add_cog(Nominations(bot))
+    await bot.add_cog(GamesCog(bot))
     await bot.add_cog(Utility(bot))
     await bot.add_cog(Other(bot))
     await bot.add_cog(RolePackageCog(bot))

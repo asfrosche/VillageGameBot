@@ -1,3 +1,4 @@
+from config import OWNER_ID_BIDET
 import os
 import re
 import html
@@ -8,7 +9,6 @@ from utils.discord_safe import category_family, chunk_fields
 import discord
 import aiohttp
 import asyncio
-import datetime
 from datetime import datetime
 from discord.ext import commands
 from discord import AllowedMentions
@@ -382,6 +382,7 @@ COMMAND_INDEX = [
     (".autopincorpse", "Auto pin corpse messages in houses", "Setup", ["corpse", "pin", "toggle", "dead"]),
     (".settime <event>", "Set daily game time via dropdowns (dayend/lynchend/presetend)", "Setup", ["time", "daily", "schedule", "set"]),
     (".times", "Show configured daily game times", "Setup", ["time", "daily", "schedule", "next"]),
+    (".lynchend on|off", "Turn Lynch End (closing vote and leader channels at the lynchend time) on or off for this server (admin)", "Setup", ["lynch", "end", "close", "vote", "toggle", "admin"]),
     (".move <#|name>", "Move to a house. Players send a request that Overseers approve; admins act directly", "Moving", ["move", "house", "relocate", "request"]),
     (".renmove #House", "Move to renamed house", "Moving", ["move", "renamed", "house"]),
     (".add <#>", "Add player to house (keeps current)", "Moving", ["add", "house", "join"]),
@@ -737,6 +738,12 @@ COMMAND_INDEX = [
     (".senet forfeit / abbandona", "Forfeit the Senet game", "Games", ["senet", "forfeit", "quit"]),
     (".senet rules / regole", "Show the Senet rules", "Games", ["senet", "rules", "regole"]),
     (".soldiers", "Soldiers strategy game — use `.soldiers help` for subcommands", "Games", ["soldiers", "strategy", "game"]),
+    (".geoquiz /.geo [category] [rounds] [lang]", "Geography quiz: type your answer in chat (flags, capitals, countries, continents)", "Games", ["geo", "geography", "quiz", "flags", "capitals", "countries", "continents"]),
+    (".higherlower /.hilo [population|area]", "Higher or lower: is the next country's population/area higher or lower?", "Games", ["geo", "geography", "higher", "lower", "population", "area"]),
+    ("/geodaily", "Today's shared geography puzzle (scored, answers hidden)", "Games", ["geo", "geography", "daily", "puzzle", "wordle", "hidden"]),
+    ("/geoquiz", "Personal geography practice, answers hidden (private)", "Games", ["geo", "geography", "quiz", "practice", "private"]),
+    ("/geoleaderboard", "Public geography leaderboard for this server", "Games", ["geo", "geography", "leaderboard", "score"]),
+    ("/flagpie", "Name the country from its flag colour pie chart (private)", "Games", ["geo", "geography", "flag", "pie", "colour", "private"]),
     (".birthdays", "List all registered birthdays", "Birthdays", ["birthday", "list", "all"]),
     (".nextbirthdays", "Upcoming birthdays", "Birthdays", ["birthday", "upcoming", "next"]),
     (".helpbday", "Birthday help", "Birthdays", ["birthday", "help"]),
@@ -1843,7 +1850,7 @@ class Other(commands.Cog):
         display_time = " ".join(time_parts)
         await ctx.send(f"⏳ Timer set for {display_time}!")
         await asyncio.sleep(total_seconds)
-        message = f"⏰ Time's up!"
+        message = "⏰ Time's up!"
         if tag == "tag":
             message += f" {ctx.author.mention}"
         await channel.send(message)
@@ -2727,7 +2734,7 @@ class Other(commands.Cog):
     @commands.command()
     async def goat(self, ctx):
         """🐐"""
-        if ctx.author.id == 388776401668538368 or ctx.author.id == 450772749829537793:
+        if ctx.author.id == 388776401668538368 or ctx.author.id == OWNER_ID_BIDET:
             message = await ctx.send('# 🚨 ATTENTION EVERYONE 🚨\nPlease pause your regularly scheduled mediocrity.\nWe’re here to honor the one they tried to contain—but never could.\n\n💥🔥 THE UNDISPUTED LEGEND 🔥💥\n🎖️ MVP of MVPs\n🏆 Winner of Winners\n📜 So decorated, the awards had to be printed in landscape mode\n🥇 Made Heartside rewrite its policy to fit all his wins\n👑 The reason "balance" nerfs exist\n\n# GALAMT — THE ABSOLUTE GOAT\n\nToo powerful to play as a contestant—now only allowed as a sponsor. Because Some OS dont Like him \nWhy? Because every time he plays, the game breaks.\nOverseers are forced to nerf him constantly, or the meta collapses.\n\nHe won 2 times as the evil team with just a 1% chance of victory.\nStatistically impossible.\nGalamt just called it "a Tuesday."\n\n🕯️ Founder of ECG – Evil Cult Graveyard\nIt started as a meme cult during a social deduction match…\nAnd somehow, it’s still active.\nHe didn’t plan to make history—history followed him.\n\nThat look?\n✔️ “I didn’t ask for this power.”\n✔️ “I logged in for fun and broke the leaderboard.”\n✔️ “This isn’t a bug. It’s legacy.”\n\n**#Galamt**\n**#ECG**\n**#TooPowerful**\n**#SponsorOnly**\n**#LionOfTheMeta**')
             await message.delete(delay=60)
 
@@ -2762,7 +2769,7 @@ class Other(commands.Cog):
         embed.add_field(name="🎮 - Dashboard & Info", value="17 Commands\n`.help2 dashboard`", inline=True)
         embed.add_field(name="🎲 - Game Manager", value="4 Commands\n`.help2 gamemanager`", inline=True)
         embed.add_field(name="📚 - Library & Stats", value="21 Commands\n`.help2 library`", inline=True)
-        embed.add_field(name="⚔️ - Games (Aux, Senet, Soldiers)", value="19 Commands\n`.help2 games`", inline=True)
+        embed.add_field(name="⚔️ - Games (Aux, Senet, Soldiers, Geography)", value="29 Commands\n`.help2 games`", inline=True)
         embed.add_field(name="🔨 - Blind Auction", value="8 Commands\n`.help2 auction`", inline=True)
         embed.add_field(name="🎂 - Birthdays", value="6 Commands\n`.help2 birthdays`", inline=True)
         embed.add_field(name="📅 - Calendar & Intro", value="4 Commands\n`.help2 calendar`", inline=True)
@@ -2882,7 +2889,7 @@ class Other(commands.Cog):
                     discord.SelectOption(label="🎮 - Dashboard & Info", value="dashboard", description="Get all 'Dashboard & OS Info' commands"),
                     discord.SelectOption(label="🎲 - Game Manager", value="gamemanager", description="Get all 'Game Manager' commands"),
                     discord.SelectOption(label="📚 - Library & Stats", value="library", description="Get all 'Library & Stats' commands"),
-                    discord.SelectOption(label="⚔️ - Games (Aux, Senet, Soldiers)", value="games", description="Get all 'Games' commands"),
+                    discord.SelectOption(label="⚔️ - Games (Aux, Senet, Soldiers, Geography)", value="games", description="Get all 'Games' commands"),
                     discord.SelectOption(label="🔨 - Blind Auction", value="auction", description="Get all 'Blind Auction' commands"),
                     discord.SelectOption(label="🎂 - Birthdays", value="birthdays", description="Get all 'Birthday' commands"),
                     discord.SelectOption(label="📅 - Calendar & Intro", value="calendar", description="Get all 'Calendar & Intro' commands"),
@@ -3002,7 +3009,8 @@ class Other(commands.Cog):
         embeds.add_field(name="Daily Times", value=(
             "**`.settime <event>`** ─ Set daily game time via dropdowns\n"
             "  Events: `dayend` • `lynchend` • `presetend`\n"
-            "**`.times`** ─ Show all configured daily times & next occurrence"
+            "**`.times`** ─ Show all configured daily times & next occurrence\n"
+            "**`.lynchend on|off`** ─ Turn Lynch End (closing vote and leader channels at the lynchend time) on or off for this server (admin)"
         ), inline=False)
         embeds.add_field(name="Abbreviations", value=(
             "**RC** = RoleChat (player's private channel)  •  **PC** = Private Chat (extra channel)\n"
@@ -3554,7 +3562,7 @@ class Other(commands.Cog):
         await self.send_help_page(ctx, embed, self.help_library)
 
     async def help_games(self, ctx):
-        embed = discord.Embed(title="⚔️ Games (Aux Battle, Senet & Soldiers)", description="23 commands", color=0xff3fb9)
+        embed = discord.Embed(title="⚔️ Games (Aux Battle, Senet, Soldiers & Geography)", description="29 commands", color=0xff3fb9)
         embed.add_field(name="🎯 Aux Battle", value=(
             "**`.auxbattle`/`.aux`** ─ Main command (subcommands below)\n"
             "━━━━━━━━━━━━━━━━\n"
@@ -3587,7 +3595,16 @@ class Other(commands.Cog):
             "**`.soldiers ready`** ─ Mark team as ready\n"
             "**`.soldiers board`** ─ Interactive game board"
         ), inline=False)
-        embed.set_footer(text="Village Game • All listed commands need the prefix `.` to work")
+        embed.add_field(name="🌍 Geography", value=(
+            "**`.geoquiz`/`.geo [category] [rounds] [lang]`** ─ Quiz in chat, type your answer\n"
+            "**`.higherlower`/`.hilo [population|area]`** ─ Higher or lower, reply `higher` or `lower`\n"
+            "━━━━━━━━━━━━━━━━\n"
+            "**`/geodaily`** ─ Today's shared puzzle, answers hidden, scored\n"
+            "**`/geoquiz`** ─ Personal practice, answers hidden\n"
+            "**`/flagpie`** ─ Name the country from its flag colour pie chart\n"
+            "**`/geoleaderboard`** ─ Public leaderboard for this server"
+        ), inline=False)
+        embed.set_footer(text="Village Game • All listed commands need the prefix `.` to work (slash commands use `/`)")
         await self.send_help_page(ctx, embed, self.help_games)
 
     async def help_auction(self, ctx):

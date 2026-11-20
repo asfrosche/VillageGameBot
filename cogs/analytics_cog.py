@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from config import OWNER_ID_BIDET, OWNER_ID_ASFRO
 import asyncio
 import logging
 import os
@@ -134,7 +135,7 @@ def _clean_cmd_name(name: str | None, max_len: int | None = None) -> str:
     return name
 
 
-_DEV_IDS = {450772749829537793, 691180618402234399}
+_DEV_IDS = {OWNER_ID_BIDET, OWNER_ID_ASFRO}
 
 
 def _dev_only():

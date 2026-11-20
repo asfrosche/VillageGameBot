@@ -1,3 +1,4 @@
+from config import OWNER_ID_BIDET, OWNER_ID_ASFRO
 import os
 import discord
 from discord.ext import commands
@@ -21,9 +22,9 @@ LIBRARIAN_IDS = [
     1234829080898310197, # Rui
     320504417520582664,  # derin 
     197169839863758848,  # paidActor 
-    450772749829537793,  # Bidet
+    OWNER_ID_BIDET,  # Bidet
     570023325653270548,  # Marnew
-    691180618402234399,  # Asfro 
+    OWNER_ID_ASFRO,  # Asfro 
     538814265599983617,  # Rebel 
     319848617814917120,  # Qua
     556911428712398869,  # jeydrive

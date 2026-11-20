@@ -1,3 +1,4 @@
+from config import OWNER_ID_BIDET
 import shlex
 import random
 import discord
@@ -43,10 +44,10 @@ class Privatecommands(commands.Cog):
 
     @commands.command()
     async def amore(self, ctx):
-        bidet = self.bot.get_user(450772749829537793)
+        bidet = self.bot.get_user(OWNER_ID_BIDET)
         ame = self.bot.get_user(991857806066065468)
         random_gif = random.choice(self.cute_gifs)
-        if ctx.author.id == 450772749829537793:
+        if ctx.author.id == OWNER_ID_BIDET:
             emb = discord.Embed(title=" ", description=f"{bidet.mention} gives {ame.mention} a kiss", color=0xff3fb9, timestamp=datetime.now())
             emb.set_image(url=f"{random_gif}")
             emb.set_footer(text="Village Game")
@@ -81,7 +82,7 @@ class Privatecommands(commands.Cog):
 
     @commands.command()
     async def fake(self, ctx, user: discord.User = None, *, content: str):
-        bidet = self.bot.get_user(450772749829537793)
+        bidet = self.bot.get_user(OWNER_ID_BIDET)
         if ctx.author.id == bidet.id:
             await ctx.message.delete()
             channel = ctx.channel
@@ -96,7 +97,7 @@ class Privatecommands(commands.Cog):
 
     @commands.command()
     async def guilds(self, ctx):
-        if ctx.author.id == 450772749829537793:
+        if ctx.author.id == OWNER_ID_BIDET:
             guilds = self.bot.guilds
             server_list = '\n'.join([f"{guild.name} - ID: {guild.id}" for guild in guilds])
             for chunk in split_text(f"Lista dei server in cui si trova il bot:\n{server_list}", MESSAGE_CONTENT_LIMIT):
@@ -106,7 +107,7 @@ class Privatecommands(commands.Cog):
 
     @commands.command()
     async def members(self, ctx, guild_id):
-        if ctx.author.id == 450772749829537793:
+        if ctx.author.id == OWNER_ID_BIDET:
             guild = self.bot.get_guild(int(guild_id))
             if guild:
                 member_list = '\n'.join([f"{member.name} - {member.id}" for member in guild.members])
@@ -119,7 +120,7 @@ class Privatecommands(commands.Cog):
 
     @commands.command()
     async def bidet(self, ctx, guild_id: int = None):
-        bidet = self.bot.get_user(450772749829537793)
+        bidet = self.bot.get_user(OWNER_ID_BIDET)
         if not ctx.author.id == bidet.id:
             return
         if ctx.channel.type == discord.ChannelType.private:
@@ -137,7 +138,7 @@ class Privatecommands(commands.Cog):
 
     @commands.command()
     async def unbidet(self, ctx, guild_id: int = None):
-        if ctx.author.id == 450772749829537793:
+        if ctx.author.id == OWNER_ID_BIDET:
             if ctx.channel.type == discord.ChannelType.private:
                 guild = self.bot.get_guild(int(guild_id))
                 if not guild:
@@ -161,7 +162,7 @@ class Privatecommands(commands.Cog):
     @commands.command()
     async def leaveabc(self, ctx, guild_id: int = None):
         if ctx.channel.type == discord.ChannelType.private:
-            if ctx.author.id == 450772749829537793:
+            if ctx.author.id == OWNER_ID_BIDET:
                 guild = self.bot.get_guild(int(guild_id))
                 if guild:
                     await guild.leave()
@@ -170,7 +171,7 @@ class Privatecommands(commands.Cog):
             else:
                 await ctx.send("You can't use this command")
         else:
-            is_owner = ctx.author.id == 450772749829537793
+            is_owner = ctx.author.id == OWNER_ID_BIDET
             if guild_id is None:
                 guild_id = ctx.guild.id
             # Admins may only remove the bot from the server they are in; naming another guild is owner-only.
@@ -188,7 +189,7 @@ class Privatecommands(commands.Cog):
 
     @commands.command()
     async def invite(self, ctx, guild_id: int = None):
-        if ctx.author.id == 450772749829537793:
+        if ctx.author.id == OWNER_ID_BIDET:
             guild = self.bot.get_guild(int(guild_id))
             if guild:
                 if guild.me.guild_permissions.create_instant_invite:
@@ -205,7 +206,7 @@ class Privatecommands(commands.Cog):
 
     @commands.command()
     async def invites(self, ctx):
-        if ctx.author.id != 450772749829537793:
+        if ctx.author.id != OWNER_ID_BIDET:
             return
         hearthside = self.bot.get_guild(1074546612887638086)
         village = self.bot.get_guild(1072964790546350102)
@@ -293,7 +294,7 @@ class Privatecommands(commands.Cog):
         for count, message in pairs:
             for _ in range(count):
                 ch = chosen[idx]
-                sent = await ch.send(message)
+                await ch.send(message)
                 idx += 1
 
         await ctx.send("🎲 Done rolling teams! Each channel got exactly one message.")

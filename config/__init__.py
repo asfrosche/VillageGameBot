@@ -15,6 +15,9 @@ TOKEN = os.getenv("DISCORD_TOKEN") or os.getenv("TOKEN")
 # Default prefix matches the one currently used in the bot code
 PREFIX = os.getenv("COMMAND_PREFIX", ".")
 
+# Discord user IDs of the two bot owners. Owner-only commands and join/leave DMs use these.
+OWNER_ID_BIDET = 450772749829537793
+OWNER_ID_ASFRO = 691180618402234399
 # Base data directory for JSON/DB files
 DATA_DIRECTORY = os.getenv("DATA_DIRECTORY", "./runtime/data")
 

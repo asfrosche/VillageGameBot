@@ -1,5 +1,5 @@
+from config import OWNER_ID_BIDET
 import discord
-import datetime
 from discord.ext import commands
 from datetime import datetime
 from cogs.data_utils import load_guild_data
@@ -487,7 +487,7 @@ class Nominations(commands.Cog):
         # Admin rights are checked in the guild being cleared, not the one the command was typed in.
         target_member = guild.get_member(ctx.author.id)
         is_target_admin = bool(target_member and target_member.guild_permissions.administrator)
-        if not (is_target_admin or ctx.author.id == 450772749829537793):
+        if not (is_target_admin or ctx.author.id == OWNER_ID_BIDET):
             return await ctx.send("You don't have permission to use this command.")
 
         guild_data = load_guild_data(guild.id)

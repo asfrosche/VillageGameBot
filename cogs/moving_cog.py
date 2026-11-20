@@ -1,3 +1,4 @@
+from config import OWNER_ID_BIDET, OWNER_ID_ASFRO
 import re
 import types
 from utils.discord_safe import add_text_fields
@@ -918,7 +919,7 @@ class Moving(commands.Cog):
         else:
             await ctx.send("You don't have enough perms to use this command")
 
-    OWNER_IDS = (450772749829537793, 691180618402234399)  # Bidet, Asfro
+    OWNER_IDS = (OWNER_ID_BIDET, OWNER_ID_ASFRO)  # Bidet, Asfro
 
     @commands.command(aliases=["pendingknocks", "showknocks", "knocks"])
     async def pendingknock(self, ctx, *args):

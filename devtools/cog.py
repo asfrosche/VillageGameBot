@@ -20,6 +20,7 @@ Commands:
 
 from __future__ import annotations
 
+from config import OWNER_ID_BIDET, OWNER_ID_ASFRO
 import asyncio
 import importlib
 import os
@@ -88,7 +89,7 @@ class TestingCog(commands.Cog):
     @commands.command(name="test")
     async def test_dashboard(self, ctx: commands.Context, *, args: str | None = None):
         """Developer testing dashboard. Use `.test help` for details."""
-        if ctx.author.id not in (691180618402234399, 450772749829537793):  # asfro, bidet
+        if ctx.author.id not in (OWNER_ID_ASFRO, OWNER_ID_BIDET):  # asfro, bidet
             await ctx.send("❌ This command is restricted to the bot developers.")
             return
         parts = args.strip().split() if args else []
