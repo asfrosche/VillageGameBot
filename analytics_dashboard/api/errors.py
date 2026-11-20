@@ -10,7 +10,7 @@ router = APIRouter(tags=["errors"])
 @router.get("/api/errors")
 async def list_errors(
     command_name: str | None = Query(None),
-    limit: int = Query(50),
+    limit: int = Query(50, ge=1, le=200),
     db=Depends(get_db),
 ):
     return {"items": db.get_errors(command_name=command_name, limit=limit)}

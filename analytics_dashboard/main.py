@@ -64,6 +64,9 @@ def start_dashboard(config: DashboardConfig | None = None) -> None:
     if not cfg.enabled:
         logger.info("Dashboard disabled by configuration")
         return
+    if not cfg.password:
+        logger.error("Dashboard not started: set ANALYTICS_DASHBOARD_PASSWORD to protect it")
+        return
 
     with _LOCK:
         _cancel_timer()
@@ -116,7 +119,7 @@ def _start_tunnel(config: DashboardConfig) -> str | None:
     _tunnel_url = None
     try:
         proc = subprocess.Popen(
-            ["ssh", "-o", "StrictHostKeyChecking=no",
+            ["ssh", "-o", "StrictHostKeyChecking=accept-new", "-o", "BatchMode=yes",
              "-o", "ServerAliveInterval=30",
              "-R", f"80:localhost:{config.port}",
              "nokey@localhost.run"],
@@ -162,6 +165,9 @@ def run_dashboard(config: DashboardConfig | None = None) -> None:
     """Legacy blocking run — kept for backward compatibility."""
     cfg = config or DashboardConfig.from_env()
     if not cfg.enabled:
+        return
+    if not cfg.password:
+        logger.error("Dashboard not started: set ANALYTICS_DASHBOARD_PASSWORD to protect it")
         return
     app = create_app(cfg)
     uvicorn.run(app, host=cfg.host, port=cfg.port, log_level="info")

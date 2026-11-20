@@ -17,12 +17,7 @@ WAIT_BOUND_COMMANDS = frozenset({"timer", "knock", "renknock"})
 from .redact import redact_text
 from .models import (
     CommandEvent,
-    CommandStats,
-    DailyUsage,
     ErrorRecord,
-    command_stats_to_row,
-    daily_usage_to_row,
-    row_to_command_stats,
 )
 
 
@@ -415,7 +410,6 @@ class AnalyticsDB:
                 "traceback": r["traceback"],
                 "user_id": r["user_id"],
                 "guild_id": r["guild_id"],
-                "cog_name": r["cog_name"],
                 "invocation": r["invocation"],
             }
             for r in rows

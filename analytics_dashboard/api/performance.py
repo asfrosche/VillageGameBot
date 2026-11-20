@@ -9,12 +9,12 @@ router = APIRouter(tags=["performance"])
 
 
 @router.get("/api/performance/slowest")
-async def slowest_commands(limit: int = Query(25), db=Depends(get_db)):
+async def slowest_commands(limit: int = Query(25, ge=1, le=200), db=Depends(get_db)):
     return {"items": db.get_slowest_commands(limit=limit)}
 
 
 @router.get("/api/performance/over-time")
-async def performance_over_time(days: int = Query(30), db=Depends(get_db)):
+async def performance_over_time(days: int = Query(30, ge=1, le=365), db=Depends(get_db)):
     return {"items": db.get_performance_over_time(days=days)}
 
 

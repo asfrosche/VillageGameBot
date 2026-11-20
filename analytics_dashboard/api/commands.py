@@ -12,8 +12,8 @@ async def list_commands(
     sort: str = Query("total_execs"),
     order: str = Query("desc"),
     search: str = Query(""),
-    page: int = Query(1),
-    per_page: int = Query(50),
+    page: int = Query(1, ge=1),
+    per_page: int = Query(50, ge=1, le=200),
     db=Depends(get_db),
 ):
     return db.get_commands(sort=sort, order=order, search=search, page=page, per_page=per_page)
