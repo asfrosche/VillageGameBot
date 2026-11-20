@@ -73,6 +73,7 @@ base_variables = {
     "auto_pin_corpse": True,
     "day_end_time": None,
     "lynch_end_time": None,
+    "lynch_end_enabled": False,
     "presets_end_time": None,
     "member_homes": {},
     "current_houses": {},
@@ -131,6 +132,11 @@ def load_guild_data(guild_id):
         except Exception:
             pass
     return data
+
+def lynch_end_enabled(guild_data) -> bool:
+    """Lynch End runs only on servers switched on with `.lynchend on`. Missing = off."""
+    return bool(guild_data and guild_data.get("lynch_end_enabled"))
+
 
 def save_guild_data(guild_id, data):
     _ensure_db_ready()
@@ -217,21 +223,6 @@ def _ensure_db_ready() -> None:
     _bot_db.init_db()
     _bot_db.migrate_legacy_json()
     _DB_READY = True
-
-def init_invites_db():
-    pass
-
-def load_invites(guild_id):
-    return _bot_db.load_invites(guild_id)
-
-def save_invites(guild_id, invites):
-    _bot_db.save_invites(guild_id, invites)
-
-def delete_guild_invites(guild_id):
-    _bot_db.delete_guild_invites(guild_id)
-
-def init_deadlist_db():
-    pass
 
 def add_player(player, team, role, server):
     _bot_db.add_player(player, team, role, server)

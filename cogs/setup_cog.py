@@ -1,14 +1,13 @@
 import discord
 import asyncio
 import aiohttp
-import datetime
 import difflib
 import re
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 from discord.ext import commands
 from discord.ui import Button, View, Select
-from cogs.data_utils import load_guild_data, save_guild_data, base_variables, set_lynch_channel
+from cogs.data_utils import load_guild_data, save_guild_data, base_variables, set_lynch_channel, lynch_end_enabled
 from cogs.help_misc_cog import COMMON_TIMEZONES
 
 def _utc_offset_str(tz_name: str) -> str:
@@ -359,7 +358,7 @@ class Setup(commands.Cog):
                 await highlights_channel.set_permissions(spectator_role, read_messages=True, send_messages=False)
                 await commentary_channel.set_permissions(spectator_role, read_messages=True, send_messages=False)
                 rules_channel = await atg_category.create_text_channel(name='📜│rules')
-                await rules_channel.send(f"1. You cannot copy-paste, screenshot, or share in a similar way that isn't your own words, anything related to private channels. You cannot pretend to be doing this either.\n2. Using code words or encrypted messages to plan during the day with only certain players is prohibited.\n3. You cannot share any kind of information with other players outside of the server. (No cheating or teaming)\n4. Avoid spamming, flooding the chat (talking too much throughout the day) or sending many images. If you talk about topics, or repeatedly send GIFs or images, not related to the game in day-discussion, you will be warned.\n5. You can only edit or delete messages that were just recently sent to correct a mistake. You cannot instantly delete or edit recent messages either, with the purpose of simulating this way a private chat with currently online players.\n6. If you misbehave: be toxic, racist, rude to other players, or stir up drama, the host and the bot will mute you. If you continuously misbehave, you could get banned. Persistent and rude comments won't be tolerated. Sending these messages to delete them right after won't work either.\n7. Homophobia, racism, sexism or any form of discrimination will face a zero-tolerance policy and will be met with a one strike rule. Extreme toxicity or harassments will also be met with the same policy.\n8. If you make anyone feel uncomfortable you will be warned. If you continue, you'll be timed out, then kicked if necessary.")
+                await rules_channel.send("1. You cannot copy-paste, screenshot, or share in a similar way that isn't your own words, anything related to private channels. You cannot pretend to be doing this either.\n2. Using code words or encrypted messages to plan during the day with only certain players is prohibited.\n3. You cannot share any kind of information with other players outside of the server. (No cheating or teaming)\n4. Avoid spamming, flooding the chat (talking too much throughout the day) or sending many images. If you talk about topics, or repeatedly send GIFs or images, not related to the game in day-discussion, you will be warned.\n5. You can only edit or delete messages that were just recently sent to correct a mistake. You cannot instantly delete or edit recent messages either, with the purpose of simulating this way a private chat with currently online players.\n6. If you misbehave: be toxic, racist, rude to other players, or stir up drama, the host and the bot will mute you. If you continuously misbehave, you could get banned. Persistent and rude comments won't be tolerated. Sending these messages to delete them right after won't work either.\n7. Homophobia, racism, sexism or any form of discrimination will face a zero-tolerance policy and will be met with a one strike rule. Extreme toxicity or harassments will also be met with the same policy.\n8. If you make anyone feel uncomfortable you will be warned. If you continue, you'll be timed out, then kicked if necessary.")
                 await rules_channel.send(f"9. If you believe an {overseer_role.mention} being biased towards a player, or if you have any complaint, let **Aoren** (SV owner of Hearthside) know. If you believe anyone is breaking a rule, feel free to ping {overseer_role.mention} as well, or reach out to us in DM.\n10. Metagaming is heavily discouraged. It is your responsibility to keep it out of the game to ensure fairness for you and other players, and we recommend to not make use of it outside of your role channel.\n11. Using curses, threats, reporting, flaming or ethical suicide as a defense or excuse is unacceptable and is beyond the purpose of this game.\n12. Any sorts of outside tools such as DM, bots, plugins, etc. that can give you information you shouldn't have, are strictly prohibited. Failure to follow these rules will lead to restriction or removal from the game..\n13. There a lot of unspoken rules that might not be listed here, at your own discretion.... use your common sense. If you know something is not allowed that is not listed as a rule, don't do it.\n14. Stay respectful.")
                 await atg_category.create_text_channel(name='❓│mechanics')
                 await atg_category.create_text_channel(name='💵│economy')
@@ -438,7 +437,7 @@ class Setup(commands.Cog):
         valid_keys = ['overseer', 'alive', 'sponsor', 'spectator', 'dead', 'alt']
         key = role.lower() if role else ''
         if key not in valid_keys:
-            await ctx.send(f'Invalid role name, choose between:\n- ' + '\n- '.join(k.capitalize() for k in valid_keys))
+            await ctx.send('Invalid role name, choose between:\n- ' + '\n- '.join(k.capitalize() for k in valid_keys))
             return
 
         guild_data[f'{key}_role_name'] = resolved.name
@@ -834,6 +833,29 @@ class Setup(commands.Cog):
             await ctx.send(f"Auto Pin Corpses has been set to {value}.")
         else:
             await ctx.send("Guild data not loaded.")
+
+    @commands.command(name="lynchend")
+    async def lynchend(self, ctx, state: str = None):
+        """Turn Lynch End on or off for this server. Usage: .lynchend on|off"""
+        if not ctx.author.guild_permissions.administrator:
+            await ctx.send("You don't have enough permissions to use this command")
+            return
+        guild_data = load_guild_data(ctx.guild.id)
+        if not guild_data:
+            await ctx.send("Guild data not loaded.")
+            return
+        if state is None:
+            status = "on" if lynch_end_enabled(guild_data) else "off"
+            await ctx.send(f"Lynch End is **{status}** on this server. Usage: `.lynchend on` or `.lynchend off`.")
+            return
+        choice = state.lower()
+        if choice not in ("on", "off"):
+            await ctx.send("❌ Usage: `.lynchend on` or `.lynchend off`.")
+            return
+        guild_data["lynch_end_enabled"] = choice == "on"
+        save_guild_data(ctx.guild.id, guild_data)
+        _refresh_voting_schedule(ctx.bot)
+        await ctx.send(f"✅ Lynch End is now **{choice}** on this server.")
 
     @commands.command()
     async def settime(self, ctx, event: str = None):

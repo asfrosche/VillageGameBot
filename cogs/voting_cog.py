@@ -2,7 +2,6 @@ import re
 import time
 import asyncio
 import discord
-import datetime
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from discord.ext import commands, tasks
@@ -11,6 +10,7 @@ from cogs.data_utils import (
     LYNCH_SESSION_COUNT,
     LYNCH_SESSION_VOTE_KEYS,
     get_lynch_channel,
+    lynch_end_enabled,
     load_guild_data,
     resolve_lynch_channels,
     save_guild_data,
@@ -78,7 +78,6 @@ class ExecutionView(discord.ui.View):
 
         guild = self.bot.get_guild(self.guild_id)
         target = guild.get_member(self.target_id) if guild else None
-        target_text = target.mention if target else "Il giocatore"
 
         alive_members = []
         yes_names, no_names, non_voters = [], [], []
@@ -243,6 +242,8 @@ class Voting(commands.Cog):
             for guild in self.bot.guilds:
                 try:
                     guild_data = load_guild_data(guild.id)
+                    if not lynch_end_enabled(guild_data):
+                        continue
                     raw = guild_data.get("lynch_end_time") if guild_data else None
                     if not raw:
                         continue
@@ -288,7 +289,7 @@ class Voting(commands.Cog):
         try:
             # Reload right before firing, so a concurrent .settime is never overwritten.
             guild_data = load_guild_data(guild_id)
-            if not guild_data or not guild_data.get("lynch_end_time"):
+            if not lynch_end_enabled(guild_data) or not guild_data.get("lynch_end_time"):
                 return
             if guild_data.get(LYNCH_CLOSED_DATE_KEY) == day:
                 return
@@ -874,7 +875,7 @@ class Voting(commands.Cog):
         end_message = None
 
         if is_range:
-            prompt = await ctx.send("Reply directly to the **end message**, or send its message ID/link.")
+            await ctx.send("Reply directly to the **end message**, or send its message ID/link.")
             try:
                 def check(m):
                     return m.author == ctx.author and m.channel == ctx.channel
