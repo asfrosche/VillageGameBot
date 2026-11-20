@@ -614,8 +614,8 @@ class RPSView(discord.ui.View):
         embed = discord.Embed(title="Rock Paper Scissors", color=0x9b59b6)
         author = self.message.guild.get_member(self.author_id) if self.message and self.message.guild else None
         opponent = self.message.guild.get_member(self.opponent_id) if self.message and self.message.guild else None
-        a_name = author.display_name if author else f"Player 1"
-        o_name = opponent.display_name if opponent else f"Player 2"
+        a_name = author.display_name if author else "Player 1"
+        o_name = opponent.display_name if opponent else "Player 2"
         
         if self.author_choice and not self.opponent_choice:
             embed.description = f"**{a_name}** has chosen!\n\n**{o_name}**, it's your turn - pick Rock, Paper, or Scissors below."
@@ -629,8 +629,8 @@ class RPSView(discord.ui.View):
     def get_result_embed(self):
         author = self.message.guild.get_member(self.author_id) if self.message and self.message.guild else None
         opponent = self.message.guild.get_member(self.opponent_id) if self.message and self.message.guild else None
-        a_name = author.display_name if author else f"Player 1"
-        o_name = opponent.display_name if opponent else f"Player 2"
+        a_name = author.display_name if author else "Player 1"
+        o_name = opponent.display_name if opponent else "Player 2"
         
         emojis = {"rock": "🪨", "paper": "📄", "scissors": "✂️"}
         a_choice = self.author_choice

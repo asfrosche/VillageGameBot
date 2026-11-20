@@ -303,7 +303,7 @@ class LocationManager(commands.Cog):
             if loc:
                 status_msg.append(f"**Nominatim (Geopy):** ✅ Success ({latency:.0f}ms)")
             else:
-                status_msg.append(f"**Nominatim (Geopy):** ⚠️ No result found")
+                status_msg.append("**Nominatim (Geopy):** ⚠️ No result found")
         except Exception as e:
             status_msg.append(f"**Nominatim (Geopy):** ❌ Error ({str(e)})")
 
@@ -315,7 +315,7 @@ class LocationManager(commands.Cog):
             if loc:
                 status_msg.append(f"**ArcGIS (Fallback):** ✅ Success ({latency:.0f}ms)")
             else:
-                status_msg.append(f"**ArcGIS (Fallback):** ⚠️ No result found")
+                status_msg.append("**ArcGIS (Fallback):** ⚠️ No result found")
         except Exception as e:
             status_msg.append(f"**ArcGIS (Fallback):** ❌ Error ({str(e)})")
 

@@ -164,7 +164,6 @@ class Estate(commands.Cog):
                 
         # Check occupants and owners
         alive_role = discord.utils.get(guild.roles, name=guild_data.get("alive_role_name"))
-        sponsor_role = discord.utils.get(guild.roles, name=guild_data.get("sponsor_role_name"))
         alt_role = discord.utils.get(guild.roles, name=guild_data.get("alt_role_name"))
         
         member_homes = guild_data.get("member_homes", {})
@@ -720,7 +719,6 @@ class Estate(commands.Cog):
         roof_left = (cx - half, cy - half + size * 0.45)
         roof_right = (cx + half, cy - half + size * 0.45)
         base_tl = (cx - half + 12, cy - half + size * 0.45)
-        base_tr = (cx + half - 12, cy - half + size * 0.45)
         base_bl = (cx - half + 12, cy + half - 10)
         base_br = (cx + half - 12, cy + half - 10)
         

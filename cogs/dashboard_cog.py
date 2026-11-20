@@ -270,7 +270,7 @@ class Dashboard(commands.Cog):
                 cat = ab.get("category", "Generale")
                 desc = ab.get("desc", "Nessuna descrizione")
                 ab_name = ab.get("name", ab.get("id", f"Abilità {idx}"))
-                uses_str = f"♾️ Infiniti" if uses_left < 0 else f"**{uses_left}**"
+                uses_str = "♾️ Infiniti" if uses_left < 0 else f"**{uses_left}**"
                 
                 embed.add_field(
                     name=f"✨ {ab_name} [{cat}] (Utilizzi: {uses_str})",

@@ -2,7 +2,6 @@ import asyncio
 import random
 from utils.discord_safe import category_family, next_family_name
 import discord
-import datetime
 from datetime import datetime, timedelta, timezone
 from discord.ext import commands
 from cogs.data_utils import load_guild_data, save_guild_data
@@ -319,7 +318,6 @@ class Handling(commands.Cog):
             await ctx.send("Invalid pc_type. Please choose 'public' or 'private'")
             return
         if rolechats:
-            rc_category = discord.utils.get(ctx.guild.categories, name=guild_data["rc_category_name"])
             alive_role = discord.utils.get(ctx.guild.roles, name=guild_data["alive_role_name"])
             sponsor_role = discord.utils.get(ctx.guild.roles, name=guild_data["sponsor_role_name"])
             dead_role = discord.utils.get(ctx.guild.roles, name=guild_data["dead_role_name"])

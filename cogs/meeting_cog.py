@@ -589,7 +589,7 @@ class MeetingCog(commands.Cog):
                         embed.color = discord.Color.greyple()
                         
                         # Build status message
-                        status_msg = f"🔒 Meeting ended"
+                        status_msg = "🔒 Meeting ended"
                         if closed_by:
                             status_msg += f" by {closed_by.mention}"
                         status_msg += f"\n⏰ Started: {start_time_str}\n⏱️ Duration: {duration_str}\n🏁 Ended: {end_time_str}"

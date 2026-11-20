@@ -524,7 +524,7 @@ class Presets(commands.Cog):
                         await self._remove_preset(guild_id, pid)
                         await sel_i.response.defer()
                         await refresh()
-                    except Exception as e:
+                    except Exception:
                         try:
                             if not sel_i.response.is_done():
                                 await sel_i.response.send_message("Error removing preset.", ephemeral=True)
@@ -537,7 +537,7 @@ class Presets(commands.Cog):
                 v = View(timeout=60)
                 v.add_item(select)
                 await i.response.send_message("Choose preset to remove:", view=v, ephemeral=True)
-            except Exception as e:
+            except Exception:
                 try:
                     if not i.response.is_done():
                         await i.response.send_message("Error loading presets for removal.", ephemeral=True)
@@ -582,7 +582,7 @@ class Presets(commands.Cog):
                                 await sel_i.followup.send("Failed to open edit modal.", ephemeral=True)
                             except:
                                 pass
-                    except Exception as e:
+                    except Exception:
                         try:
                             if not sel_i.response.is_done():
                                 await sel_i.response.send_message("Error opening edit modal.", ephemeral=True)
@@ -595,7 +595,7 @@ class Presets(commands.Cog):
                 v = View(timeout=60)
                 v.add_item(select)
                 await i.response.send_message("Choose preset to edit:", view=v, ephemeral=True)
-            except Exception as e:
+            except Exception:
                 try:
                     if not i.response.is_done():
                         await i.response.send_message("Error loading presets for editing.", ephemeral=True)
@@ -740,7 +740,7 @@ class Presets(commands.Cog):
                             return
                         await sel_i.response.defer()
                         await refresh()
-                    except Exception as e:
+                    except Exception:
                         try:
                             if not sel_i.response.is_done():
                                 await sel_i.response.send_message("Error swapping presets.", ephemeral=True)
@@ -753,7 +753,7 @@ class Presets(commands.Cog):
                 v = View(timeout=60)
                 v.add_item(select)
                 await i.response.send_message("Choose two presets to swap:", view=v, ephemeral=True)
-            except Exception as e:
+            except Exception:
                 try:
                     if not i.response.is_done():
                         await i.response.send_message("Error loading presets for swapping.", ephemeral=True)
@@ -787,7 +787,7 @@ class Presets(commands.Cog):
                         await self._remove_preset(guild_id, pid)
                         await sel_i.response.defer()
                         await refresh()
-                    except Exception as e:
+                    except Exception:
                         try:
                             if not sel_i.response.is_done():
                                 await sel_i.response.send_message("Error removing preset.", ephemeral=True)
@@ -800,7 +800,7 @@ class Presets(commands.Cog):
                 v = View(timeout=60)
                 v.add_item(select)
                 await i.response.send_message("Choose preset to remove:", view=v, ephemeral=True)
-            except Exception as e:
+            except Exception:
                 try:
                     if not i.response.is_done():
                         await i.response.send_message("Error loading presets for removal.", ephemeral=True)
@@ -820,7 +820,7 @@ class Presets(commands.Cog):
                     await self._remove_all_for_guild(guild_id)
                     await ci.response.defer()
                     await refresh()
-                except Exception as e:
+                except Exception:
                     try:
                         if not ci.response.is_done():
                             await ci.response.send_message("Error resetting presets.", ephemeral=True)
@@ -1038,7 +1038,6 @@ class Presets(commands.Cog):
             await i.response.send_modal(modal)
 
         async def remove_cb(i: discord.Interaction):
-            nonlocal custom_cats
             all_cats = self._get_all_categories(guild_id)
             if not all_cats:
                 await i.response.send_message("No categories to remove.", ephemeral=True)

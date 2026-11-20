@@ -1,5 +1,4 @@
 import discord
-import datetime
 import random
 from datetime import datetime
 from discord.ext import commands
@@ -219,11 +218,11 @@ class Lists(commands.Cog):
         if "houselist" in guild_data:
             houses = guild_data["houselist"]
             houses_list_str = "\n".join(houses)
-            embed = discord.Embed(title=f"Visitable houses:", description=houses_list_str, color=0xff3fb9, timestamp=datetime.now())
+            embed = discord.Embed(title="Visitable houses:", description=houses_list_str, color=0xff3fb9, timestamp=datetime.now())
             embed.set_footer(text=f"Village Game • {len(houses)} visitable houses in total")
             await ctx.send(embed=embed)
         else:
-            await ctx.send(f"House list not found")
+            await ctx.send("House list not found")
 
     @commands.command()
     async def rollhouse(self, ctx, house: discord.TextChannel = None, num: str = "1"):
@@ -335,7 +334,7 @@ class Lists(commands.Cog):
         else:
             houses_str = "\n".join(f"`{i}.` **{h}**" for i, h in enumerate(picked, 1))
             embed = discord.Embed(
-                title=f"🎲 Houses",
+                title="🎲 Houses",
                 description=houses_str,
                 color=0xff3fb9,
             )

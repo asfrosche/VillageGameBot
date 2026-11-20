@@ -74,7 +74,6 @@ async def generate_stats_card(user, stats) -> str:
     CARD_BG     = "#0e1428"     # deep navy
     HEADER_BG   = "#080e1e"
     SEC_BG      = "#141b30"
-    BORDER_MID  = "#1e2a44"
     WHITE       = "#f0f0f0"
     GRAY        = "#8b93a8"
     DIM         = "#4a5168"

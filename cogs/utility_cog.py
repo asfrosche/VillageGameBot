@@ -4,7 +4,6 @@ import typing
 from utils.discord_safe import add_text_fields, category_family, family_channels
 import discord
 import asyncio
-import datetime
 import tempfile
 from datetime import datetime, timezone, timedelta
 from discord.ext import commands
@@ -1990,7 +1989,7 @@ class Utility(commands.Cog):
         elif raw_input.isdigit():
             message_id = raw_input
         else:
-            return await ctx.send(f"Invalid format. Use a message ID (e.g. `1234567890123456789`) or a full message link.\nExample: `.skipnightvoters 1234567890123456789`")
+            return await ctx.send("Invalid format. Use a message ID (e.g. `1234567890123456789`) or a full message link.\nExample: `.skipnightvoters 1234567890123456789`")
 
         announcements_channel = discord.utils.get(
             ctx.guild.channels,
@@ -2012,7 +2011,7 @@ class Utility(commands.Cog):
         if not session_data:
             hint = ""
             if resolved_msg:
-                hint = f"\nFound a message in announcements channel but it has no active skipnight session (may have expired)."
+                hint = "\nFound a message in announcements channel but it has no active skipnight session (may have expired)."
             elif announcements_channel:
                 hint = f"\nMake sure the message is in the **#{announcements_channel.name}** channel."
             else:

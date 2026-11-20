@@ -254,7 +254,6 @@ class Birthday(commands.Cog):
             await ctx.send("No upcoming birthdays.")
             return
 
-        creator_role = ctx.guild.get_role(CREATOR_ROLE_ID)
 
         await ctx.send(
             #f"{creator_role.mention}\n\n"
