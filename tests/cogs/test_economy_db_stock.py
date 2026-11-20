@@ -23,6 +23,17 @@ def stock_db(tmp_path, monkeypatch):
     yield str(target)
 
 
+class TestTakeChannelBalance:
+    def test_takes_up_to_amount_and_never_below_zero(self, stock_db):
+        edb.set_economy_channel_balance(1, 5, 100)
+        assert edb.take_economy_channel_balance(1, 5, 30) == (30, 70)
+        assert edb.take_economy_channel_balance(1, 5, 500) == (70, 0)
+        assert edb.get_economy_channel_balance(1, 5) == 0
+
+    def test_empty_or_missing_channel_takes_nothing(self, stock_db):
+        assert edb.take_economy_channel_balance(1, 999, 50) == (0, 0)
+
+
 class TestShopStock:
     def test_column_exists(self, stock_db):
         conn = sqlite3.connect(stock_db)

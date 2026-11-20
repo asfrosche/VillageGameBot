@@ -12,7 +12,7 @@ from cogs.data_utils import (
     load_guild_data,
     save_guild_data,
 )
-from utils.economy_db import add_inventory_item_channel, add_shop_item, buy_shop_item, clear_channel_inventory, get_economy_channel_balance, get_inventory_channel, get_removed_default_items, get_shop_item_by_id, get_shop_items, get_top_economy_channels, remove_shop_item_by_name, search_inventory_items, search_shop_items, set_economy_channel_balance, transfer_channel_balance, update_economy_channel_balance, update_shop_item_by_name
+from utils.economy_db import add_inventory_item_channel, add_shop_item, buy_shop_item, clear_channel_inventory, get_economy_channel_balance, get_inventory_channel, get_removed_default_items, get_shop_item_by_id, get_shop_items, get_top_economy_channels, remove_shop_item_by_name, search_inventory_items, search_shop_items, set_economy_channel_balance, take_economy_channel_balance, transfer_channel_balance, update_economy_channel_balance, update_shop_item_by_name
 from utils.embeds import info_embed, success_embed, plain_embed
 from cogs.handling_cog import get_pc_category, role_pings
 from utils.private_pc import create_private_pc
@@ -223,19 +223,52 @@ def private_pc_targets(guild, guild_data, author):
     return members
 
 
-async def open_private_pc_with(guild, guild_data, initiator, target):
-    """Create the private PC between *initiator* and *target* plus sponsors. Returns (ok, message)."""
+async def open_private_pc_with(guild, guild_data, initiator, target, used_in=None, item_name="Private PC"):
+    """Create the private PC from both players' rolechats. Returns (ok, message).
+
+    When *used_in* (the rolechat the item was used in) is given, a public line is posted there
+    and the opening is written to the economy log.
+    """
     alive_role = discord.utils.get(guild.roles, name=guild_data.get("alive_role_name"))
     if alive_role is None or alive_role not in target.roles:
         return False, f"{target.display_name} is no longer an alive player."
     category = await get_pc_category(guild, guild_data, "private")
     if category is None:
         return False, "No private channel category exists. Check your setup."
-    sponsor_role = discord.utils.get(guild.roles, name=guild_data.get("sponsor_role_name"))
+    rolechats = []
+    for member in (initiator, target):
+        rolechat = _find_player_rolechat(guild, member, guild_data)
+        if rolechat is None:
+            return False, f"Could not find a rolechat for {member.display_name}."
+        if rolechat not in rolechats:
+            rolechats.append(rolechat)
+    if len(rolechats) == 1 and (alive_role is None or alive_role not in initiator.roles):
+        return False, (
+            f"{target.display_name} is in the same rolechat as you, so a private PC can't be opened. "
+            "Pick a player from another rolechat."
+        )
+    roles = {
+        "alive": alive_role,
+        "dead": discord.utils.get(guild.roles, name=guild_data.get("dead_role_name")),
+        "alt": discord.utils.get(guild.roles, name=guild_data.get("alt_role_name")),
+        "sponsor": discord.utils.get(guild.roles, name=guild_data.get("sponsor_role_name")),
+    }
+    log_channel = discord.utils.get(guild.channels, name=guild_data.get("log_channel_name"))
     try:
-        channel = await create_private_pc(guild, category, initiator, target, sponsor_role)
+        channel = await create_private_pc(guild, category, rolechats, roles, log_channel)
     except discord.HTTPException as error:
         return False, f"Could not open the private channel: {error}"
+    if channel is None:
+        return False, "Could not find two alive players in the rolechats."
+    if used_in is not None:
+        await used_in.send(f"🔒 **{item_name}** used on {target.mention}, {channel.mention} opened")
+        await _log_economy(
+            guild,
+            guild_data,
+            action="Private PC Opened",
+            actor=initiator,
+            details=f"**{item_name}** used on {target.mention} in {used_in.mention}. Opened {channel.mention}.",
+        )
     return True, f"🔒 Private channel opened: {channel.mention}"
 
 
@@ -243,6 +276,8 @@ def private_pc_menu(invoker, targets, on_pick, result, done):
     """Player dropdowns, paginated like the whisper menu. Choosing a player runs on_pick."""
     view = View(timeout=300)
     total_pages = (len(targets) + PRIVATE_PC_PAGE_SIZE - 1) // PRIVATE_PC_PAGE_SIZE
+    # Set synchronously before any await, so only the first valid pick runs on_pick.
+    claimed = {"taken": False}
     for start in range(0, len(targets), PRIVATE_PC_PAGE_SIZE):
         chunk = targets[start:start + PRIVATE_PC_PAGE_SIZE]
         page = start // PRIVATE_PC_PAGE_SIZE + 1
@@ -256,18 +291,30 @@ def private_pc_menu(invoker, targets, on_pick, result, done):
         async def on_select(interaction, sel=select):
             if interaction.user != invoker:
                 return await interaction.response.send_message("Not your menu.", ephemeral=True)
+            if claimed["taken"] or done.is_set():
+                return await interaction.response.send_message("A player has already been chosen from this menu.", ephemeral=True)
+            claimed["taken"] = True
             target = next((m for m in targets if str(m.id) == sel.values[0]), None)
             for child in view.children:
                 child.disabled = True
+            # Acknowledge the click straight away: Discord expires the interaction after 3 seconds,
+            # and opening the PC takes longer than that.
+            try:
+                await interaction.response.edit_message(content="Opening your private channel...", embed=None, view=None)
+            except discord.HTTPException:
+                pass
             if target is None:
                 ok, text = False, "That player is no longer available."
             else:
                 ok, text = await on_pick(target)
             result["ok"] = ok
             try:
-                await interaction.response.edit_message(content=text, embed=None, view=None)
+                await interaction.edit_original_response(content=text, embed=None, view=None)
             except discord.HTTPException:
-                await interaction.followup.send(text, ephemeral=True)
+                try:
+                    await interaction.followup.send(text, ephemeral=True)
+                except discord.HTTPException:
+                    pass
             done.set()
 
         select.callback = on_select
@@ -331,7 +378,7 @@ class InventoryView(View):
         elif "whisper" in name_lower:
             ok = await self._do_whisper(interaction)
         elif "private pc" in name_lower:
-            ok = await self._do_private_pc(interaction)
+            ok = await self._do_private_pc(interaction, owned["name"])
         elif "broom" in name_lower or "peep" in name_lower:
             keyword = "broom" if "broom" in name_lower else "peep"
             await interaction.response.send_message(
@@ -539,8 +586,11 @@ class InventoryView(View):
             pass
         return delivered
 
-    async def _do_private_pc(self, interaction: discord.Interaction) -> bool:
+    async def _do_private_pc(self, interaction: discord.Interaction, item_name: str) -> bool:
         guild_data = load_guild_data(interaction.guild_id)
+        if not _is_rolechat_category(interaction, interaction.channel, guild_data):
+            await interaction.response.send_message(f"**{item_name}** can only be used in a RoleChat channel.", ephemeral=True)
+            return False
         targets = private_pc_targets(interaction.guild, guild_data, interaction.user)
         if isinstance(targets, str):
             await interaction.response.send_message(targets, ephemeral=True)
@@ -550,7 +600,10 @@ class InventoryView(View):
         result, done = {"ok": False}, asyncio.Event()
 
         async def on_pick(target):
-            return await open_private_pc_with(interaction.guild, guild_data, interaction.user, target)
+            return await open_private_pc_with(
+                interaction.guild, guild_data, interaction.user, target,
+                used_in=interaction.channel, item_name=item_name,
+            )
 
         view = private_pc_menu(interaction.user, targets, on_pick, result, done)
         await interaction.followup.send(
@@ -1546,8 +1599,8 @@ class Economy(commands.Cog):
             return await ctx.send("Item name cannot be empty.")
         if not _ITEM_EMOJI_RE.match(name):
             return await ctx.send(
-                f"Item name must start with an emoji. Usage: `.additem <name> <price> [description] [stock]` — "
-                f"e.g. `.additem 🪵 Log 1000000 Ominous looking log`."
+                "Item name must start with an emoji. Usage: `.additem <name> <price> [description] [stock]` — "
+                "e.g. `.additem 🪵 Log 1000000 Ominous looking log`."
             )
 
         description = " ".join(remainder).strip()
@@ -1832,9 +1885,7 @@ class Economy(commands.Cog):
         guild_data = load_guild_data(ctx.guild.id)
         if not _is_rolechat_category(ctx, channel, guild_data):
             return await ctx.send("Channel must be in the RoleChats category. Usage: `.removemoney #channel <amount>`.")
-        bal = get_economy_channel_balance(ctx.guild.id, channel.id)
-        amount = min(amount, bal)
-        new_bal = update_economy_channel_balance(ctx.guild.id, channel.id, -amount)
+        amount, new_bal = take_economy_channel_balance(ctx.guild.id, channel.id, amount)
         await ctx.send(f"Removed **{amount:,}** from {channel.mention}. New balance: **{new_bal:,}**.")
         await _log_economy(
             ctx.guild,
@@ -1970,12 +2021,8 @@ class Economy(commands.Cog):
 
         total_removed = 0
         for rc_id, member_count in member_counts.items():
-            bal = get_economy_channel_balance(ctx.guild.id, rc_id)
-            to_remove = min(amount * member_count, bal)
-            if to_remove <= 0:
-                continue
-            total_removed += to_remove
-            update_economy_channel_balance(ctx.guild.id, rc_id, -to_remove)
+            removed, _ = take_economy_channel_balance(ctx.guild.id, rc_id, amount * member_count)
+            total_removed += removed
 
         await ctx.send(
             f"Removed **{total_removed:,}** from **{len(rolechats)}** rolechats of members with {role.mention}."
@@ -2077,7 +2124,7 @@ class Economy(commands.Cog):
         elif "whisper" in name_lower:
             ok = await self._trigger_whisper(ctx)
         elif "private pc" in name_lower:
-            ok = await self._trigger_private_pc(ctx)
+            ok = await self._trigger_private_pc(ctx, owned["name"])
         elif "broom" in name_lower:
             ok = await self._trigger_broom(ctx)
         elif "shoe" in name_lower:
@@ -2236,7 +2283,7 @@ class Economy(commands.Cog):
             pass
         return delivered
 
-    async def _trigger_private_pc(self, ctx: commands.Context) -> bool:
+    async def _trigger_private_pc(self, ctx: commands.Context, item_name: str) -> bool:
         """Open a private PC with a chosen alive player, plus all sponsors."""
         guild_data = load_guild_data(ctx.guild.id)
         targets = private_pc_targets(ctx.guild, guild_data, ctx.author)
@@ -2247,7 +2294,10 @@ class Economy(commands.Cog):
         result, done = {"ok": False}, asyncio.Event()
 
         async def on_pick(target):
-            return await open_private_pc_with(ctx.guild, guild_data, ctx.author, target)
+            return await open_private_pc_with(
+                ctx.guild, guild_data, ctx.author, target,
+                used_in=ctx.channel, item_name=item_name,
+            )
 
         view = private_pc_menu(ctx.author, targets, on_pick, result, done)
         await ctx.send(

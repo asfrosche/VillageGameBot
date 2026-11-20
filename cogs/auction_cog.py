@@ -657,7 +657,8 @@ class AuctionCog(commands.Cog):
 
         paid_note = ""
         if auction.item_type == "shop" and auction.shop_item_id:
-            ok, _qty, reason = buy_shop_item(guild.id, winner["channel_id"], auction.shop_item_id, price=winner["amount"])
+            # price=0: the winning bid was already escrowed at bid time, so only grant the item.
+            ok, _qty, reason = buy_shop_item(guild.id, winner["channel_id"], auction.shop_item_id, price=0)
             if not ok:
                 paid_note = f"\n⚠️ Item grant failed ({reason}). The Overseer should resolve this manually."
         else:

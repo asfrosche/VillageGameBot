@@ -359,7 +359,7 @@ class TestResolveAndCancel:
              patch("cogs.auction_cog.update_economy_channel_balance") as update, \
              patch.object(cfg, "_refresh_board", new=AsyncMock()):
             await cfg._resolve_auction(auction, guild)
-        buy.assert_called_once_with(1, 8, 77, price=150)
+        buy.assert_called_once_with(1, 8, 77, price=0)  # escrow already paid; no second charge
         update.assert_not_called()
         embed = guild.channels[10].send.await_args_list[0].kwargs["embed"]
         assert "Carol" in embed.description

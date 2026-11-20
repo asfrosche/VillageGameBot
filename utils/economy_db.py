@@ -11,6 +11,8 @@ After that, economy code reads/writes ONLY from ``economy.db``.
 import difflib
 import os
 import sqlite3
+from collections.abc import Iterator
+from contextlib import contextmanager
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB_DIR = os.path.join(BASE_DIR, "runtime", "db")
@@ -33,13 +35,19 @@ _DB_READY = False
 _BOT_DB_MIGRATED = False
 
 
-def _connect() -> sqlite3.Connection:
+@contextmanager
+def _connect() -> Iterator[sqlite3.Connection]:
+    """Yield a connection that commits on success, rolls back on error, and is always closed."""
     os.makedirs(DB_DIR, exist_ok=True)
     conn = sqlite3.connect(DB_PATH)
-    conn.row_factory = sqlite3.Row
-    conn.execute("PRAGMA foreign_keys = ON")
-    conn.execute("PRAGMA journal_mode = WAL")
-    return conn
+    try:
+        conn.row_factory = sqlite3.Row
+        conn.execute("PRAGMA foreign_keys = ON")
+        conn.execute("PRAGMA journal_mode = WAL")
+        with conn:
+            yield conn
+    finally:
+        conn.close()
 
 
 def _ensure_ready() -> None:
@@ -349,6 +357,30 @@ def update_economy_channel_balance(guild_id: int, channel_id: int, delta: int) -
             (guild_id, channel_id),
         ).fetchone()
         return int(row["balance"]) if row else 0
+
+
+def take_economy_channel_balance(guild_id: int, channel_id: int, amount: int) -> tuple[int, int]:
+    """Remove up to ``amount`` in one locked step. Returns (removed, new_balance)."""
+    _ensure_ready()
+    with _connect() as conn:
+        conn.execute("BEGIN IMMEDIATE")
+        cur = conn.cursor()
+        cur.execute(
+            "INSERT OR IGNORE INTO economy_channel_balance (guild_id, channel_id, balance) VALUES (?, ?, 0)",
+            (guild_id, channel_id),
+        )
+        old = int(cur.execute(
+            "SELECT balance FROM economy_channel_balance WHERE guild_id = ? AND channel_id = ?",
+            (guild_id, channel_id),
+        ).fetchone()["balance"])
+        removed = min(max(0, int(amount)), old)
+        new_balance = old - removed
+        cur.execute(
+            "UPDATE economy_channel_balance SET balance = ? WHERE guild_id = ? AND channel_id = ?",
+            (new_balance, guild_id, channel_id),
+        )
+        conn.commit()
+        return removed, new_balance
 
 
 def set_economy_channel_balance(guild_id: int, channel_id: int, value: int) -> int:
