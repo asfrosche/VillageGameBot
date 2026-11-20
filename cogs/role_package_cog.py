@@ -32,7 +32,7 @@ MAX_EMBED_CHARS = 6000
 MAX_EMBED_DESC = 4096
 
 # Seconds before the messages `.role` produces are removed, so repeated lookups don't flood the channel.
-ROLE_REPLY_DELETE_AFTER = 60
+ROLE_REPLY_DELETE_AFTER = 300  # 5 minutes
 
 
 def _escape_md(value: str | None) -> str | None:
@@ -363,8 +363,8 @@ class RolePackageCog(commands.Cog):
         for embed in message.embeds:
             if embed.title or embed.description:
                 sections.append((embed.title or "Role Information", embed.description or ""))
-            for field in embed.fields:
-                sections.append((field.name or "Details", field.value or ""))
+            for embed_field in embed.fields:
+                sections.append((embed_field.name or "Details", embed_field.value or ""))
         if message.content:
             sections.insert(0, ("", message.content))
         return sections
@@ -848,7 +848,7 @@ class RolePackageCog(commands.Cog):
             elif selected_player is None and not player_members and ctx.author in sponsor_members:
                 selected_player = ctx.author
             if len(sponsor_members) > 1:
-                prompt_msg = await ctx.send(
+                await ctx.send(
                     f"⚠️ **{channel.name}** has multiple sponsors. Which sponsor do you want to log for stats? (Slot {slot} — {slot_names[slot]}):\n"
                     + "\n".join(f"• {m.display_name}" for m in sponsor_members)
                 )
@@ -889,7 +889,7 @@ class RolePackageCog(commands.Cog):
                 await ctx.send("Only administrators can set team for another channel.")
                 return
             if len(sponsor_members) > 1:
-                prompt_msg = await ctx.send(
+                await ctx.send(
                     f"⚠️ **{channel.name}** has multiple sponsors. Which sponsor do you want to log for stats? (Slot {slot} — {slot_names[slot]}):\n"
                     + "\n".join(f"• {m.display_name}" for m in sponsor_members)
                 )
@@ -1626,7 +1626,6 @@ class RolePackageCog(commands.Cog):
                 await ctx.send(f"❌ {di}")
 
         if all_issues:
-            slot_names = {1: "Village", 2: "Evil", 3: "Rk", 4: "Neutral", 5: "Bonus/Extra"}
             issue_by_channel = {}
             for issue in all_issues:
                 parts = issue.split(":", 1)
@@ -1791,7 +1790,6 @@ class RolePackageCog(commands.Cog):
         for start in range(0, len(lines), 5):
             await ctx.send(embed=info_embed(title=f"Role Review ({start + 1}-{min(start + 5, len(lines))}/{len(lines)})", description="\n\n".join(lines[start:start + 5])))
 
-        suffix = CHANNEL_INCOMPLETE_SUFFIX
 
         for channel in all_channels:
             package = all_packages.get(channel.id)
@@ -1895,7 +1893,7 @@ class RolePackageCog(commands.Cog):
             await ctx.send(f"❌ Channel with ID `{channel_id}` not found. Make sure the bot has access to that channel.")
             return
         except discord.HTTPException:
-            await ctx.send(f"❌ Failed to fetch channel. Try again.")
+            await ctx.send("❌ Failed to fetch channel. Try again.")
             return
         if not isinstance(channel, discord.TextChannel):
             await ctx.send("❌ That is not a text channel.")

@@ -1,5 +1,6 @@
 """Tests for the trade accept rules, the exact-id sell price, the .role 30-second timer,
 the .guilds split, and long-field chunking in .who."""
+from config import OWNER_ID_BIDET
 import asyncio
 from unittest.mock import AsyncMock, MagicMock, patch
 
@@ -129,11 +130,11 @@ class TestSellUsesExactItem:
         credit.assert_called_once_with(1, 5, 250)
 
 
-# ── .role: output is removed after 60 seconds ─────────────────────────────
+# ── .role: output is removed after 5 minutes ──────────────────────────────
 
 class TestRoleReplyTimer:
-    def test_timer_constant_is_sixty_seconds(self):
-        assert role_package_cog.ROLE_REPLY_DELETE_AFTER == 60
+    def test_timer_constant_is_five_minutes(self):
+        assert role_package_cog.ROLE_REPLY_DELETE_AFTER == 300
 
     def test_no_pins_reply_is_sent_with_the_timer(self):
         channel = MagicMock()
@@ -146,7 +147,7 @@ class TestRoleReplyTimer:
         cog = object.__new__(role_package_cog.RolePackageCog)
         with patch.object(role_package_cog, "load_guild_data", return_value={"spectator_role_name": "Spectator"}):
             asyncio.run(cog._legacy_firstpin(ctx, channel))
-        assert ctx.send.await_args.kwargs.get("delete_after") == 60
+        assert ctx.send.await_args.kwargs.get("delete_after") == 300
 
     def test_pinned_reply_is_sent_with_the_timer(self):
         pin = MagicMock()
@@ -162,7 +163,7 @@ class TestRoleReplyTimer:
         cog = object.__new__(role_package_cog.RolePackageCog)
         with patch.object(role_package_cog, "load_guild_data", return_value={"spectator_role_name": "Spectator"}):
             asyncio.run(cog._legacy_firstpin(ctx, channel))
-        assert ctx.send.await_args.kwargs.get("delete_after") == 60
+        assert ctx.send.await_args.kwargs.get("delete_after") == 300
 
 
 # ── .guilds: owner list split under the 2000-character limit ──────────────
@@ -180,7 +181,7 @@ class TestGuildListSplit:
         cog = object.__new__(privatecommands_cog.Privatecommands)
         cog.bot = bot
         ctx = MagicMock()
-        ctx.author.id = 450772749829537793
+        ctx.author.id = OWNER_ID_BIDET
         ctx.send = AsyncMock()
 
         asyncio.run(privatecommands_cog.Privatecommands.guilds.callback(cog, ctx))
