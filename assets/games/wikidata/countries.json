@@ -1,0 +1,1444 @@
+[
+ {
+  "iso": "AF",
+  "name": "Afghanistan",
+  "population": 41454761,
+  "area_km2": 652230.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "AL",
+  "name": "Albania",
+  "population": 2811655,
+  "area_km2": 28748.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "DZ",
+  "name": "Algeria",
+  "population": 46164219,
+  "area_km2": 2381741.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "AD",
+  "name": "Andorra",
+  "population": 89752,
+  "area_km2": 468.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "AO",
+  "name": "Angola",
+  "population": 36749906,
+  "area_km2": 1246700.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "AG",
+  "name": "Antigua and Barbuda",
+  "population": 101489,
+  "area_km2": 440.29,
+  "continent": "North America"
+ },
+ {
+  "iso": "AR",
+  "name": "Argentina",
+  "population": 47327407,
+  "area_km2": 2780085.0,
+  "continent": "South America"
+ },
+ {
+  "iso": "AM",
+  "name": "Armenia",
+  "population": 2930450,
+  "area_km2": 29743.423459,
+  "continent": "Asia"
+ },
+ {
+  "iso": "AW",
+  "name": "Aruba",
+  "population": 106739,
+  "area_km2": 193.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "AU",
+  "name": "Australia",
+  "population": 27614411,
+  "area_km2": 7688287.0,
+  "continent": "Oceania"
+ },
+ {
+  "iso": "AT",
+  "name": "Austria",
+  "population": 8979894,
+  "area_km2": 83878.99,
+  "continent": "Europe"
+ },
+ {
+  "iso": "AZ",
+  "name": "Azerbaijan",
+  "population": 10180770,
+  "area_km2": 86600.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "BH",
+  "name": "Bahrain",
+  "population": 1569666,
+  "area_km2": 786.5,
+  "continent": "Asia"
+ },
+ {
+  "iso": "BD",
+  "name": "Bangladesh",
+  "population": 171466990,
+  "area_km2": 147570.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "BB",
+  "name": "Barbados",
+  "population": 303431,
+  "area_km2": 439.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "BY",
+  "name": "Belarus",
+  "population": 9056080,
+  "area_km2": 207596.76,
+  "continent": "Europe"
+ },
+ {
+  "iso": "BE",
+  "name": "Belgium",
+  "population": 11825551,
+  "area_km2": 30688.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "BZ",
+  "name": "Belize",
+  "population": 411106,
+  "area_km2": 22966.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "BJ",
+  "name": "Benin",
+  "population": 14111034,
+  "area_km2": 114763.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "BT",
+  "name": "Bhutan",
+  "population": 787424,
+  "area_km2": 38394.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "BO",
+  "name": "Bolivia",
+  "population": 12244159,
+  "area_km2": 1098581.0,
+  "continent": "South America"
+ },
+ {
+  "iso": "BA",
+  "name": "Bosnia and Herzegovina",
+  "population": 3816459,
+  "area_km2": 51209.2,
+  "continent": "Europe"
+ },
+ {
+  "iso": "BW",
+  "name": "Botswana",
+  "population": 2480244,
+  "area_km2": 581737.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "BR",
+  "name": "Brazil",
+  "population": 214211951,
+  "area_km2": 8509360.85,
+  "continent": "South America"
+ },
+ {
+  "iso": "BN",
+  "name": "Brunei",
+  "population": 458949,
+  "area_km2": 5765.313533,
+  "continent": "Asia"
+ },
+ {
+  "iso": "BG",
+  "name": "Bulgaria",
+  "population": 6423207,
+  "area_km2": 110993.6,
+  "continent": "Europe"
+ },
+ {
+  "iso": "BF",
+  "name": "Burkina Faso",
+  "population": 23025776,
+  "area_km2": 274200.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "BI",
+  "name": "Burundi",
+  "population": 13689450,
+  "area_km2": 27834.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "KH",
+  "name": "Cambodia",
+  "population": 17423880,
+  "area_km2": 181035.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "CM",
+  "name": "Cameroon",
+  "population": 28372687,
+  "area_km2": 475442.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "CA",
+  "name": "Canada",
+  "population": 36991981,
+  "area_km2": 9984670.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "CV",
+  "name": "Cape Verde",
+  "population": 555988,
+  "area_km2": 4033.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "CF",
+  "name": "Central African Republic",
+  "population": 5152421,
+  "area_km2": 622984.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "TD",
+  "name": "Chad",
+  "population": 19319064,
+  "area_km2": 1284000.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "CL",
+  "name": "Chile",
+  "population": 19458000,
+  "area_km2": 756102.0,
+  "continent": "South America"
+ },
+ {
+  "iso": "CO",
+  "name": "Colombia",
+  "population": 52321152,
+  "area_km2": 1141748.0,
+  "continent": "South America"
+ },
+ {
+  "iso": "KM",
+  "name": "Comoros",
+  "population": 902348,
+  "area_km2": 2034.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "CK",
+  "name": "Cook Islands",
+  "population": 14222,
+  "area_km2": 240.0,
+  "continent": "Insular Oceania"
+ },
+ {
+  "iso": "CR",
+  "name": "Costa Rica",
+  "population": 5265575,
+  "area_km2": 51179.92,
+  "continent": "North America"
+ },
+ {
+  "iso": "HR",
+  "name": "Croatia",
+  "population": 3871833,
+  "area_km2": 56594.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "CU",
+  "name": "Cuba",
+  "population": 10985974,
+  "area_km2": 109884.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "CW",
+  "name": "Curaçao",
+  "population": 152849,
+  "area_km2": 444.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "CY",
+  "name": "Cyprus",
+  "population": 1344976,
+  "area_km2": 9242.45,
+  "continent": "Europe"
+ },
+ {
+  "iso": "CZ",
+  "name": "Czech Republic",
+  "population": 10909500,
+  "area_km2": 78871.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "CD",
+  "name": "Democratic Republic of the Congo",
+  "population": 105789731,
+  "area_km2": 2345410.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "DK",
+  "name": "Denmark",
+  "population": 5822863,
+  "area_km2": 42925.46,
+  "continent": "Europe"
+ },
+ {
+  "iso": "DJ",
+  "name": "Djibouti",
+  "population": 1152944,
+  "area_km2": 23200.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "DM",
+  "name": "Dominica",
+  "population": 74656,
+  "area_km2": 751.096551,
+  "continent": "North America"
+ },
+ {
+  "iso": "DO",
+  "name": "Dominican Republic",
+  "population": 10760028,
+  "area_km2": 48670.82,
+  "continent": "North America"
+ },
+ {
+  "iso": "EC",
+  "name": "Ecuador",
+  "population": 16938986,
+  "area_km2": 257204.27,
+  "continent": "South America"
+ },
+ {
+  "iso": "EG",
+  "name": "Egypt",
+  "population": 114535772,
+  "area_km2": 1010407.87,
+  "continent": "Africa"
+ },
+ {
+  "iso": "SV",
+  "name": "El Salvador",
+  "population": 6029976,
+  "area_km2": 21041.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "GQ",
+  "name": "Equatorial Guinea",
+  "population": 1847549,
+  "area_km2": 28051.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "ER",
+  "name": "Eritrea",
+  "population": 3497000,
+  "area_km2": 117600.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "EE",
+  "name": "Estonia",
+  "population": 1369995,
+  "area_km2": 45335.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "SZ",
+  "name": "Eswatini",
+  "population": 1230506,
+  "area_km2": 17364.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "ET",
+  "name": "Ethiopia",
+  "population": 128691692,
+  "area_km2": 1129819.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "FO",
+  "name": "Faroe Islands",
+  "population": 54149,
+  "area_km2": 1399.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "FM",
+  "name": "Federated States of Micronesia",
+  "population": 75817,
+  "area_km2": 702.0,
+  "continent": "Oceania"
+ },
+ {
+  "iso": "FJ",
+  "name": "Fiji",
+  "population": 926276,
+  "area_km2": 18274.0,
+  "continent": "Insular Oceania"
+ },
+ {
+  "iso": "FI",
+  "name": "Finland",
+  "population": 5652881,
+  "area_km2": 338478.34,
+  "continent": "Europe"
+ },
+ {
+  "iso": "FR",
+  "name": "France",
+  "population": 68605616,
+  "area_km2": 643801.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "GA",
+  "name": "Gabon",
+  "population": 2025137,
+  "area_km2": 267667.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "GE",
+  "name": "Georgia",
+  "population": 3929581,
+  "area_km2": 69700.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "DE",
+  "name": "Germany",
+  "population": 83467117,
+  "area_km2": 357587.77,
+  "continent": "Europe"
+ },
+ {
+  "iso": "GH",
+  "name": "Ghana",
+  "population": 32833031,
+  "area_km2": 238535.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "GI",
+  "name": "Gibraltar",
+  "population": 34003,
+  "area_km2": 6.8,
+  "continent": "Europe"
+ },
+ {
+  "iso": "GR",
+  "name": "Greece",
+  "population": 10482487,
+  "area_km2": 131957.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "GL",
+  "name": "Greenland",
+  "population": 56609,
+  "area_km2": 2166086.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "GD",
+  "name": "Grenada",
+  "population": 114299,
+  "area_km2": 348.5,
+  "continent": "North America"
+ },
+ {
+  "iso": "GT",
+  "name": "Guatemala",
+  "population": 17263239,
+  "area_km2": 108889.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "GN",
+  "name": "Guinea",
+  "population": 17521167,
+  "area_km2": 245857.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "GW",
+  "name": "Guinea-Bissau",
+  "population": 1861283,
+  "area_km2": 36125.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "GY",
+  "name": "Guyana",
+  "population": 878674,
+  "area_km2": 214970.0,
+  "continent": "South America"
+ },
+ {
+  "iso": "HT",
+  "name": "Haiti",
+  "population": 10981229,
+  "area_km2": 27750.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "HN",
+  "name": "Honduras",
+  "population": 8303771,
+  "area_km2": 112492.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "HU",
+  "name": "Hungary",
+  "population": 9603634,
+  "area_km2": 93011.4,
+  "continent": "Europe"
+ },
+ {
+  "iso": "IS",
+  "name": "Iceland",
+  "population": 364260,
+  "area_km2": 103004.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "IN",
+  "name": "India",
+  "population": 1326093247,
+  "area_km2": 3287593.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "ID",
+  "name": "Indonesia",
+  "population": 275439000,
+  "area_km2": 1916907.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "IR",
+  "name": "Iran",
+  "population": 92417700,
+  "area_km2": 1648195.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "IQ",
+  "name": "Iraq",
+  "population": 38274618,
+  "area_km2": 437072.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "IE",
+  "name": "Ireland",
+  "population": 5149139,
+  "area_km2": 69797.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "IL",
+  "name": "Israel",
+  "population": 9840000,
+  "area_km2": 20770.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "IT",
+  "name": "Italy",
+  "population": 58850717,
+  "area_km2": 302068.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "CI",
+  "name": "Ivory Coast",
+  "population": 31165654,
+  "area_km2": 322463.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "JM",
+  "name": "Jamaica",
+  "population": 2697983,
+  "area_km2": 10991.90954,
+  "continent": "North America"
+ },
+ {
+  "iso": "JP",
+  "name": "Japan",
+  "population": 123802000,
+  "area_km2": 377973.68,
+  "continent": "Asia"
+ },
+ {
+  "iso": "JO",
+  "name": "Jordan",
+  "population": 10428241,
+  "area_km2": 89341.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "KZ",
+  "name": "Kazakhstan",
+  "population": 20139914,
+  "area_km2": 2724910.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "KE",
+  "name": "Kenya",
+  "population": 48468138,
+  "area_km2": 581309.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "NL",
+  "name": "Kingdom of the Netherlands",
+  "population": 17100715,
+  "area_km2": 42201.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "KI",
+  "name": "Kiribati",
+  "population": 134518,
+  "area_km2": 811.0,
+  "continent": "Insular Oceania"
+ },
+ {
+  "iso": "XK",
+  "name": "Kosovo",
+  "population": 1586659,
+  "area_km2": 10909.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "KW",
+  "name": "Kuwait",
+  "population": 4464000,
+  "area_km2": 17818.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "KG",
+  "name": "Kyrgyzstan",
+  "population": 7281800,
+  "area_km2": 199951.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "LA",
+  "name": "Laos",
+  "population": 6858160,
+  "area_km2": 236800.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "LV",
+  "name": "Latvia",
+  "population": 1845096,
+  "area_km2": 64593.77,
+  "continent": "Europe"
+ },
+ {
+  "iso": "LB",
+  "name": "Lebanon",
+  "population": 6100075,
+  "area_km2": 10452.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "LS",
+  "name": "Lesotho",
+  "population": 2007201,
+  "area_km2": 30355.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "LR",
+  "name": "Liberia",
+  "population": 5214030,
+  "area_km2": 111369.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "LY",
+  "name": "Libya",
+  "population": 7381023,
+  "area_km2": 1759540.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "LI",
+  "name": "Liechtenstein",
+  "population": 37922,
+  "area_km2": 160.5,
+  "continent": "Europe"
+ },
+ {
+  "iso": "LT",
+  "name": "Lithuania",
+  "population": 2860002,
+  "area_km2": 65300.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "LU",
+  "name": "Luxembourg",
+  "population": 690959,
+  "area_km2": 2593.05,
+  "continent": "Europe"
+ },
+ {
+  "iso": "MG",
+  "name": "Madagascar",
+  "population": 31964956,
+  "area_km2": 587295.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "MW",
+  "name": "Malawi",
+  "population": 17563749,
+  "area_km2": 118484.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "MY",
+  "name": "Malaysia",
+  "population": 34231700,
+  "area_km2": 330803.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "MV",
+  "name": "Maldives",
+  "population": 436330,
+  "area_km2": 298.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "ML",
+  "name": "Mali",
+  "population": 22395489,
+  "area_km2": 1241231.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "MT",
+  "name": "Malta",
+  "population": 553214,
+  "area_km2": 316.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "MH",
+  "name": "Marshall Islands",
+  "population": 53127,
+  "area_km2": 181.0,
+  "continent": "Oceania"
+ },
+ {
+  "iso": "MR",
+  "name": "Mauritania",
+  "population": 4736139,
+  "area_km2": 1030700.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "MU",
+  "name": "Mauritius",
+  "population": 1264613,
+  "area_km2": 2040.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "MX",
+  "name": "Mexico",
+  "population": 132274416,
+  "area_km2": 1964375.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "MD",
+  "name": "Moldova",
+  "population": 2409207,
+  "area_km2": 33843.5,
+  "continent": "Europe"
+ },
+ {
+  "iso": "MC",
+  "name": "Monaco",
+  "population": 38857,
+  "area_km2": 2.08,
+  "continent": "Europe"
+ },
+ {
+  "iso": "MN",
+  "name": "Mongolia",
+  "population": 3409939,
+  "area_km2": 1564116.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "ME",
+  "name": "Montenegro",
+  "population": 617213,
+  "area_km2": 13883.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "MA",
+  "name": "Morocco",
+  "population": 36828330,
+  "area_km2": 446550.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "MZ",
+  "name": "Mozambique",
+  "population": 29668834,
+  "area_km2": 801590.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "MM",
+  "name": "Myanmar",
+  "population": 53370609,
+  "area_km2": 676577.2,
+  "continent": "Asia"
+ },
+ {
+  "iso": "NA",
+  "name": "Namibia",
+  "population": 2533794,
+  "area_km2": 825615.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "NR",
+  "name": "Nauru",
+  "population": 13650,
+  "area_km2": 21.2,
+  "continent": "Oceania"
+ },
+ {
+  "iso": "NP",
+  "name": "Nepal",
+  "population": 29164578,
+  "area_km2": 147181.254346,
+  "continent": "Asia"
+ },
+ {
+  "iso": "AN",
+  "name": "Netherlands Antilles",
+  "population": 197041,
+  "area_km2": 800.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "NZ",
+  "name": "New Zealand",
+  "population": 5307800,
+  "area_km2": 268021.0,
+  "continent": "Oceania"
+ },
+ {
+  "iso": "NI",
+  "name": "Nicaragua",
+  "population": 5142098,
+  "area_km2": 120340.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "NE",
+  "name": "Niger",
+  "population": 21477348,
+  "area_km2": 1267000.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "NG",
+  "name": "Nigeria",
+  "population": 211400708,
+  "area_km2": 923768.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "NU",
+  "name": "Niue",
+  "population": 1821,
+  "area_km2": 260.0,
+  "continent": "Insular Oceania"
+ },
+ {
+  "iso": "KP",
+  "name": "North Korea",
+  "population": 26418204,
+  "area_km2": 120540.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "MK",
+  "name": "North Macedonia",
+  "population": 1836713,
+  "area_km2": 25713.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "NO",
+  "name": "Norway",
+  "population": 5627400,
+  "area_km2": 385207.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "OM",
+  "name": "Oman",
+  "population": 4829480,
+  "area_km2": 309500.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "PK",
+  "name": "Pakistan",
+  "population": 223773700,
+  "area_km2": 881913.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "PW",
+  "name": "Palau",
+  "population": 21729,
+  "area_km2": 465.550362,
+  "continent": "Insular Oceania"
+ },
+ {
+  "iso": "PS",
+  "name": "Palestine",
+  "population": 5227193,
+  "area_km2": 6020.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "PA",
+  "name": "Panama",
+  "population": 4570133,
+  "area_km2": 74177.3,
+  "continent": "North America"
+ },
+ {
+  "iso": "PG",
+  "name": "Papua New Guinea",
+  "population": 8935000,
+  "area_km2": 462840.0,
+  "continent": "Oceania"
+ },
+ {
+  "iso": "PY",
+  "name": "Paraguay",
+  "population": 6811297,
+  "area_km2": 406756.0,
+  "continent": "South America"
+ },
+ {
+  "iso": "CN",
+  "name": "People's Republic of China",
+  "population": 1404890000,
+  "area_km2": 9562910.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "PE",
+  "name": "Peru",
+  "population": 34157732,
+  "area_km2": 1285215.6,
+  "continent": "South America"
+ },
+ {
+  "iso": "PH",
+  "name": "Philippines",
+  "population": 112729484,
+  "area_km2": 343448.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "PL",
+  "name": "Poland",
+  "population": 37563071,
+  "area_km2": 312683.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "PT",
+  "name": "Portugal",
+  "population": 10347892,
+  "area_km2": 92225.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "QA",
+  "name": "Qatar",
+  "population": 2639211,
+  "area_km2": 11437.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "CG",
+  "name": "Republic of the Congo",
+  "population": 6142180,
+  "area_km2": 342000.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "RO",
+  "name": "Romania",
+  "population": 19053815,
+  "area_km2": 238397.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "RU",
+  "name": "Russia",
+  "population": 146119928,
+  "area_km2": 17098246.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "RW",
+  "name": "Rwanda",
+  "population": 14569341,
+  "area_km2": 26338.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "KN",
+  "name": "Saint Kitts and Nevis",
+  "population": 46922,
+  "area_km2": 271.95,
+  "continent": "North America"
+ },
+ {
+  "iso": "LC",
+  "name": "Saint Lucia",
+  "population": 167591,
+  "area_km2": 617.012867,
+  "continent": "North America"
+ },
+ {
+  "iso": "VC",
+  "name": "Saint Vincent and the Grenadines",
+  "population": 109296,
+  "area_km2": 389.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "WS",
+  "name": "Samoa",
+  "population": 200010,
+  "area_km2": 2842.0,
+  "continent": "Oceania"
+ },
+ {
+  "iso": "SM",
+  "name": "San Marino",
+  "population": 34167,
+  "area_km2": 61.2,
+  "continent": "Europe"
+ },
+ {
+  "iso": "SA",
+  "name": "Saudi Arabia",
+  "population": 33000000,
+  "area_km2": 2250000.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "SN",
+  "name": "Senegal",
+  "population": 16876720,
+  "area_km2": 196722.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "RS",
+  "name": "Serbia",
+  "population": 6605168,
+  "area_km2": 88499.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "SC",
+  "name": "Seychelles",
+  "population": 119773,
+  "area_km2": 459.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "SL",
+  "name": "Sierra Leone",
+  "population": 7557212,
+  "area_km2": 71740.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "SG",
+  "name": "Singapore",
+  "population": 5866139,
+  "area_km2": 719.1,
+  "continent": "Asia"
+ },
+ {
+  "iso": "SX",
+  "name": "Sint Maarten",
+  "population": 43847,
+  "area_km2": 34.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "SK",
+  "name": "Slovakia",
+  "population": 5409407,
+  "area_km2": 49033.720839,
+  "continent": "Europe"
+ },
+ {
+  "iso": "SI",
+  "name": "Slovenia",
+  "population": 2066880,
+  "area_km2": 20271.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "SB",
+  "name": "Solomon Islands",
+  "population": 611343,
+  "area_km2": 28400.0,
+  "continent": "Insular Oceania"
+ },
+ {
+  "iso": "SO",
+  "name": "Somalia",
+  "population": 11031386,
+  "area_km2": 637657.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "ZA",
+  "name": "South Africa",
+  "population": 62027503,
+  "area_km2": 1220813.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "KR",
+  "name": "South Korea",
+  "population": 51466201,
+  "area_km2": 100295.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "SS",
+  "name": "South Sudan",
+  "population": 12575714,
+  "area_km2": 644329.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "ES",
+  "name": "Spain",
+  "population": 48592909,
+  "area_km2": 505990.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "LK",
+  "name": "Sri Lanka",
+  "population": 21444000,
+  "area_km2": 65610.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "SD",
+  "name": "Sudan",
+  "population": 40533330,
+  "area_km2": 1878000.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "SR",
+  "name": "Suriname",
+  "population": 563402,
+  "area_km2": 163270.0,
+  "continent": "South America"
+ },
+ {
+  "iso": "SE",
+  "name": "Sweden",
+  "population": 10609460,
+  "area_km2": 447425.16,
+  "continent": "Europe"
+ },
+ {
+  "iso": "CH",
+  "name": "Switzerland",
+  "population": 9104063,
+  "area_km2": 41291.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "SY",
+  "name": "Syria",
+  "population": 23865423,
+  "area_km2": 185180.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "ST",
+  "name": "São Tomé and Príncipe",
+  "population": 204327,
+  "area_km2": 1001.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "TW",
+  "name": "Taiwan",
+  "population": 23262544,
+  "area_km2": 36197.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "TJ",
+  "name": "Tajikistan",
+  "population": 9504000,
+  "area_km2": 143100.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "TZ",
+  "name": "Tanzania",
+  "population": 57310019,
+  "area_km2": 947303.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "TH",
+  "name": "Thailand",
+  "population": 66188503,
+  "area_km2": 513119.5,
+  "continent": "Asia"
+ },
+ {
+  "iso": "BS",
+  "name": "The Bahamas",
+  "population": 399440,
+  "area_km2": 13878.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "GM",
+  "name": "The Gambia",
+  "population": 2639916,
+  "area_km2": 11300.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "TL",
+  "name": "Timor-Leste",
+  "population": 1400638,
+  "area_km2": 14918.72,
+  "continent": "Asia"
+ },
+ {
+  "iso": "TG",
+  "name": "Togo",
+  "population": 7797694,
+  "area_km2": 56785.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "TO",
+  "name": "Tonga",
+  "population": 108020,
+  "area_km2": 748.506563,
+  "continent": "Oceania"
+ },
+ {
+  "iso": "TT",
+  "name": "Trinidad and Tobago",
+  "population": 1369125,
+  "area_km2": 5128.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "TN",
+  "name": "Tunisia",
+  "population": 11565204,
+  "area_km2": 163610.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "TR",
+  "name": "Turkey",
+  "population": 85372377,
+  "area_km2": 783562.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "TM",
+  "name": "Turkmenistan",
+  "population": 6117933,
+  "area_km2": 491210.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "TV",
+  "name": "Tuvalu",
+  "population": 10643,
+  "area_km2": 25.63,
+  "continent": "Insular Oceania"
+ },
+ {
+  "iso": "UG",
+  "name": "Uganda",
+  "population": 47123531,
+  "area_km2": 241038.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "UA",
+  "name": "Ukraine",
+  "population": 41167335,
+  "area_km2": 603550.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "AE",
+  "name": "United Arab Emirates",
+  "population": 9890400,
+  "area_km2": 83600.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "GB",
+  "name": "United Kingdom",
+  "population": 67326569,
+  "area_km2": 242495.0,
+  "continent": "Europe"
+ },
+ {
+  "iso": "US",
+  "name": "United States",
+  "population": 340110988,
+  "area_km2": 9833517.0,
+  "continent": "North America"
+ },
+ {
+  "iso": "UY",
+  "name": "Uruguay",
+  "population": 3444263,
+  "area_km2": 176215.0,
+  "continent": "South America"
+ },
+ {
+  "iso": "UZ",
+  "name": "Uzbekistan",
+  "population": 34915100,
+  "area_km2": 448978.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "VU",
+  "name": "Vanuatu",
+  "population": 300019,
+  "area_km2": 12190.0,
+  "continent": "Insular Oceania"
+ },
+ {
+  "iso": "VA",
+  "name": "Vatican City",
+  "population": 949,
+  "area_km2": 0.44,
+  "continent": "Europe"
+ },
+ {
+  "iso": "VE",
+  "name": "Venezuela",
+  "population": 31250306,
+  "area_km2": 912050.0,
+  "continent": "South America"
+ },
+ {
+  "iso": "VN",
+  "name": "Vietnam",
+  "population": 96208984,
+  "area_km2": 331690.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "YE",
+  "name": "Yemen",
+  "population": 28250420,
+  "area_km2": 455503.0,
+  "continent": "Asia"
+ },
+ {
+  "iso": "ZM",
+  "name": "Zambia",
+  "population": 19610769,
+  "area_km2": 752618.0,
+  "continent": "Africa"
+ },
+ {
+  "iso": "ZW",
+  "name": "Zimbabwe",
+  "population": 15178979,
+  "area_km2": 390757.0,
+  "continent": "Africa"
+ }
+]

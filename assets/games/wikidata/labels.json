@@ -1,0 +1,5245 @@
+{
+ "AD": {
+  "de": {
+   "capital": "Andorra la Vella",
+   "country": "Andorra"
+  },
+  "es": {
+   "capital": "Andorra la Vieja",
+   "country": "Andorra"
+  },
+  "fr": {
+   "capital": "Andorre-la-Vieille",
+   "country": "Andorre"
+  },
+  "it": {
+   "capital": "Andorra la Vella",
+   "country": "Andorra"
+  },
+  "ko": {
+   "capital": "안도라라벨랴",
+   "country": "안도라"
+  },
+  "pt": {
+   "capital": "Andorra-a-Velha",
+   "country": "Andorra"
+  }
+ },
+ "AE": {
+  "de": {
+   "capital": "Abu Dhabi",
+   "country": "Vereinigte Arabische Emirate"
+  },
+  "es": {
+   "capital": "Abu Dhabi",
+   "country": "Emiratos Árabes Unidos"
+  },
+  "fr": {
+   "capital": "Abou Dabi",
+   "country": "Émirats arabes unis"
+  },
+  "it": {
+   "capital": "Abu Dhabi",
+   "country": "Emirati Arabi Uniti"
+  },
+  "ko": {
+   "capital": "아부다비",
+   "country": "아랍에미리트"
+  },
+  "pt": {
+   "capital": "Abu Dhabi",
+   "country": "Emirados Árabes Unidos"
+  }
+ },
+ "AF": {
+  "de": {
+   "capital": "Kabul",
+   "country": "Afghanistan"
+  },
+  "es": {
+   "capital": "Kabul",
+   "country": "Afganistán"
+  },
+  "fr": {
+   "capital": "Kaboul",
+   "country": "Afghanistan"
+  },
+  "it": {
+   "capital": "Kabul",
+   "country": "Afghanistan"
+  },
+  "ko": {
+   "capital": "카불",
+   "country": "아프가니스탄"
+  },
+  "pt": {
+   "capital": "Cabul",
+   "country": "Afeganistão"
+  }
+ },
+ "AG": {
+  "de": {
+   "country": "Antigua und Barbuda"
+  },
+  "es": {
+   "capital": "Saint John",
+   "country": "Antigua y Barbuda"
+  },
+  "fr": {
+   "capital": "Saint John's",
+   "country": "Antigua-et-Barbuda"
+  },
+  "it": {
+   "capital": "Saint John's",
+   "country": "Antigua e Barbuda"
+  },
+  "ko": {
+   "capital": "세인트존스",
+   "country": "앤티가 바부다"
+  },
+  "pt": {
+   "capital": "São João",
+   "country": "Antígua e Barbuda"
+  }
+ },
+ "AL": {
+  "de": {
+   "capital": "Tirana",
+   "country": "Albanien"
+  },
+  "es": {
+   "capital": "Tirana",
+   "country": "Albania"
+  },
+  "fr": {
+   "capital": "Tirana",
+   "country": "Albanie"
+  },
+  "it": {
+   "capital": "Tirana",
+   "country": "Albania"
+  },
+  "ko": {
+   "capital": "티라나",
+   "country": "알바니아"
+  },
+  "pt": {
+   "capital": "Tirana",
+   "country": "Albânia"
+  }
+ },
+ "AM": {
+  "de": {
+   "capital": "Jerewan",
+   "country": "Armenien"
+  },
+  "es": {
+   "capital": "Ereván",
+   "country": "Armenia"
+  },
+  "fr": {
+   "capital": "Erevan",
+   "country": "Arménie"
+  },
+  "it": {
+   "capital": "Erevan",
+   "country": "Armenia"
+  },
+  "ko": {
+   "capital": "예레반",
+   "country": "아르메니아"
+  },
+  "pt": {
+   "capital": "Erevã",
+   "country": "Arménia"
+  }
+ },
+ "AN": {
+  "de": {
+   "capital": "Willemstad",
+   "country": "Niederländische Antillen"
+  },
+  "es": {
+   "capital": "Willemstad",
+   "country": "Antillas Neerlandesas"
+  },
+  "fr": {
+   "capital": "Willemstad",
+   "country": "Antilles néerlandaises"
+  },
+  "it": {
+   "capital": "Willemstad",
+   "country": "Antille Olandesi"
+  },
+  "ko": {
+   "capital": "빌렘스타트",
+   "country": "네덜란드령 안틸레스"
+  },
+  "pt": {
+   "capital": "Willemstad",
+   "country": "Antilhas Neerlandesas"
+  }
+ },
+ "AO": {
+  "de": {
+   "capital": "Luanda",
+   "country": "Angola"
+  },
+  "es": {
+   "capital": "Luanda",
+   "country": "Angola"
+  },
+  "fr": {
+   "capital": "Luanda",
+   "country": "Angola"
+  },
+  "it": {
+   "capital": "Luanda",
+   "country": "Angola"
+  },
+  "ko": {
+   "capital": "루안다",
+   "country": "앙골라"
+  },
+  "pt": {
+   "capital": "Luanda",
+   "country": "Angola"
+  }
+ },
+ "AR": {
+  "de": {
+   "capital": "Buenos Aires",
+   "country": "Argentinien"
+  },
+  "es": {
+   "capital": "Buenos Aires",
+   "country": "Argentina"
+  },
+  "fr": {
+   "capital": "Buenos Aires",
+   "country": "Argentine"
+  },
+  "it": {
+   "capital": "Buenos Aires",
+   "country": "Argentina"
+  },
+  "ko": {
+   "capital": "부에노스아이레스",
+   "country": "아르헨티나"
+  },
+  "pt": {
+   "capital": "Buenos Aires",
+   "country": "Argentina"
+  }
+ },
+ "AT": {
+  "de": {
+   "capital": "Wien",
+   "country": "Österreich"
+  },
+  "es": {
+   "capital": "Viena",
+   "country": "Austria"
+  },
+  "fr": {
+   "capital": "Vienne",
+   "country": "Autriche"
+  },
+  "it": {
+   "capital": "Vienna",
+   "country": "Austria"
+  },
+  "ko": {
+   "capital": "빈",
+   "country": "오스트리아"
+  },
+  "pt": {
+   "capital": "Viena",
+   "country": "Áustria"
+  }
+ },
+ "AU": {
+  "de": {
+   "capital": "Canberra",
+   "country": "Australien"
+  },
+  "es": {
+   "capital": "Canberra",
+   "country": "Australia"
+  },
+  "fr": {
+   "capital": "Canberra",
+   "country": "Australie"
+  },
+  "it": {
+   "capital": "Canberra",
+   "country": "Australia"
+  },
+  "ko": {
+   "capital": "캔버라",
+   "country": "오스트레일리아"
+  },
+  "pt": {
+   "capital": "Camberra",
+   "country": "Austrália"
+  }
+ },
+ "AW": {
+  "de": {
+   "capital": "Oranjestad",
+   "country": "Aruba"
+  },
+  "es": {
+   "capital": "Oranjestad",
+   "country": "Aruba"
+  },
+  "fr": {
+   "capital": "Oranjestad",
+   "country": "Aruba"
+  },
+  "it": {
+   "capital": "Oranjestad",
+   "country": "Aruba"
+  },
+  "ko": {
+   "capital": "오라녜스타트",
+   "country": "아루바"
+  },
+  "pt": {
+   "capital": "Oranjestad",
+   "country": "Aruba"
+  }
+ },
+ "AZ": {
+  "de": {
+   "capital": "Baku",
+   "country": "Aserbaidschan"
+  },
+  "es": {
+   "capital": "Bakú",
+   "country": "Azerbaiyán"
+  },
+  "fr": {
+   "capital": "Bakou",
+   "country": "Azerbaïdjan"
+  },
+  "it": {
+   "capital": "Baku",
+   "country": "Azerbaigian"
+  },
+  "ko": {
+   "capital": "바쿠",
+   "country": "아제르바이잔"
+  },
+  "pt": {
+   "capital": "Baku",
+   "country": "Azerbaijão"
+  }
+ },
+ "BA": {
+  "de": {
+   "capital": "Sarajevo",
+   "country": "Bosnien und Herzegowina"
+  },
+  "es": {
+   "capital": "Sarajevo",
+   "country": "Bosnia y Herzegovina"
+  },
+  "fr": {
+   "capital": "Sarajevo",
+   "country": "Bosnie-Herzégovine"
+  },
+  "it": {
+   "capital": "Sarajevo",
+   "country": "Bosnia ed Erzegovina"
+  },
+  "ko": {
+   "capital": "사라예보",
+   "country": "보스니아 헤르체고비나"
+  },
+  "pt": {
+   "capital": "Sarajevo",
+   "country": "Bósnia e Herzegovina"
+  }
+ },
+ "BB": {
+  "de": {
+   "capital": "Bridgetown",
+   "country": "Barbados"
+  },
+  "es": {
+   "capital": "Bridgetown",
+   "country": "Barbados"
+  },
+  "fr": {
+   "capital": "Bridgetown",
+   "country": "Barbade"
+  },
+  "it": {
+   "capital": "Bridgetown",
+   "country": "Barbados"
+  },
+  "ko": {
+   "capital": "브리지타운",
+   "country": "바베이도스"
+  },
+  "pt": {
+   "capital": "Bridgetown",
+   "country": "Barbados"
+  }
+ },
+ "BD": {
+  "de": {
+   "capital": "Dhaka",
+   "country": "Bangladesch"
+  },
+  "es": {
+   "capital": "Daca",
+   "country": "Bangladés"
+  },
+  "fr": {
+   "capital": "Dacca",
+   "country": "Bangladesh"
+  },
+  "it": {
+   "capital": "Dacca",
+   "country": "Bangladesh"
+  },
+  "ko": {
+   "capital": "다카",
+   "country": "방글라데시"
+  },
+  "pt": {
+   "capital": "Daca",
+   "country": "Bangladesh"
+  }
+ },
+ "BE": {
+  "de": {
+   "capital": "Brüssel",
+   "country": "Belgien"
+  },
+  "es": {
+   "capital": "Bruselas",
+   "country": "Bélgica"
+  },
+  "fr": {
+   "capital": "Bruxelles",
+   "country": "Belgique"
+  },
+  "it": {
+   "capital": "Bruxelles",
+   "country": "Belgio"
+  },
+  "ko": {
+   "capital": "브뤼셀",
+   "country": "벨기에"
+  },
+  "pt": {
+   "capital": "Bruxelas",
+   "country": "Bélgica"
+  }
+ },
+ "BF": {
+  "de": {
+   "capital": "Ouagadougou",
+   "country": "Burkina Faso"
+  },
+  "es": {
+   "capital": "Uagadugú",
+   "country": "Burkina Faso"
+  },
+  "fr": {
+   "capital": "Ouagadougou",
+   "country": "Burkina Faso"
+  },
+  "it": {
+   "capital": "Ouagadougou",
+   "country": "Burkina Faso"
+  },
+  "ko": {
+   "capital": "와가두구",
+   "country": "부르키나파소"
+  },
+  "pt": {
+   "capital": "Uagadugu",
+   "country": "Burquina Fasso"
+  }
+ },
+ "BG": {
+  "de": {
+   "capital": "Sofia",
+   "country": "Bulgarien"
+  },
+  "es": {
+   "capital": "Sofía",
+   "country": "Bulgaria"
+  },
+  "fr": {
+   "capital": "Sofia",
+   "country": "Bulgarie"
+  },
+  "it": {
+   "capital": "Sofia",
+   "country": "Bulgaria"
+  },
+  "ko": {
+   "capital": "소피아",
+   "country": "불가리아"
+  },
+  "pt": {
+   "capital": "Sófia",
+   "country": "Bulgária"
+  }
+ },
+ "BH": {
+  "de": {
+   "capital": "Manama",
+   "country": "Bahrain"
+  },
+  "es": {
+   "capital": "Manama",
+   "country": "Baréin"
+  },
+  "fr": {
+   "capital": "Manama",
+   "country": "Bahreïn"
+  },
+  "it": {
+   "capital": "Manama",
+   "country": "Bahrein"
+  },
+  "ko": {
+   "capital": "마나마",
+   "country": "바레인"
+  },
+  "pt": {
+   "capital": "Manama",
+   "country": "Bahrein"
+  }
+ },
+ "BI": {
+  "de": {
+   "capital": "Gitega",
+   "country": "Burundi"
+  },
+  "es": {
+   "capital": "Guitega",
+   "country": "Burundi"
+  },
+  "fr": {
+   "capital": "Gitega",
+   "country": "Burundi"
+  },
+  "it": {
+   "capital": "Gitega",
+   "country": "Burundi"
+  },
+  "ko": {
+   "capital": "기테가",
+   "country": "부룬디"
+  },
+  "pt": {
+   "capital": "Guitega",
+   "country": "Burundi"
+  }
+ },
+ "BJ": {
+  "de": {
+   "capital": "Porto-Novo",
+   "country": "Benin"
+  },
+  "es": {
+   "capital": "Porto Novo",
+   "country": "Benín"
+  },
+  "fr": {
+   "capital": "Porto-Novo",
+   "country": "Bénin"
+  },
+  "it": {
+   "capital": "Porto-Novo",
+   "country": "Benin"
+  },
+  "ko": {
+   "capital": "포르토노보",
+   "country": "베냉"
+  },
+  "pt": {
+   "capital": "Porto Novo",
+   "country": "Benim"
+  }
+ },
+ "BN": {
+  "de": {
+   "capital": "Bandar Seri Begawan",
+   "country": "Brunei"
+  },
+  "es": {
+   "capital": "Bandar Seri Begawan",
+   "country": "Brunéi"
+  },
+  "fr": {
+   "capital": "Bandar Seri Begawan",
+   "country": "Brunei"
+  },
+  "it": {
+   "capital": "Bandar Seri Begawan",
+   "country": "Brunei"
+  },
+  "ko": {
+   "capital": "반다르스리브가완",
+   "country": "브루나이"
+  },
+  "pt": {
+   "capital": "Bandar Seri Begawan",
+   "country": "Brunei"
+  }
+ },
+ "BO": {
+  "de": {
+   "capital": "La Paz",
+   "country": "Bolivien"
+  },
+  "es": {
+   "capital": "La Paz",
+   "country": "Bolivia"
+  },
+  "fr": {
+   "capital": "La Paz",
+   "country": "Bolivie"
+  },
+  "it": {
+   "capital": "La Paz",
+   "country": "Bolivia"
+  },
+  "ko": {
+   "capital": "라파스",
+   "country": "볼리비아"
+  },
+  "pt": {
+   "capital": "La Paz",
+   "country": "Bolívia"
+  }
+ },
+ "BR": {
+  "de": {
+   "capital": "Brasília",
+   "country": "Brasilien"
+  },
+  "es": {
+   "capital": "Brasilia",
+   "country": "Brasil"
+  },
+  "fr": {
+   "capital": "Brasilia",
+   "country": "Brésil"
+  },
+  "it": {
+   "capital": "Brasilia",
+   "country": "Brasile"
+  },
+  "ko": {
+   "capital": "브라질리아",
+   "country": "브라질"
+  },
+  "pt": {
+   "capital": "Brasília",
+   "country": "Brasil"
+  }
+ },
+ "BS": {
+  "de": {
+   "capital": "Nassau",
+   "country": "Bahamas"
+  },
+  "es": {
+   "capital": "Nasáu",
+   "country": "Bahamas"
+  },
+  "fr": {
+   "capital": "Nassau",
+   "country": "Bahamas"
+  },
+  "it": {
+   "capital": "Nassau",
+   "country": "Bahamas"
+  },
+  "ko": {
+   "capital": "나소",
+   "country": "바하마"
+  },
+  "pt": {
+   "capital": "Nassau",
+   "country": "Bahamas"
+  }
+ },
+ "BT": {
+  "de": {
+   "capital": "Thimphu",
+   "country": "Bhutan"
+  },
+  "es": {
+   "capital": "Timbu",
+   "country": "Bután"
+  },
+  "fr": {
+   "capital": "Thimphou",
+   "country": "Bhoutan"
+  },
+  "it": {
+   "capital": "Thimphu",
+   "country": "Bhutan"
+  },
+  "ko": {
+   "capital": "팀부",
+   "country": "부탄"
+  },
+  "pt": {
+   "capital": "Thimbu",
+   "country": "Butão"
+  }
+ },
+ "BW": {
+  "de": {
+   "capital": "Gaborone",
+   "country": "Botswana"
+  },
+  "es": {
+   "capital": "Gaborone",
+   "country": "Botsuana"
+  },
+  "fr": {
+   "capital": "Gaborone",
+   "country": "Botswana"
+  },
+  "it": {
+   "capital": "Gaborone",
+   "country": "Botswana"
+  },
+  "ko": {
+   "capital": "가보로네",
+   "country": "보츠와나"
+  },
+  "pt": {
+   "capital": "Gaborone",
+   "country": "Botsuana"
+  }
+ },
+ "BY": {
+  "de": {
+   "capital": "Minsk",
+   "country": "Belarus"
+  },
+  "es": {
+   "capital": "Minsk",
+   "country": "Bielorrusia"
+  },
+  "fr": {
+   "capital": "Minsk",
+   "country": "Biélorussie"
+  },
+  "it": {
+   "capital": "Minsk",
+   "country": "Bielorussia"
+  },
+  "ko": {
+   "capital": "민스크",
+   "country": "벨라루스"
+  },
+  "pt": {
+   "capital": "Minsk",
+   "country": "Bielorrússia"
+  }
+ },
+ "BZ": {
+  "de": {
+   "capital": "Belmopan",
+   "country": "Belize"
+  },
+  "es": {
+   "capital": "Belmopán",
+   "country": "Belice"
+  },
+  "fr": {
+   "capital": "Belmopan",
+   "country": "Belize"
+  },
+  "it": {
+   "capital": "Belmopan",
+   "country": "Belize"
+  },
+  "ko": {
+   "capital": "벨모판",
+   "country": "벨리즈"
+  },
+  "pt": {
+   "capital": "Belmopan",
+   "country": "Belize"
+  }
+ },
+ "CA": {
+  "de": {
+   "capital": "Ottawa",
+   "country": "Kanada"
+  },
+  "es": {
+   "capital": "Ottawa",
+   "country": "Canadá"
+  },
+  "fr": {
+   "capital": "Ottawa",
+   "country": "Canada"
+  },
+  "it": {
+   "capital": "Ottawa",
+   "country": "Canada"
+  },
+  "ko": {
+   "capital": "오타와",
+   "country": "캐나다"
+  },
+  "pt": {
+   "capital": "Ottawa",
+   "country": "Canadá"
+  }
+ },
+ "CD": {
+  "de": {
+   "capital": "Kinshasa",
+   "country": "Demokratische Republik Kongo"
+  },
+  "es": {
+   "capital": "Kinsasa",
+   "country": "República Democrática del Congo"
+  },
+  "fr": {
+   "capital": "Kinshasa",
+   "country": "République démocratique du Congo"
+  },
+  "it": {
+   "capital": "Kinshasa",
+   "country": "Repubblica Democratica del Congo"
+  },
+  "ko": {
+   "capital": "킨샤사",
+   "country": "콩고 민주 공화국"
+  },
+  "pt": {
+   "capital": "Quinxassa",
+   "country": "República Democrática do Congo"
+  }
+ },
+ "CF": {
+  "de": {
+   "capital": "Bangui",
+   "country": "Zentralafrikanische Republik"
+  },
+  "es": {
+   "capital": "Bangui",
+   "country": "República Centroafricana"
+  },
+  "fr": {
+   "capital": "Bangui",
+   "country": "République centrafricaine"
+  },
+  "it": {
+   "capital": "Bangui",
+   "country": "Repubblica Centrafricana"
+  },
+  "ko": {
+   "capital": "방기",
+   "country": "중앙아프리카 공화국"
+  },
+  "pt": {
+   "capital": "Bangui",
+   "country": "República Centro-Africana"
+  }
+ },
+ "CG": {
+  "de": {
+   "capital": "Brazzaville",
+   "country": "Republik Kongo"
+  },
+  "es": {
+   "capital": "Brazzaville",
+   "country": "Congo"
+  },
+  "fr": {
+   "capital": "Brazzaville",
+   "country": "République du Congo"
+  },
+  "it": {
+   "capital": "Brazzaville",
+   "country": "Repubblica del Congo"
+  },
+  "ko": {
+   "capital": "브라자빌",
+   "country": "콩고 공화국"
+  },
+  "pt": {
+   "capital": "Brazavile",
+   "country": "República do Congo"
+  }
+ },
+ "CH": {
+  "de": {
+   "capital": "Bern",
+   "country": "Schweiz"
+  },
+  "es": {
+   "capital": "Berna",
+   "country": "Suiza"
+  },
+  "fr": {
+   "capital": "Berne",
+   "country": "Suisse"
+  },
+  "it": {
+   "capital": "Berna",
+   "country": "Svizzera"
+  },
+  "ko": {
+   "capital": "베른",
+   "country": "스위스"
+  },
+  "pt": {
+   "capital": "Berna",
+   "country": "Suíça"
+  }
+ },
+ "CI": {
+  "de": {
+   "capital": "Yamoussoukro",
+   "country": "Elfenbeinküste"
+  },
+  "es": {
+   "capital": "Yamusukro",
+   "country": "Costa de Marfil"
+  },
+  "fr": {
+   "capital": "Yamoussoukro",
+   "country": "Côte d'Ivoire"
+  },
+  "it": {
+   "capital": "Yamoussoukro",
+   "country": "Costa d'Avorio"
+  },
+  "ko": {
+   "capital": "야무수크로",
+   "country": "코트디부아르"
+  },
+  "pt": {
+   "capital": "Yamoussoukro",
+   "country": "Costa do Marfim"
+  }
+ },
+ "CK": {
+  "de": {
+   "capital": "Avarua",
+   "country": "Cookinseln"
+  },
+  "es": {
+   "capital": "Avarua",
+   "country": "Islas Cook"
+  },
+  "fr": {
+   "capital": "Avarua",
+   "country": "Îles Cook"
+  },
+  "it": {
+   "capital": "Avarua",
+   "country": "Isole Cook"
+  },
+  "ko": {
+   "capital": "아바루아",
+   "country": "쿡 제도"
+  },
+  "pt": {
+   "capital": "Avarua",
+   "country": "Ilhas Cook"
+  }
+ },
+ "CL": {
+  "de": {
+   "capital": "Santiago de Chile",
+   "country": "Chile"
+  },
+  "es": {
+   "capital": "Santiago de Chile",
+   "country": "Chile"
+  },
+  "fr": {
+   "capital": "Santiago",
+   "country": "Chili"
+  },
+  "it": {
+   "capital": "Santiago del Cile",
+   "country": "Cile"
+  },
+  "ko": {
+   "capital": "산티아고",
+   "country": "칠레"
+  },
+  "pt": {
+   "capital": "Santiago",
+   "country": "Chile"
+  }
+ },
+ "CM": {
+  "de": {
+   "capital": "Yaoundé",
+   "country": "Kamerun"
+  },
+  "es": {
+   "capital": "Yaundé",
+   "country": "Camerún"
+  },
+  "fr": {
+   "capital": "Yaoundé",
+   "country": "Cameroun"
+  },
+  "it": {
+   "capital": "Yaoundé",
+   "country": "Camerun"
+  },
+  "ko": {
+   "capital": "야운데",
+   "country": "카메룬"
+  },
+  "pt": {
+   "capital": "Iaundé",
+   "country": "Camarões"
+  }
+ },
+ "CN": {
+  "de": {
+   "capital": "Peking",
+   "country": "Volksrepublik China"
+  },
+  "es": {
+   "capital": "Pekín",
+   "country": "República Popular China"
+  },
+  "fr": {
+   "capital": "Pékin",
+   "country": "République populaire de Chine"
+  },
+  "it": {
+   "capital": "Pechino",
+   "country": "Cina"
+  },
+  "ko": {
+   "capital": "베이징시",
+   "country": "중화인민공화국"
+  },
+  "pt": {
+   "capital": "Pequim",
+   "country": "China"
+  }
+ },
+ "CO": {
+  "de": {
+   "capital": "Bogotá",
+   "country": "Kolumbien"
+  },
+  "es": {
+   "capital": "Bogotá",
+   "country": "Colombia"
+  },
+  "fr": {
+   "capital": "Bogota",
+   "country": "Colombie"
+  },
+  "it": {
+   "capital": "Bogotà",
+   "country": "Colombia"
+  },
+  "ko": {
+   "capital": "보고타",
+   "country": "콜롬비아"
+  },
+  "pt": {
+   "capital": "Bogotá",
+   "country": "Colômbia"
+  }
+ },
+ "CR": {
+  "de": {
+   "capital": "San José",
+   "country": "Costa Rica"
+  },
+  "es": {
+   "capital": "San José",
+   "country": "Costa Rica"
+  },
+  "fr": {
+   "capital": "San José",
+   "country": "Costa Rica"
+  },
+  "it": {
+   "capital": "San José",
+   "country": "Costa Rica"
+  },
+  "ko": {
+   "capital": "산호세",
+   "country": "코스타리카"
+  },
+  "pt": {
+   "capital": "San José",
+   "country": "Costa Rica"
+  }
+ },
+ "CU": {
+  "de": {
+   "capital": "Havanna",
+   "country": "Kuba"
+  },
+  "es": {
+   "capital": "La Habana",
+   "country": "Cuba"
+  },
+  "fr": {
+   "capital": "La Havane",
+   "country": "Cuba"
+  },
+  "it": {
+   "capital": "L'Avana",
+   "country": "Cuba"
+  },
+  "ko": {
+   "capital": "아바나",
+   "country": "쿠바"
+  },
+  "pt": {
+   "capital": "Havana",
+   "country": "Cuba"
+  }
+ },
+ "CV": {
+  "de": {
+   "capital": "Praia",
+   "country": "Kap Verde"
+  },
+  "es": {
+   "capital": "Praia",
+   "country": "Cabo Verde"
+  },
+  "fr": {
+   "capital": "Praia",
+   "country": "Cap-Vert"
+  },
+  "it": {
+   "capital": "Praia",
+   "country": "Capo Verde"
+  },
+  "ko": {
+   "capital": "프라이아",
+   "country": "카보베르데"
+  },
+  "pt": {
+   "capital": "Praia",
+   "country": "Cabo Verde"
+  }
+ },
+ "CW": {
+  "de": {
+   "capital": "Willemstad",
+   "country": "Curaçao"
+  },
+  "es": {
+   "capital": "Willemstad",
+   "country": "Curazao"
+  },
+  "fr": {
+   "capital": "Willemstad",
+   "country": "Curaçao"
+  },
+  "it": {
+   "capital": "Willemstad",
+   "country": "Curaçao"
+  },
+  "ko": {
+   "capital": "빌렘스타트",
+   "country": "퀴라소"
+  },
+  "pt": {
+   "capital": "Willemstad",
+   "country": "Curaçau"
+  }
+ },
+ "CY": {
+  "de": {
+   "capital": "Nikosia",
+   "country": "Zypern"
+  },
+  "es": {
+   "capital": "Nicosia",
+   "country": "Chipre"
+  },
+  "fr": {
+   "capital": "Nicosie",
+   "country": "Chypre"
+  },
+  "it": {
+   "capital": "Nicosia",
+   "country": "Cipro"
+  },
+  "ko": {
+   "capital": "니코시아",
+   "country": "키프로스"
+  },
+  "pt": {
+   "capital": "Nicósia",
+   "country": "Chipre"
+  }
+ },
+ "CZ": {
+  "de": {
+   "capital": "Prag",
+   "country": "Tschechien"
+  },
+  "es": {
+   "capital": "Praga",
+   "country": "República Checa"
+  },
+  "fr": {
+   "capital": "Prague",
+   "country": "Tchéquie"
+  },
+  "it": {
+   "capital": "Praga",
+   "country": "Repubblica Ceca"
+  },
+  "ko": {
+   "capital": "프라하",
+   "country": "체코"
+  },
+  "pt": {
+   "capital": "Praga",
+   "country": "Chéquia"
+  }
+ },
+ "DE": {
+  "de": {
+   "capital": "Berlin",
+   "country": "Deutschland"
+  },
+  "es": {
+   "capital": "Berlín",
+   "country": "Alemania"
+  },
+  "fr": {
+   "capital": "Berlin",
+   "country": "Allemagne"
+  },
+  "it": {
+   "capital": "Berlino",
+   "country": "Germania"
+  },
+  "ko": {
+   "capital": "베를린",
+   "country": "독일"
+  },
+  "pt": {
+   "capital": "Berlim",
+   "country": "Alemanha"
+  }
+ },
+ "DJ": {
+  "de": {
+   "capital": "Dschibuti",
+   "country": "Dschibuti"
+  },
+  "es": {
+   "capital": "Ciudad de Yibuti",
+   "country": "Yibuti"
+  },
+  "fr": {
+   "capital": "Djibouti",
+   "country": "Djibouti"
+  },
+  "it": {
+   "capital": "Gibuti",
+   "country": "Gibuti"
+  },
+  "ko": {
+   "capital": "지부티",
+   "country": "지부티"
+  },
+  "pt": {
+   "capital": "Djibouti",
+   "country": "Djibouti"
+  }
+ },
+ "DK": {
+  "de": {
+   "capital": "Kopenhagen",
+   "country": "Dänemark"
+  },
+  "es": {
+   "capital": "Copenhague",
+   "country": "Dinamarca"
+  },
+  "fr": {
+   "capital": "Copenhague",
+   "country": "Danemark"
+  },
+  "it": {
+   "capital": "Copenaghen",
+   "country": "Danimarca"
+  },
+  "ko": {
+   "capital": "코펜하겐",
+   "country": "덴마크"
+  },
+  "pt": {
+   "capital": "Copenhaga",
+   "country": "Dinamarca"
+  }
+ },
+ "DM": {
+  "de": {
+   "capital": "Roseau",
+   "country": "Dominica"
+  },
+  "es": {
+   "capital": "Roseau",
+   "country": "Dominica"
+  },
+  "fr": {
+   "capital": "Roseau",
+   "country": "Dominique"
+  },
+  "it": {
+   "capital": "Roseau",
+   "country": "Dominica"
+  },
+  "ko": {
+   "capital": "로조",
+   "country": "도미니카 연방"
+  },
+  "pt": {
+   "capital": "Roseau",
+   "country": "Dominica"
+  }
+ },
+ "DO": {
+  "de": {
+   "capital": "Santo Domingo",
+   "country": "Dominikanische Republik"
+  },
+  "es": {
+   "capital": "Santo Domingo",
+   "country": "República Dominicana"
+  },
+  "fr": {
+   "capital": "Saint-Domingue",
+   "country": "République dominicaine"
+  },
+  "it": {
+   "capital": "Santo Domingo",
+   "country": "Repubblica Dominicana"
+  },
+  "ko": {
+   "capital": "산토도밍고",
+   "country": "도미니카 공화국"
+  },
+  "pt": {
+   "capital": "São Domingos",
+   "country": "República Dominicana"
+  }
+ },
+ "DZ": {
+  "de": {
+   "capital": "Algier",
+   "country": "Algerien"
+  },
+  "es": {
+   "capital": "Argel",
+   "country": "Argelia"
+  },
+  "fr": {
+   "capital": "Alger",
+   "country": "Algérie"
+  },
+  "it": {
+   "capital": "Algeri",
+   "country": "Algeria"
+  },
+  "ko": {
+   "capital": "알제",
+   "country": "알제리"
+  },
+  "pt": {
+   "capital": "Argel",
+   "country": "Argélia"
+  }
+ },
+ "EC": {
+  "de": {
+   "capital": "Quito",
+   "country": "Ecuador"
+  },
+  "es": {
+   "capital": "Quito",
+   "country": "Ecuador"
+  },
+  "fr": {
+   "capital": "Quito",
+   "country": "Équateur"
+  },
+  "it": {
+   "capital": "Quito",
+   "country": "Ecuador"
+  },
+  "ko": {
+   "capital": "키토",
+   "country": "에콰도르"
+  },
+  "pt": {
+   "capital": "Quito",
+   "country": "Equador"
+  }
+ },
+ "EE": {
+  "de": {
+   "capital": "Tallinn",
+   "country": "Estland"
+  },
+  "es": {
+   "capital": "Tallin",
+   "country": "Estonia"
+  },
+  "fr": {
+   "capital": "Tallinn",
+   "country": "Estonie"
+  },
+  "it": {
+   "capital": "Tallinn",
+   "country": "Estonia"
+  },
+  "ko": {
+   "capital": "탈린",
+   "country": "에스토니아"
+  },
+  "pt": {
+   "capital": "Tallinn",
+   "country": "Estónia"
+  }
+ },
+ "EG": {
+  "de": {
+   "capital": "Kairo",
+   "country": "Ägypten"
+  },
+  "es": {
+   "capital": "El Cairo",
+   "country": "Egipto"
+  },
+  "fr": {
+   "capital": "Le Caire",
+   "country": "Égypte"
+  },
+  "it": {
+   "capital": "Il Cairo",
+   "country": "Egitto"
+  },
+  "ko": {
+   "capital": "카이로",
+   "country": "이집트"
+  },
+  "pt": {
+   "capital": "Cairo",
+   "country": "Egito"
+  }
+ },
+ "ER": {
+  "de": {
+   "capital": "Asmara",
+   "country": "Eritrea"
+  },
+  "es": {
+   "capital": "Asmara",
+   "country": "Eritrea"
+  },
+  "fr": {
+   "capital": "Asmara",
+   "country": "Érythrée"
+  },
+  "it": {
+   "capital": "Asmara",
+   "country": "Eritrea"
+  },
+  "ko": {
+   "capital": "아스마라",
+   "country": "에리트레아"
+  },
+  "pt": {
+   "capital": "Asmara",
+   "country": "Eritreia"
+  }
+ },
+ "ES": {
+  "de": {
+   "capital": "Madrid",
+   "country": "Spanien"
+  },
+  "es": {
+   "capital": "Madrid",
+   "country": "España"
+  },
+  "fr": {
+   "capital": "Madrid",
+   "country": "Espagne"
+  },
+  "it": {
+   "capital": "Madrid",
+   "country": "Spagna"
+  },
+  "ko": {
+   "capital": "마드리드",
+   "country": "스페인"
+  },
+  "pt": {
+   "capital": "Madrid",
+   "country": "Espanha"
+  }
+ },
+ "ET": {
+  "de": {
+   "capital": "Addis Abeba",
+   "country": "Äthiopien"
+  },
+  "es": {
+   "capital": "Adís Abeba",
+   "country": "Etiopía"
+  },
+  "fr": {
+   "capital": "Addis-Abeba",
+   "country": "Éthiopie"
+  },
+  "it": {
+   "capital": "Addis Abeba",
+   "country": "Etiopia"
+  },
+  "ko": {
+   "capital": "아디스아바바",
+   "country": "에티오피아"
+  },
+  "pt": {
+   "capital": "Adis Abeba",
+   "country": "Etiópia"
+  }
+ },
+ "FI": {
+  "de": {
+   "capital": "Helsinki",
+   "country": "Finnland"
+  },
+  "es": {
+   "capital": "Helsinki",
+   "country": "Finlandia"
+  },
+  "fr": {
+   "capital": "Helsinki",
+   "country": "Finlande"
+  },
+  "it": {
+   "capital": "Helsinki",
+   "country": "Finlandia"
+  },
+  "ko": {
+   "capital": "헬싱키",
+   "country": "핀란드"
+  },
+  "pt": {
+   "capital": "Helsínquia",
+   "country": "Finlândia"
+  }
+ },
+ "FJ": {
+  "de": {
+   "capital": "Suva",
+   "country": "Fidschi"
+  },
+  "es": {
+   "capital": "Suva",
+   "country": "Fiyi"
+  },
+  "fr": {
+   "capital": "Suva",
+   "country": "Fidji"
+  },
+  "it": {
+   "capital": "Suva",
+   "country": "Figi"
+  },
+  "ko": {
+   "capital": "수바",
+   "country": "피지"
+  },
+  "pt": {
+   "capital": "Suva",
+   "country": "Fiji"
+  }
+ },
+ "FM": {
+  "de": {
+   "capital": "Palikir",
+   "country": "Föderierte Staaten von Mikronesien"
+  },
+  "es": {
+   "capital": "Palikir",
+   "country": "Estados Federados de Micronesia"
+  },
+  "fr": {
+   "capital": "Palikir",
+   "country": "États fédérés de Micronésie"
+  },
+  "it": {
+   "capital": "Palikir",
+   "country": "Stati Federati di Micronesia"
+  },
+  "ko": {
+   "capital": "팔리키르",
+   "country": "미크로네시아 연방"
+  },
+  "pt": {
+   "capital": "Paliquir",
+   "country": "Micronésia"
+  }
+ },
+ "FO": {
+  "de": {
+   "capital": "Tórshavn",
+   "country": "Färöer"
+  },
+  "es": {
+   "capital": "Tórshavn",
+   "country": "Islas Feroe"
+  },
+  "fr": {
+   "capital": "Tórshavn",
+   "country": "îles Féroé"
+  },
+  "it": {
+   "capital": "Tórshavn",
+   "country": "Fær Øer"
+  },
+  "ko": {
+   "capital": "토르스하운",
+   "country": "페로 제도"
+  },
+  "pt": {
+   "capital": "Tórshavn",
+   "country": "Ilhas Feroe"
+  }
+ },
+ "FR": {
+  "de": {
+   "capital": "Paris",
+   "country": "Frankreich"
+  },
+  "es": {
+   "capital": "París",
+   "country": "Francia"
+  },
+  "fr": {
+   "capital": "Paris",
+   "country": "France"
+  },
+  "it": {
+   "capital": "Parigi",
+   "country": "Francia"
+  },
+  "ko": {
+   "capital": "파리",
+   "country": "프랑스"
+  },
+  "pt": {
+   "capital": "Paris",
+   "country": "França"
+  }
+ },
+ "GA": {
+  "de": {
+   "capital": "Libreville",
+   "country": "Gabun"
+  },
+  "es": {
+   "capital": "Libreville",
+   "country": "Gabón"
+  },
+  "fr": {
+   "capital": "Libreville",
+   "country": "Gabon"
+  },
+  "it": {
+   "capital": "Libreville",
+   "country": "Gabon"
+  },
+  "ko": {
+   "capital": "리브르빌",
+   "country": "가봉"
+  },
+  "pt": {
+   "capital": "Libreville",
+   "country": "Gabão"
+  }
+ },
+ "GB": {
+  "de": {
+   "capital": "London",
+   "country": "Vereinigtes Königreich"
+  },
+  "es": {
+   "capital": "Londres",
+   "country": "Reino Unido"
+  },
+  "fr": {
+   "capital": "Londres",
+   "country": "Royaume-Uni"
+  },
+  "it": {
+   "capital": "Londra",
+   "country": "Regno Unito"
+  },
+  "ko": {
+   "capital": "런던",
+   "country": "영국"
+  },
+  "pt": {
+   "capital": "Londres",
+   "country": "Reino Unido"
+  }
+ },
+ "GD": {
+  "de": {
+   "capital": "St. George’s",
+   "country": "Grenada"
+  },
+  "es": {
+   "capital": "Saint George",
+   "country": "Granada"
+  },
+  "fr": {
+   "capital": "Saint-Georges",
+   "country": "Grenade"
+  },
+  "it": {
+   "capital": "Saint George's",
+   "country": "Grenada"
+  },
+  "ko": {
+   "capital": "세인트조지스",
+   "country": "그레나다"
+  },
+  "pt": {
+   "capital": "São Jorge",
+   "country": "Granada"
+  }
+ },
+ "GE": {
+  "de": {
+   "capital": "Tiflis",
+   "country": "Georgien"
+  },
+  "es": {
+   "capital": "Tiflis",
+   "country": "Georgia"
+  },
+  "fr": {
+   "capital": "Tbilissi",
+   "country": "Géorgie"
+  },
+  "it": {
+   "capital": "Tbilisi",
+   "country": "Georgia"
+  },
+  "ko": {
+   "capital": "트빌리시",
+   "country": "조지아"
+  },
+  "pt": {
+   "capital": "Tiblíssi",
+   "country": "Geórgia"
+  }
+ },
+ "GH": {
+  "de": {
+   "capital": "Accra",
+   "country": "Ghana"
+  },
+  "es": {
+   "capital": "Acra",
+   "country": "Ghana"
+  },
+  "fr": {
+   "capital": "Accra",
+   "country": "Ghana"
+  },
+  "it": {
+   "capital": "Accra",
+   "country": "Ghana"
+  },
+  "ko": {
+   "capital": "아크라",
+   "country": "가나"
+  },
+  "pt": {
+   "capital": "Acra",
+   "country": "Gana"
+  }
+ },
+ "GI": {
+  "de": {
+   "capital": "Gibraltar",
+   "country": "Gibraltar"
+  },
+  "es": {
+   "capital": "Gibraltar",
+   "country": "Gibraltar"
+  },
+  "fr": {
+   "capital": "Gibraltar",
+   "country": "Gibraltar"
+  },
+  "it": {
+   "capital": "Gibilterra",
+   "country": "Gibilterra"
+  },
+  "ko": {
+   "capital": "지브롤터",
+   "country": "지브롤터"
+  },
+  "pt": {
+   "capital": "Gibraltar",
+   "country": "Gibraltar"
+  }
+ },
+ "GL": {
+  "de": {
+   "capital": "Nuuk",
+   "country": "Grönland"
+  },
+  "es": {
+   "capital": "Nuuk",
+   "country": "Groenlandia"
+  },
+  "fr": {
+   "capital": "Nuuk",
+   "country": "Groenland"
+  },
+  "it": {
+   "capital": "Nuuk",
+   "country": "Groenlandia"
+  },
+  "ko": {
+   "capital": "누크",
+   "country": "그린란드"
+  },
+  "pt": {
+   "capital": "Nuuk",
+   "country": "Gronelândia"
+  }
+ },
+ "GM": {
+  "de": {
+   "capital": "Banjul",
+   "country": "Gambia"
+  },
+  "es": {
+   "capital": "Banjul",
+   "country": "Gambia"
+  },
+  "fr": {
+   "capital": "Banjul",
+   "country": "Gambie"
+  },
+  "it": {
+   "capital": "Banjul",
+   "country": "Gambia"
+  },
+  "ko": {
+   "capital": "반줄",
+   "country": "감비아"
+  },
+  "pt": {
+   "capital": "Banjul",
+   "country": "Gâmbia"
+  }
+ },
+ "GN": {
+  "de": {
+   "capital": "Conakry",
+   "country": "Guinea"
+  },
+  "es": {
+   "capital": "Conakri",
+   "country": "Guinea"
+  },
+  "fr": {
+   "capital": "Conakry",
+   "country": "Guinée"
+  },
+  "it": {
+   "capital": "Conakry",
+   "country": "Guinea"
+  },
+  "ko": {
+   "capital": "코나크리",
+   "country": "기니"
+  },
+  "pt": {
+   "capital": "Conacri",
+   "country": "Guiné"
+  }
+ },
+ "GQ": {
+  "de": {
+   "capital": "Ciudad de la Paz",
+   "country": "Äquatorialguinea"
+  },
+  "es": {
+   "capital": "Ciudad de la Paz",
+   "country": "Guinea Ecuatorial"
+  },
+  "fr": {
+   "capital": "Ciudad de la Paz",
+   "country": "Guinée équatoriale"
+  },
+  "it": {
+   "capital": "Ciudad de la Paz",
+   "country": "Guinea Equatoriale"
+  },
+  "ko": {
+   "capital": "오얄라",
+   "country": "적도 기니"
+  },
+  "pt": {
+   "capital": "Ciudad de la Paz",
+   "country": "Guiné Equatorial"
+  }
+ },
+ "GR": {
+  "de": {
+   "capital": "Athen",
+   "country": "Griechenland"
+  },
+  "es": {
+   "capital": "Atenas",
+   "country": "Grecia"
+  },
+  "fr": {
+   "capital": "Athènes",
+   "country": "Grèce"
+  },
+  "it": {
+   "capital": "Atene",
+   "country": "Grecia"
+  },
+  "ko": {
+   "capital": "아테네",
+   "country": "그리스"
+  },
+  "pt": {
+   "capital": "Atenas",
+   "country": "Grécia"
+  }
+ },
+ "GT": {
+  "de": {
+   "capital": "Guatemala-Stadt",
+   "country": "Guatemala"
+  },
+  "es": {
+   "capital": "Ciudad de Guatemala",
+   "country": "Guatemala"
+  },
+  "fr": {
+   "capital": "Guatemala",
+   "country": "Guatemala"
+  },
+  "it": {
+   "capital": "Città del Guatemala",
+   "country": "Guatemala"
+  },
+  "ko": {
+   "capital": "과테말라시티",
+   "country": "과테말라"
+  },
+  "pt": {
+   "capital": "Cidade da Guatemala",
+   "country": "Guatemala"
+  }
+ },
+ "GW": {
+  "de": {
+   "capital": "Bissau",
+   "country": "Guinea-Bissau"
+  },
+  "es": {
+   "capital": "Bisáu",
+   "country": "Guinea-Bisáu"
+  },
+  "fr": {
+   "capital": "Bissau",
+   "country": "Guinée-Bissau"
+  },
+  "it": {
+   "capital": "Bissau",
+   "country": "Guinea-Bissau"
+  },
+  "ko": {
+   "capital": "비사우",
+   "country": "기니비사우"
+  },
+  "pt": {
+   "capital": "Bissau",
+   "country": "Guiné-Bissau"
+  }
+ },
+ "GY": {
+  "de": {
+   "capital": "Georgetown",
+   "country": "Guyana"
+  },
+  "es": {
+   "capital": "Georgetown",
+   "country": "Guyana"
+  },
+  "fr": {
+   "capital": "Georgetown",
+   "country": "Guyana"
+  },
+  "it": {
+   "capital": "Georgetown",
+   "country": "Guyana"
+  },
+  "ko": {
+   "capital": "조지타운",
+   "country": "가이아나"
+  },
+  "pt": {
+   "capital": "Georgetown",
+   "country": "Guiana"
+  }
+ },
+ "HN": {
+  "de": {
+   "capital": "Tegucigalpa",
+   "country": "Honduras"
+  },
+  "es": {
+   "capital": "Tegucigalpa",
+   "country": "Honduras"
+  },
+  "fr": {
+   "capital": "Tegucigalpa",
+   "country": "Honduras"
+  },
+  "it": {
+   "capital": "Tegucigalpa",
+   "country": "Honduras"
+  },
+  "ko": {
+   "capital": "테구시갈파",
+   "country": "온두라스"
+  },
+  "pt": {
+   "capital": "Tegucigalpa",
+   "country": "Honduras"
+  }
+ },
+ "HR": {
+  "de": {
+   "capital": "Zagreb",
+   "country": "Kroatien"
+  },
+  "es": {
+   "capital": "Zagreb",
+   "country": "Croacia"
+  },
+  "fr": {
+   "capital": "Zagreb",
+   "country": "Croatie"
+  },
+  "it": {
+   "capital": "Zagabria",
+   "country": "Croazia"
+  },
+  "ko": {
+   "capital": "자그레브",
+   "country": "크로아티아"
+  },
+  "pt": {
+   "capital": "Zagreb",
+   "country": "Croácia"
+  }
+ },
+ "HT": {
+  "de": {
+   "capital": "Port-au-Prince",
+   "country": "Haiti"
+  },
+  "es": {
+   "capital": "Puerto Príncipe",
+   "country": "Haití"
+  },
+  "fr": {
+   "capital": "Port-au-Prince",
+   "country": "Haïti"
+  },
+  "it": {
+   "capital": "Port-au-Prince",
+   "country": "Haiti"
+  },
+  "ko": {
+   "capital": "포르토프랭스",
+   "country": "아이티"
+  },
+  "pt": {
+   "capital": "Porto Príncipe",
+   "country": "Haiti"
+  }
+ },
+ "HU": {
+  "de": {
+   "capital": "Budapest",
+   "country": "Ungarn"
+  },
+  "es": {
+   "capital": "Budapest",
+   "country": "Hungría"
+  },
+  "fr": {
+   "capital": "Budapest",
+   "country": "Hongrie"
+  },
+  "it": {
+   "capital": "Budapest",
+   "country": "Ungheria"
+  },
+  "ko": {
+   "capital": "부다페스트",
+   "country": "헝가리"
+  },
+  "pt": {
+   "capital": "Budapeste",
+   "country": "Hungria"
+  }
+ },
+ "ID": {
+  "de": {
+   "capital": "Jakarta",
+   "country": "Indonesien"
+  },
+  "es": {
+   "capital": "Yakarta",
+   "country": "Indonesia"
+  },
+  "fr": {
+   "capital": "Jakarta",
+   "country": "Indonésie"
+  },
+  "it": {
+   "capital": "Giacarta",
+   "country": "Indonesia"
+  },
+  "ko": {
+   "capital": "자카르타",
+   "country": "인도네시아"
+  },
+  "pt": {
+   "capital": "Jacarta",
+   "country": "Indonésia"
+  }
+ },
+ "IE": {
+  "de": {
+   "capital": "Dublin",
+   "country": "Irland"
+  },
+  "es": {
+   "capital": "Dublín",
+   "country": "Irlanda"
+  },
+  "fr": {
+   "capital": "Dublin",
+   "country": "Irlande"
+  },
+  "it": {
+   "capital": "Dublino",
+   "country": "Irlanda"
+  },
+  "ko": {
+   "capital": "더블린",
+   "country": "아일랜드"
+  },
+  "pt": {
+   "capital": "Dublin",
+   "country": "Irlanda"
+  }
+ },
+ "IL": {
+  "de": {
+   "capital": "Jerusalem",
+   "country": "Israel"
+  },
+  "es": {
+   "capital": "Jerusalén",
+   "country": "Israel"
+  },
+  "fr": {
+   "capital": "Jérusalem",
+   "country": "Israël"
+  },
+  "it": {
+   "capital": "Gerusalemme",
+   "country": "Israele"
+  },
+  "ko": {
+   "capital": "예루살렘",
+   "country": "이스라엘"
+  },
+  "pt": {
+   "capital": "Jerusalém",
+   "country": "Israel"
+  }
+ },
+ "IN": {
+  "de": {
+   "capital": "Neu-Delhi",
+   "country": "Indien"
+  },
+  "es": {
+   "capital": "Nueva Delhi",
+   "country": "India"
+  },
+  "fr": {
+   "capital": "New Delhi",
+   "country": "Inde"
+  },
+  "it": {
+   "capital": "Nuova Delhi",
+   "country": "India"
+  },
+  "ko": {
+   "capital": "뉴델리",
+   "country": "인도"
+  },
+  "pt": {
+   "capital": "Nova Deli",
+   "country": "Índia"
+  }
+ },
+ "IQ": {
+  "de": {
+   "capital": "Bagdad",
+   "country": "Irak"
+  },
+  "es": {
+   "capital": "Bagdad",
+   "country": "Irak"
+  },
+  "fr": {
+   "capital": "Bagdad",
+   "country": "Irak"
+  },
+  "it": {
+   "capital": "Baghdad",
+   "country": "Iraq"
+  },
+  "ko": {
+   "capital": "바그다드",
+   "country": "이라크"
+  },
+  "pt": {
+   "capital": "Bagdá",
+   "country": "Iraque"
+  }
+ },
+ "IR": {
+  "de": {
+   "capital": "Teheran",
+   "country": "Iran"
+  },
+  "es": {
+   "capital": "Teherán",
+   "country": "Irán"
+  },
+  "fr": {
+   "capital": "Téhéran",
+   "country": "Iran"
+  },
+  "it": {
+   "capital": "Teheran",
+   "country": "Iran"
+  },
+  "ko": {
+   "capital": "테헤란",
+   "country": "이란"
+  },
+  "pt": {
+   "capital": "Teerão",
+   "country": "Irão"
+  }
+ },
+ "IS": {
+  "de": {
+   "capital": "Reykjavík",
+   "country": "Island"
+  },
+  "es": {
+   "capital": "Reikiavik",
+   "country": "Islandia"
+  },
+  "fr": {
+   "capital": "Reykjavik",
+   "country": "Islande"
+  },
+  "it": {
+   "capital": "Reykjavík",
+   "country": "Islanda"
+  },
+  "ko": {
+   "capital": "레이캬비크",
+   "country": "아이슬란드"
+  },
+  "pt": {
+   "capital": "Reykjavík",
+   "country": "Islândia"
+  }
+ },
+ "IT": {
+  "de": {
+   "capital": "Rom",
+   "country": "Italien"
+  },
+  "es": {
+   "capital": "Roma",
+   "country": "Italia"
+  },
+  "fr": {
+   "capital": "Rome",
+   "country": "Italie"
+  },
+  "it": {
+   "capital": "Roma",
+   "country": "Italia"
+  },
+  "ko": {
+   "capital": "로마",
+   "country": "이탈리아"
+  },
+  "pt": {
+   "capital": "Roma",
+   "country": "Itália"
+  }
+ },
+ "JM": {
+  "de": {
+   "capital": "Kingston",
+   "country": "Jamaika"
+  },
+  "es": {
+   "capital": "Kingston",
+   "country": "Jamaica"
+  },
+  "fr": {
+   "capital": "Kingston",
+   "country": "Jamaïque"
+  },
+  "it": {
+   "capital": "Kingston",
+   "country": "Giamaica"
+  },
+  "ko": {
+   "capital": "킹스턴",
+   "country": "자메이카"
+  },
+  "pt": {
+   "capital": "Kingston",
+   "country": "Jamaica"
+  }
+ },
+ "JO": {
+  "de": {
+   "capital": "Amman",
+   "country": "Jordanien"
+  },
+  "es": {
+   "capital": "Amán",
+   "country": "Jordania"
+  },
+  "fr": {
+   "capital": "Amman",
+   "country": "Jordanie"
+  },
+  "it": {
+   "capital": "Amman",
+   "country": "Giordania"
+  },
+  "ko": {
+   "capital": "암만",
+   "country": "요르단"
+  },
+  "pt": {
+   "capital": "Amã",
+   "country": "Jordânia"
+  }
+ },
+ "JP": {
+  "de": {
+   "capital": "Tokio",
+   "country": "Japan"
+  },
+  "es": {
+   "capital": "Tokio",
+   "country": "Japón"
+  },
+  "fr": {
+   "capital": "Tokyo",
+   "country": "Japon"
+  },
+  "it": {
+   "capital": "Tokyo",
+   "country": "Giappone"
+  },
+  "ko": {
+   "capital": "도쿄도",
+   "country": "일본"
+  },
+  "pt": {
+   "capital": "Tóquio",
+   "country": "Japão"
+  }
+ },
+ "KH": {
+  "de": {
+   "capital": "Phnom Penh",
+   "country": "Kambodscha"
+  },
+  "es": {
+   "capital": "Nom Pen",
+   "country": "Camboya"
+  },
+  "fr": {
+   "capital": "Phnom Penh",
+   "country": "Cambodge"
+  },
+  "it": {
+   "capital": "Phnom Penh",
+   "country": "Cambogia"
+  },
+  "ko": {
+   "capital": "프놈펜",
+   "country": "캄보디아"
+  },
+  "pt": {
+   "capital": "Phnom Penh",
+   "country": "Camboja"
+  }
+ },
+ "KM": {
+  "de": {
+   "capital": "Moroni",
+   "country": "Komoren"
+  },
+  "es": {
+   "capital": "Moroni",
+   "country": "Comoras"
+  },
+  "fr": {
+   "capital": "Moroni",
+   "country": "Comores"
+  },
+  "it": {
+   "capital": "Moroni",
+   "country": "Comore"
+  },
+  "ko": {
+   "capital": "모로니",
+   "country": "코모로"
+  },
+  "pt": {
+   "capital": "Moroni",
+   "country": "Comores"
+  }
+ },
+ "KN": {
+  "de": {
+   "capital": "Basseterre",
+   "country": "St. Kitts und Nevis"
+  },
+  "es": {
+   "capital": "Basseterre",
+   "country": "San Cristóbal y Nieves"
+  },
+  "fr": {
+   "capital": "Basseterre",
+   "country": "Saint-Christophe-et-Niévès"
+  },
+  "it": {
+   "capital": "Basseterre",
+   "country": "Saint Kitts e Nevis"
+  },
+  "ko": {
+   "capital": "바스테르",
+   "country": "세인트키츠 네비스"
+  },
+  "pt": {
+   "capital": "Basseterre",
+   "country": "São Cristóvão e Neves"
+  }
+ },
+ "KP": {
+  "de": {
+   "capital": "Pjöngjang",
+   "country": "Nordkorea"
+  },
+  "es": {
+   "capital": "Pionyang",
+   "country": "Corea del Norte"
+  },
+  "fr": {
+   "capital": "Pyongyang",
+   "country": "Corée du Nord"
+  },
+  "it": {
+   "capital": "Pyongyang",
+   "country": "Corea del Nord"
+  },
+  "ko": {
+   "capital": "평양시",
+   "country": "조선민주주의인민공화국"
+  },
+  "pt": {
+   "capital": "Pyongyang",
+   "country": "Coreia do Norte"
+  }
+ },
+ "KR": {
+  "de": {
+   "capital": "Seoul",
+   "country": "Südkorea"
+  },
+  "es": {
+   "capital": "Seúl",
+   "country": "Corea del Sur"
+  },
+  "fr": {
+   "capital": "Séoul",
+   "country": "Corée du Sud"
+  },
+  "it": {
+   "capital": "Seul",
+   "country": "Corea del Sud"
+  },
+  "ko": {
+   "capital": "서울특별시",
+   "country": "대한민국"
+  },
+  "pt": {
+   "capital": "Seul",
+   "country": "Coreia do Sul"
+  }
+ },
+ "KW": {
+  "de": {
+   "capital": "Kuweit-Stadt",
+   "country": "Kuwait"
+  },
+  "es": {
+   "capital": "Ciudad de Kuwait",
+   "country": "Kuwait"
+  },
+  "fr": {
+   "capital": "Koweït",
+   "country": "Koweït"
+  },
+  "it": {
+   "capital": "Al Kuwait",
+   "country": "Kuwait"
+  },
+  "ko": {
+   "capital": "쿠웨이트 시",
+   "country": "쿠웨이트"
+  },
+  "pt": {
+   "capital": "Kuwait",
+   "country": "Kuwait"
+  }
+ },
+ "KZ": {
+  "de": {
+   "capital": "Astana",
+   "country": "Kasachstan"
+  },
+  "es": {
+   "capital": "Astaná",
+   "country": "Kazajistán"
+  },
+  "fr": {
+   "capital": "Astana",
+   "country": "Kazakhstan"
+  },
+  "it": {
+   "capital": "Astana",
+   "country": "Kazakistan"
+  },
+  "ko": {
+   "capital": "아스타나",
+   "country": "카자흐스탄"
+  },
+  "pt": {
+   "capital": "Astana",
+   "country": "Cazaquistão"
+  }
+ },
+ "LA": {
+  "de": {
+   "capital": "Vientiane",
+   "country": "Laos"
+  },
+  "es": {
+   "capital": "Vientián",
+   "country": "Laos"
+  },
+  "fr": {
+   "capital": "Vientiane",
+   "country": "Laos"
+  },
+  "it": {
+   "capital": "Vientiane",
+   "country": "Laos"
+  },
+  "ko": {
+   "capital": "비엔티안",
+   "country": "라오스"
+  },
+  "pt": {
+   "capital": "Vienciana",
+   "country": "Laos"
+  }
+ },
+ "LB": {
+  "de": {
+   "capital": "Beirut",
+   "country": "Libanon"
+  },
+  "es": {
+   "capital": "Beirut",
+   "country": "Líbano"
+  },
+  "fr": {
+   "capital": "Beyrouth",
+   "country": "Liban"
+  },
+  "it": {
+   "capital": "Beirut",
+   "country": "Libano"
+  },
+  "ko": {
+   "capital": "베이루트",
+   "country": "레바논"
+  },
+  "pt": {
+   "capital": "Beirute",
+   "country": "Líbano"
+  }
+ },
+ "LC": {
+  "de": {
+   "capital": "Castries",
+   "country": "St. Lucia"
+  },
+  "es": {
+   "capital": "Castries",
+   "country": "Santa Lucía"
+  },
+  "fr": {
+   "capital": "Castries",
+   "country": "Sainte-Lucie"
+  },
+  "it": {
+   "capital": "Castries",
+   "country": "Saint Lucia"
+  },
+  "ko": {
+   "capital": "캐스트리스",
+   "country": "세인트루시아"
+  },
+  "pt": {
+   "capital": "Castries",
+   "country": "Santa Lúcia"
+  }
+ },
+ "LI": {
+  "de": {
+   "capital": "Vaduz",
+   "country": "Liechtenstein"
+  },
+  "es": {
+   "capital": "Vaduz",
+   "country": "Liechtenstein"
+  },
+  "fr": {
+   "capital": "Vaduz",
+   "country": "Liechtenstein"
+  },
+  "it": {
+   "capital": "Vaduz",
+   "country": "Liechtenstein"
+  },
+  "ko": {
+   "capital": "파두츠",
+   "country": "리히텐슈타인"
+  },
+  "pt": {
+   "capital": "Vaduz",
+   "country": "Liechtenstein"
+  }
+ },
+ "LK": {
+  "de": {
+   "capital": "Colombo",
+   "country": "Sri Lanka"
+  },
+  "es": {
+   "capital": "Colombo",
+   "country": "Sri Lanka"
+  },
+  "fr": {
+   "capital": "Colombo",
+   "country": "Sri Lanka"
+  },
+  "it": {
+   "capital": "Colombo",
+   "country": "Sri Lanka"
+  },
+  "ko": {
+   "capital": "콜롬보",
+   "country": "스리랑카"
+  },
+  "pt": {
+   "capital": "Colombo",
+   "country": "Sri Lanka"
+  }
+ },
+ "LR": {
+  "de": {
+   "capital": "Monrovia",
+   "country": "Liberia"
+  },
+  "es": {
+   "capital": "Monrovia",
+   "country": "Liberia"
+  },
+  "fr": {
+   "capital": "Monrovia",
+   "country": "Liberia"
+  },
+  "it": {
+   "capital": "Monrovia",
+   "country": "Liberia"
+  },
+  "ko": {
+   "capital": "몬로비아",
+   "country": "라이베리아"
+  },
+  "pt": {
+   "capital": "Monróvia",
+   "country": "Libéria"
+  }
+ },
+ "LS": {
+  "de": {
+   "capital": "Maseru",
+   "country": "Lesotho"
+  },
+  "es": {
+   "capital": "Maseru",
+   "country": "Lesoto"
+  },
+  "fr": {
+   "capital": "Maseru",
+   "country": "Lesotho"
+  },
+  "it": {
+   "capital": "Maseru",
+   "country": "Lesotho"
+  },
+  "ko": {
+   "capital": "마세루",
+   "country": "레소토"
+  },
+  "pt": {
+   "capital": "Maseru",
+   "country": "Lesoto"
+  }
+ },
+ "LT": {
+  "de": {
+   "capital": "Vilnius",
+   "country": "Litauen"
+  },
+  "es": {
+   "capital": "Vilna",
+   "country": "Lituania"
+  },
+  "fr": {
+   "capital": "Vilnius",
+   "country": "Lituanie"
+  },
+  "it": {
+   "capital": "Vilnius",
+   "country": "Lituania"
+  },
+  "ko": {
+   "capital": "빌뉴스",
+   "country": "리투아니아"
+  },
+  "pt": {
+   "capital": "Vilnius",
+   "country": "Lituânia"
+  }
+ },
+ "LU": {
+  "de": {
+   "capital": "Luxemburg",
+   "country": "Luxemburg"
+  },
+  "es": {
+   "capital": "Luxemburgo",
+   "country": "Luxemburgo"
+  },
+  "fr": {
+   "capital": "Luxembourg",
+   "country": "Luxembourg"
+  },
+  "it": {
+   "capital": "Lussemburgo",
+   "country": "Lussemburgo"
+  },
+  "ko": {
+   "capital": "룩셈부르크",
+   "country": "룩셈부르크"
+  },
+  "pt": {
+   "capital": "Luxemburgo",
+   "country": "Luxemburgo"
+  }
+ },
+ "LV": {
+  "de": {
+   "capital": "Riga",
+   "country": "Lettland"
+  },
+  "es": {
+   "capital": "Riga",
+   "country": "Letonia"
+  },
+  "fr": {
+   "capital": "Riga",
+   "country": "Lettonie"
+  },
+  "it": {
+   "capital": "Riga",
+   "country": "Lettonia"
+  },
+  "ko": {
+   "capital": "리가",
+   "country": "라트비아"
+  },
+  "pt": {
+   "capital": "Riga",
+   "country": "Letónia"
+  }
+ },
+ "LY": {
+  "de": {
+   "capital": "Tripolis",
+   "country": "Libyen"
+  },
+  "es": {
+   "capital": "Trípoli",
+   "country": "Libia"
+  },
+  "fr": {
+   "capital": "Tripoli",
+   "country": "Libye"
+  },
+  "it": {
+   "capital": "Tripoli",
+   "country": "Libia"
+  },
+  "ko": {
+   "capital": "트리폴리",
+   "country": "리비아"
+  },
+  "pt": {
+   "capital": "Trípoli",
+   "country": "Líbia"
+  }
+ },
+ "MA": {
+  "de": {
+   "capital": "Rabat",
+   "country": "Marokko"
+  },
+  "es": {
+   "capital": "Rabat",
+   "country": "Marruecos"
+  },
+  "fr": {
+   "capital": "Rabat",
+   "country": "Maroc"
+  },
+  "it": {
+   "capital": "Rabat",
+   "country": "Marocco"
+  },
+  "ko": {
+   "capital": "라바트",
+   "country": "모로코"
+  },
+  "pt": {
+   "capital": "Rabat",
+   "country": "Marrocos"
+  }
+ },
+ "MC": {
+  "de": {
+   "capital": "Monaco",
+   "country": "Monaco"
+  },
+  "es": {
+   "capital": "Mónaco",
+   "country": "Mónaco"
+  },
+  "fr": {
+   "capital": "Monaco",
+   "country": "Monaco"
+  },
+  "it": {
+   "capital": "Principato di Monaco",
+   "country": "Principato di Monaco"
+  },
+  "ko": {
+   "capital": "모나코",
+   "country": "모나코"
+  },
+  "pt": {
+   "capital": "Mónaco",
+   "country": "Mónaco"
+  }
+ },
+ "MD": {
+  "de": {
+   "capital": "Kischinau",
+   "country": "Moldau"
+  },
+  "es": {
+   "capital": "Chisináu",
+   "country": "Moldavia"
+  },
+  "fr": {
+   "capital": "Chișinău",
+   "country": "Moldavie"
+  },
+  "it": {
+   "capital": "Chișinău",
+   "country": "Moldavia"
+  },
+  "ko": {
+   "capital": "키시너우",
+   "country": "몰도바"
+  },
+  "pt": {
+   "capital": "Chișinău",
+   "country": "Moldávia"
+  }
+ },
+ "ME": {
+  "de": {
+   "capital": "Podgorica",
+   "country": "Montenegro"
+  },
+  "es": {
+   "capital": "Podgorica",
+   "country": "Montenegro"
+  },
+  "fr": {
+   "capital": "Podgorica",
+   "country": "Monténégro"
+  },
+  "it": {
+   "capital": "Podgorica",
+   "country": "Montenegro"
+  },
+  "ko": {
+   "capital": "포드고리차",
+   "country": "몬테네그로"
+  },
+  "pt": {
+   "capital": "Podgorica",
+   "country": "Montenegro"
+  }
+ },
+ "MG": {
+  "de": {
+   "capital": "Antananarivo",
+   "country": "Madagaskar"
+  },
+  "es": {
+   "capital": "Antananarivo",
+   "country": "Madagascar"
+  },
+  "fr": {
+   "capital": "Antananarivo",
+   "country": "Madagascar"
+  },
+  "it": {
+   "capital": "Antananarivo",
+   "country": "Madagascar"
+  },
+  "ko": {
+   "capital": "안타나나리보",
+   "country": "마다가스카르"
+  },
+  "pt": {
+   "capital": "Antananarivo",
+   "country": "Madagáscar"
+  }
+ },
+ "MH": {
+  "de": {
+   "capital": "Majuro",
+   "country": "Marshallinseln"
+  },
+  "es": {
+   "capital": "Majuro",
+   "country": "Islas Marshall"
+  },
+  "fr": {
+   "capital": "Majuro",
+   "country": "Îles Marshall"
+  },
+  "it": {
+   "capital": "Majuro",
+   "country": "Isole Marshall"
+  },
+  "ko": {
+   "capital": "마주로",
+   "country": "마셜 제도"
+  },
+  "pt": {
+   "capital": "Majuro",
+   "country": "Ilhas Marshall"
+  }
+ },
+ "MK": {
+  "de": {
+   "capital": "Skopje",
+   "country": "Nordmazedonien"
+  },
+  "es": {
+   "capital": "Skopie",
+   "country": "Macedonia del Norte"
+  },
+  "fr": {
+   "capital": "Skopje",
+   "country": "Macédoine du Nord"
+  },
+  "it": {
+   "capital": "Skopje",
+   "country": "Macedonia del Nord"
+  },
+  "ko": {
+   "capital": "스코페",
+   "country": "북마케도니아"
+  },
+  "pt": {
+   "capital": "Skopje",
+   "country": "Macedónia do Norte"
+  }
+ },
+ "ML": {
+  "de": {
+   "capital": "Bamako",
+   "country": "Mali"
+  },
+  "es": {
+   "capital": "Bamako",
+   "country": "Mali"
+  },
+  "fr": {
+   "capital": "Bamako",
+   "country": "Mali"
+  },
+  "it": {
+   "capital": "Bamako",
+   "country": "Mali"
+  },
+  "ko": {
+   "capital": "바마코",
+   "country": "말리"
+  },
+  "pt": {
+   "capital": "Bamako",
+   "country": "Mali"
+  }
+ },
+ "MM": {
+  "de": {
+   "capital": "Naypyidaw",
+   "country": "Myanmar"
+  },
+  "es": {
+   "capital": "Naipyidó",
+   "country": "Birmania"
+  },
+  "fr": {
+   "capital": "Naypyidaw",
+   "country": "Birmanie"
+  },
+  "it": {
+   "capital": "Naypyidaw",
+   "country": "Myanmar"
+  },
+  "ko": {
+   "capital": "네피도",
+   "country": "미얀마"
+  },
+  "pt": {
+   "capital": "Naypyidaw",
+   "country": "Myanmar"
+  }
+ },
+ "MN": {
+  "de": {
+   "capital": "Ulaanbaatar",
+   "country": "Mongolei"
+  },
+  "es": {
+   "capital": "Ulán Bator",
+   "country": "Mongolia"
+  },
+  "fr": {
+   "capital": "Oulan-Bator",
+   "country": "Mongolie"
+  },
+  "it": {
+   "capital": "Ulan Bator",
+   "country": "Mongolia"
+  },
+  "ko": {
+   "capital": "울란바타르",
+   "country": "몽골"
+  },
+  "pt": {
+   "capital": "Ulã Bator",
+   "country": "Mongólia"
+  }
+ },
+ "MR": {
+  "de": {
+   "capital": "Nouakchott",
+   "country": "Mauretanien"
+  },
+  "es": {
+   "capital": "Nuakchot",
+   "country": "Mauritania"
+  },
+  "fr": {
+   "capital": "Nouakchott",
+   "country": "Mauritanie"
+  },
+  "it": {
+   "capital": "Nouakchott",
+   "country": "Mauritania"
+  },
+  "ko": {
+   "capital": "누악쇼트",
+   "country": "모리타니"
+  },
+  "pt": {
+   "capital": "Nouakchott",
+   "country": "Mauritânia"
+  }
+ },
+ "MT": {
+  "de": {
+   "capital": "Valletta",
+   "country": "Malta"
+  },
+  "es": {
+   "capital": "La Valeta",
+   "country": "Malta"
+  },
+  "fr": {
+   "capital": "La Valette",
+   "country": "Malte"
+  },
+  "it": {
+   "capital": "La Valletta",
+   "country": "Malta"
+  },
+  "ko": {
+   "capital": "발레타",
+   "country": "몰타"
+  },
+  "pt": {
+   "capital": "Valeta",
+   "country": "Malta"
+  }
+ },
+ "MU": {
+  "de": {
+   "capital": "Port Louis",
+   "country": "Mauritius"
+  },
+  "es": {
+   "capital": "Port Louis",
+   "country": "Mauricio"
+  },
+  "fr": {
+   "capital": "Port-Louis",
+   "country": "Maurice"
+  },
+  "it": {
+   "capital": "Port Louis",
+   "country": "Mauritius"
+  },
+  "ko": {
+   "capital": "포트루이스",
+   "country": "모리셔스"
+  },
+  "pt": {
+   "capital": "Port Louis",
+   "country": "Maurícia"
+  }
+ },
+ "MV": {
+  "de": {
+   "capital": "Malé",
+   "country": "Malediven"
+  },
+  "es": {
+   "capital": "Malé",
+   "country": "Maldivas"
+  },
+  "fr": {
+   "capital": "Malé",
+   "country": "Maldives"
+  },
+  "it": {
+   "capital": "Male",
+   "country": "Maldive"
+  },
+  "ko": {
+   "capital": "말레",
+   "country": "몰디브"
+  },
+  "pt": {
+   "capital": "Malé",
+   "country": "Maldivas"
+  }
+ },
+ "MW": {
+  "de": {
+   "capital": "Lilongwe",
+   "country": "Malawi"
+  },
+  "es": {
+   "capital": "Lilongüe",
+   "country": "Malaui"
+  },
+  "fr": {
+   "capital": "Lilongwe",
+   "country": "Malawi"
+  },
+  "it": {
+   "capital": "Lilongwe",
+   "country": "Malawi"
+  },
+  "ko": {
+   "capital": "릴롱궤",
+   "country": "말라위"
+  },
+  "pt": {
+   "capital": "Lilongué",
+   "country": "Malawi"
+  }
+ },
+ "MX": {
+  "de": {
+   "capital": "Mexiko-Stadt",
+   "country": "Mexiko"
+  },
+  "es": {
+   "capital": "Ciudad de México",
+   "country": "México"
+  },
+  "fr": {
+   "capital": "Mexico",
+   "country": "Mexique"
+  },
+  "it": {
+   "capital": "Città del Messico",
+   "country": "Messico"
+  },
+  "ko": {
+   "capital": "멕시코시티",
+   "country": "멕시코"
+  },
+  "pt": {
+   "capital": "Cidade do México",
+   "country": "México"
+  }
+ },
+ "MY": {
+  "de": {
+   "capital": "Kuala Lumpur",
+   "country": "Malaysia"
+  },
+  "es": {
+   "capital": "Kuala Lumpur",
+   "country": "Malasia"
+  },
+  "fr": {
+   "capital": "Kuala Lumpur",
+   "country": "Malaisie"
+  },
+  "it": {
+   "capital": "Kuala Lumpur",
+   "country": "Malaysia"
+  },
+  "ko": {
+   "capital": "쿠알라룸푸르",
+   "country": "말레이시아"
+  },
+  "pt": {
+   "capital": "Kuala Lumpur",
+   "country": "Malásia"
+  }
+ },
+ "MZ": {
+  "de": {
+   "capital": "Maputo",
+   "country": "Mosambik"
+  },
+  "es": {
+   "capital": "Maputo",
+   "country": "Mozambique"
+  },
+  "fr": {
+   "capital": "Maputo",
+   "country": "Mozambique"
+  },
+  "it": {
+   "capital": "Maputo",
+   "country": "Mozambico"
+  },
+  "ko": {
+   "capital": "마푸투",
+   "country": "모잠비크"
+  },
+  "pt": {
+   "capital": "Maputo",
+   "country": "Moçambique"
+  }
+ },
+ "NA": {
+  "de": {
+   "capital": "Windhoek",
+   "country": "Namibia"
+  },
+  "es": {
+   "capital": "Windhoek",
+   "country": "Namibia"
+  },
+  "fr": {
+   "capital": "Windhoek",
+   "country": "Namibie"
+  },
+  "it": {
+   "capital": "Windhoek",
+   "country": "Namibia"
+  },
+  "ko": {
+   "capital": "빈트후크",
+   "country": "나미비아"
+  },
+  "pt": {
+   "capital": "Windhoek",
+   "country": "Namíbia"
+  }
+ },
+ "NE": {
+  "de": {
+   "capital": "Niamey",
+   "country": "Niger"
+  },
+  "es": {
+   "capital": "Niamey",
+   "country": "Níger"
+  },
+  "fr": {
+   "capital": "Niamey",
+   "country": "Niger"
+  },
+  "it": {
+   "capital": "Niamey",
+   "country": "Niger"
+  },
+  "ko": {
+   "capital": "니아메",
+   "country": "니제르"
+  },
+  "pt": {
+   "capital": "Niamey",
+   "country": "Níger"
+  }
+ },
+ "NG": {
+  "de": {
+   "country": "Nigeria"
+  },
+  "es": {
+   "capital": "Abuya",
+   "country": "Nigeria"
+  },
+  "fr": {
+   "capital": "Abuja",
+   "country": "Nigeria"
+  },
+  "it": {
+   "country": "Nigeria"
+  },
+  "ko": {
+   "capital": "아부자",
+   "country": "나이지리아"
+  },
+  "pt": {
+   "country": "Nigéria"
+  }
+ },
+ "NI": {
+  "de": {
+   "capital": "Managua",
+   "country": "Nicaragua"
+  },
+  "es": {
+   "capital": "Managua",
+   "country": "Nicaragua"
+  },
+  "fr": {
+   "capital": "Managua",
+   "country": "Nicaragua"
+  },
+  "it": {
+   "capital": "Managua",
+   "country": "Nicaragua"
+  },
+  "ko": {
+   "capital": "마나과",
+   "country": "니카라과"
+  },
+  "pt": {
+   "capital": "Managua",
+   "country": "Nicarágua"
+  }
+ },
+ "NL": {
+  "de": {
+   "capital": "Amsterdam",
+   "country": "Königreich der Niederlande"
+  },
+  "es": {
+   "capital": "Ámsterdam",
+   "country": "Reino de los Países Bajos"
+  },
+  "fr": {
+   "capital": "Amsterdam",
+   "country": "Royaume des Pays-Bas"
+  },
+  "it": {
+   "capital": "Amsterdam",
+   "country": "Regno dei Paesi Bassi"
+  },
+  "ko": {
+   "capital": "암스테르담",
+   "country": "네덜란드 왕국"
+  },
+  "pt": {
+   "capital": "Amesterdão",
+   "country": "Reino dos Países Baixos"
+  }
+ },
+ "NO": {
+  "de": {
+   "country": "Norwegen"
+  },
+  "es": {
+   "country": "Noruega"
+  },
+  "fr": {
+   "country": "Norvège"
+  },
+  "it": {
+   "country": "Norvegia"
+  },
+  "ko": {
+   "capital": "오슬로",
+   "country": "노르웨이"
+  },
+  "pt": {
+   "country": "Noruega"
+  }
+ },
+ "NP": {
+  "de": {
+   "capital": "Kathmandu",
+   "country": "Nepal"
+  },
+  "es": {
+   "capital": "Katmandú",
+   "country": "Nepal"
+  },
+  "fr": {
+   "capital": "Katmandou",
+   "country": "Népal"
+  },
+  "it": {
+   "capital": "Katmandu",
+   "country": "Nepal"
+  },
+  "ko": {
+   "capital": "카트만두",
+   "country": "네팔"
+  },
+  "pt": {
+   "capital": "Catmandu",
+   "country": "Nepal"
+  }
+ },
+ "NR": {
+  "de": {
+   "capital": "Yaren",
+   "country": "Naoero"
+  },
+  "es": {
+   "capital": "Yaren",
+   "country": "Nauru"
+  },
+  "fr": {
+   "capital": "Yaren",
+   "country": "Nauru"
+  },
+  "it": {
+   "capital": "Yaren",
+   "country": "Nauru"
+  },
+  "ko": {
+   "capital": "야렌구",
+   "country": "나우루"
+  },
+  "pt": {
+   "capital": "Yaren",
+   "country": "Naoero"
+  }
+ },
+ "NU": {
+  "de": {
+   "capital": "Alofi",
+   "country": "Niue"
+  },
+  "es": {
+   "capital": "Alofi",
+   "country": "Niue"
+  },
+  "fr": {
+   "capital": "Alofi",
+   "country": "Niue"
+  },
+  "it": {
+   "capital": "Alofi",
+   "country": "Niue"
+  },
+  "ko": {
+   "capital": "알로피",
+   "country": "니우에"
+  },
+  "pt": {
+   "capital": "Alofi",
+   "country": "Niue"
+  }
+ },
+ "NZ": {
+  "de": {
+   "capital": "Wellington",
+   "country": "Neuseeland"
+  },
+  "es": {
+   "capital": "Wellington",
+   "country": "Nueva Zelanda"
+  },
+  "fr": {
+   "capital": "Wellington",
+   "country": "Nouvelle-Zélande"
+  },
+  "it": {
+   "capital": "Wellington",
+   "country": "Nuova Zelanda"
+  },
+  "ko": {
+   "capital": "웰링턴",
+   "country": "뉴질랜드"
+  },
+  "pt": {
+   "capital": "Wellington",
+   "country": "Nova Zelândia"
+  }
+ },
+ "OM": {
+  "de": {
+   "capital": "Maskat",
+   "country": "Oman"
+  },
+  "es": {
+   "capital": "Mascate",
+   "country": "Omán"
+  },
+  "fr": {
+   "capital": "Mascate",
+   "country": "Oman"
+  },
+  "it": {
+   "capital": "Mascate",
+   "country": "Oman"
+  },
+  "ko": {
+   "capital": "무스카트",
+   "country": "오만"
+  },
+  "pt": {
+   "capital": "Mascate",
+   "country": "Omã"
+  }
+ },
+ "PA": {
+  "de": {
+   "capital": "Panama-Stadt",
+   "country": "Panama"
+  },
+  "es": {
+   "capital": "Ciudad de Panamá",
+   "country": "Panamá"
+  },
+  "fr": {
+   "capital": "Panama",
+   "country": "Panama"
+  },
+  "it": {
+   "capital": "Panama",
+   "country": "Panama"
+  },
+  "ko": {
+   "capital": "파나마시티",
+   "country": "파나마"
+  },
+  "pt": {
+   "capital": "Cidade do Panamá",
+   "country": "Panamá"
+  }
+ },
+ "PE": {
+  "de": {
+   "capital": "Lima",
+   "country": "Peru"
+  },
+  "es": {
+   "capital": "Lima",
+   "country": "Perú"
+  },
+  "fr": {
+   "capital": "Lima",
+   "country": "Pérou"
+  },
+  "it": {
+   "capital": "Lima",
+   "country": "Perù"
+  },
+  "ko": {
+   "capital": "리마",
+   "country": "페루"
+  },
+  "pt": {
+   "capital": "Lima",
+   "country": "Peru"
+  }
+ },
+ "PG": {
+  "de": {
+   "capital": "Port Moresby",
+   "country": "Papua-Neuguinea"
+  },
+  "es": {
+   "capital": "Puerto Moresby",
+   "country": "Papúa Nueva Guinea"
+  },
+  "fr": {
+   "capital": "Port Moresby",
+   "country": "Papouasie-Nouvelle-Guinée"
+  },
+  "it": {
+   "capital": "Port Moresby",
+   "country": "Papua Nuova Guinea"
+  },
+  "ko": {
+   "capital": "포트모르즈비",
+   "country": "파푸아뉴기니"
+  },
+  "pt": {
+   "capital": "Port Moresby",
+   "country": "Papua-Nova Guiné"
+  }
+ },
+ "PH": {
+  "de": {
+   "capital": "Manila",
+   "country": "Philippinen"
+  },
+  "es": {
+   "capital": "Manila",
+   "country": "Filipinas"
+  },
+  "fr": {
+   "capital": "Manille",
+   "country": "Philippines"
+  },
+  "it": {
+   "capital": "Manila",
+   "country": "Filippine"
+  },
+  "ko": {
+   "capital": "마닐라",
+   "country": "필리핀"
+  },
+  "pt": {
+   "capital": "Manila",
+   "country": "Filipinas"
+  }
+ },
+ "PK": {
+  "de": {
+   "capital": "Islamabad",
+   "country": "Pakistan"
+  },
+  "es": {
+   "capital": "Islamabad",
+   "country": "Pakistán"
+  },
+  "fr": {
+   "capital": "Islamabad",
+   "country": "Pakistan"
+  },
+  "it": {
+   "capital": "Islamabad",
+   "country": "Pakistan"
+  },
+  "ko": {
+   "capital": "이슬라마바드",
+   "country": "파키스탄"
+  },
+  "pt": {
+   "capital": "Islamabad",
+   "country": "Paquistão"
+  }
+ },
+ "PL": {
+  "de": {
+   "capital": "Warschau",
+   "country": "Polen"
+  },
+  "es": {
+   "capital": "Varsovia",
+   "country": "Polonia"
+  },
+  "fr": {
+   "capital": "Varsovie",
+   "country": "Pologne"
+  },
+  "it": {
+   "capital": "Varsavia",
+   "country": "Polonia"
+  },
+  "ko": {
+   "capital": "바르샤바",
+   "country": "폴란드"
+  },
+  "pt": {
+   "capital": "Varsóvia",
+   "country": "Polónia"
+  }
+ },
+ "PS": {
+  "de": {
+   "capital": "Ramallah",
+   "country": "Palästina"
+  },
+  "es": {
+   "capital": "Jerusalén Este",
+   "country": "Palestina"
+  },
+  "fr": {
+   "capital": "Jérusalem-Est",
+   "country": "État de Palestine"
+  },
+  "it": {
+   "capital": "Gerusalemme Est",
+   "country": "Stato di Palestina"
+  },
+  "ko": {
+   "capital": "동예루살렘",
+   "country": "팔레스타인"
+  },
+  "pt": {
+   "capital": "Jerusalém Oriental",
+   "country": "Estado da Palestina"
+  }
+ },
+ "PT": {
+  "de": {
+   "capital": "Lissabon",
+   "country": "Portugal"
+  },
+  "es": {
+   "capital": "Lisboa",
+   "country": "Portugal"
+  },
+  "fr": {
+   "capital": "Lisbonne",
+   "country": "Portugal"
+  },
+  "it": {
+   "capital": "Lisbona",
+   "country": "Portogallo"
+  },
+  "ko": {
+   "capital": "리스본",
+   "country": "포르투갈"
+  },
+  "pt": {
+   "capital": "Lisboa",
+   "country": "Portugal"
+  }
+ },
+ "PW": {
+  "de": {
+   "capital": "Ngerulmud",
+   "country": "Palau"
+  },
+  "es": {
+   "capital": "Ngerulmud",
+   "country": "Palaos"
+  },
+  "fr": {
+   "capital": "Ngerulmud",
+   "country": "Palaos"
+  },
+  "it": {
+   "capital": "Ngerulmud",
+   "country": "Palau"
+  },
+  "ko": {
+   "capital": "응게룰무드",
+   "country": "팔라우"
+  },
+  "pt": {
+   "capital": "Ngerulmud",
+   "country": "Palau"
+  }
+ },
+ "PY": {
+  "de": {
+   "capital": "Asunción",
+   "country": "Paraguay"
+  },
+  "es": {
+   "capital": "Asunción",
+   "country": "Paraguay"
+  },
+  "fr": {
+   "capital": "Asuncion",
+   "country": "Paraguay"
+  },
+  "it": {
+   "capital": "Asunción",
+   "country": "Paraguay"
+  },
+  "ko": {
+   "capital": "아순시온",
+   "country": "파라과이"
+  },
+  "pt": {
+   "capital": "Assunção",
+   "country": "Paraguai"
+  }
+ },
+ "RO": {
+  "de": {
+   "capital": "Bukarest",
+   "country": "Rumänien"
+  },
+  "es": {
+   "capital": "Bucarest",
+   "country": "Rumania"
+  },
+  "fr": {
+   "capital": "Bucarest",
+   "country": "Roumanie"
+  },
+  "it": {
+   "capital": "Bucarest",
+   "country": "Romania"
+  },
+  "ko": {
+   "capital": "부쿠레슈티",
+   "country": "루마니아"
+  },
+  "pt": {
+   "capital": "Bucareste",
+   "country": "Roménia"
+  }
+ },
+ "RS": {
+  "de": {
+   "capital": "Belgrad",
+   "country": "Serbien"
+  },
+  "es": {
+   "capital": "Belgrado",
+   "country": "Serbia"
+  },
+  "fr": {
+   "capital": "Belgrade",
+   "country": "Serbie"
+  },
+  "it": {
+   "capital": "Belgrado",
+   "country": "Serbia"
+  },
+  "ko": {
+   "capital": "베오그라드",
+   "country": "세르비아"
+  },
+  "pt": {
+   "capital": "Belgrado",
+   "country": "Sérvia"
+  }
+ },
+ "RU": {
+  "de": {
+   "capital": "Moskau",
+   "country": "Russland"
+  },
+  "es": {
+   "capital": "Moscú",
+   "country": "Rusia"
+  },
+  "fr": {
+   "capital": "Moscou",
+   "country": "Russie"
+  },
+  "it": {
+   "capital": "Mosca",
+   "country": "Russia"
+  },
+  "ko": {
+   "capital": "모스크바",
+   "country": "러시아"
+  },
+  "pt": {
+   "capital": "Moscovo",
+   "country": "Rússia"
+  }
+ },
+ "RW": {
+  "de": {
+   "capital": "Kigali",
+   "country": "Ruanda"
+  },
+  "es": {
+   "capital": "Kigali",
+   "country": "Ruanda"
+  },
+  "fr": {
+   "capital": "Kigali",
+   "country": "Rwanda"
+  },
+  "it": {
+   "capital": "Kigali",
+   "country": "Ruanda"
+  },
+  "ko": {
+   "capital": "키갈리",
+   "country": "르완다"
+  },
+  "pt": {
+   "capital": "Quigali",
+   "country": "Ruanda"
+  }
+ },
+ "SA": {
+  "de": {
+   "capital": "Riad",
+   "country": "Saudi-Arabien"
+  },
+  "es": {
+   "capital": "Riad",
+   "country": "Arabia Saudí"
+  },
+  "fr": {
+   "capital": "Riyad",
+   "country": "Arabie saoudite"
+  },
+  "it": {
+   "capital": "Riad",
+   "country": "Arabia Saudita"
+  },
+  "ko": {
+   "capital": "리야드",
+   "country": "사우디아라비아"
+  },
+  "pt": {
+   "capital": "Riade",
+   "country": "Arábia Saudita"
+  }
+ },
+ "SB": {
+  "de": {
+   "capital": "Honiara",
+   "country": "Salomonen"
+  },
+  "es": {
+   "capital": "Honiara",
+   "country": "Islas Salomón"
+  },
+  "fr": {
+   "capital": "Honiara",
+   "country": "Îles Salomon"
+  },
+  "it": {
+   "capital": "Honiara",
+   "country": "Isole Salomone"
+  },
+  "ko": {
+   "capital": "호니아라",
+   "country": "솔로몬 제도"
+  },
+  "pt": {
+   "capital": "Honiara",
+   "country": "Ilhas Salomão"
+  }
+ },
+ "SC": {
+  "de": {
+   "capital": "Victoria",
+   "country": "Seychellen"
+  },
+  "es": {
+   "capital": "Victoria",
+   "country": "Seychelles"
+  },
+  "fr": {
+   "capital": "Victoria",
+   "country": "Seychelles"
+  },
+  "it": {
+   "capital": "Victoria",
+   "country": "Seychelles"
+  },
+  "ko": {
+   "capital": "빅토리아",
+   "country": "세이셸"
+  },
+  "pt": {
+   "capital": "Victoria",
+   "country": "Seychelles"
+  }
+ },
+ "SD": {
+  "de": {
+   "capital": "Chartum",
+   "country": "Sudan"
+  },
+  "es": {
+   "capital": "Jartum",
+   "country": "Sudán"
+  },
+  "fr": {
+   "capital": "Khartoum",
+   "country": "Soudan"
+  },
+  "it": {
+   "capital": "Khartum",
+   "country": "Sudan"
+  },
+  "ko": {
+   "capital": "하르툼",
+   "country": "수단"
+  },
+  "pt": {
+   "capital": "Cartum",
+   "country": "Sudão"
+  }
+ },
+ "SE": {
+  "de": {
+   "capital": "Stockholm",
+   "country": "Schweden"
+  },
+  "es": {
+   "capital": "Estocolmo",
+   "country": "Suecia"
+  },
+  "fr": {
+   "capital": "Stockholm",
+   "country": "Suède"
+  },
+  "it": {
+   "capital": "Stoccolma",
+   "country": "Svezia"
+  },
+  "ko": {
+   "capital": "스톡홀름",
+   "country": "스웨덴"
+  },
+  "pt": {
+   "capital": "Estocolmo",
+   "country": "Suécia"
+  }
+ },
+ "SG": {
+  "de": {
+   "capital": "Singapur",
+   "country": "Singapur"
+  },
+  "es": {
+   "capital": "Singapur",
+   "country": "Singapur"
+  },
+  "fr": {
+   "capital": "Singapour",
+   "country": "Singapour"
+  },
+  "it": {
+   "capital": "Singapore",
+   "country": "Singapore"
+  },
+  "ko": {
+   "capital": "싱가포르",
+   "country": "싱가포르"
+  },
+  "pt": {
+   "capital": "Singapura",
+   "country": "Singapura"
+  }
+ },
+ "SI": {
+  "de": {
+   "capital": "Ljubljana",
+   "country": "Slowenien"
+  },
+  "es": {
+   "capital": "Liubliana",
+   "country": "Eslovenia"
+  },
+  "fr": {
+   "capital": "Ljubljana",
+   "country": "Slovénie"
+  },
+  "it": {
+   "capital": "Lubiana",
+   "country": "Slovenia"
+  },
+  "ko": {
+   "capital": "류블랴나",
+   "country": "슬로베니아"
+  },
+  "pt": {
+   "capital": "Liubliana",
+   "country": "Eslovénia"
+  }
+ },
+ "SK": {
+  "de": {
+   "capital": "Bratislava",
+   "country": "Slowakei"
+  },
+  "es": {
+   "capital": "Bratislava",
+   "country": "Eslovaquia"
+  },
+  "fr": {
+   "capital": "Bratislava",
+   "country": "Slovaquie"
+  },
+  "it": {
+   "capital": "Bratislava",
+   "country": "Slovacchia"
+  },
+  "ko": {
+   "capital": "브라티슬라바",
+   "country": "슬로바키아"
+  },
+  "pt": {
+   "capital": "Bratislava",
+   "country": "Eslováquia"
+  }
+ },
+ "SL": {
+  "de": {
+   "capital": "Freetown",
+   "country": "Sierra Leone"
+  },
+  "es": {
+   "capital": "Freetown",
+   "country": "Sierra Leona"
+  },
+  "fr": {
+   "capital": "Freetown",
+   "country": "Sierra Leone"
+  },
+  "it": {
+   "capital": "Freetown",
+   "country": "Sierra Leone"
+  },
+  "ko": {
+   "capital": "프리타운",
+   "country": "시에라리온"
+  },
+  "pt": {
+   "capital": "Freetown",
+   "country": "Serra Leoa"
+  }
+ },
+ "SM": {
+  "de": {
+   "capital": "San Marino",
+   "country": "San Marino"
+  },
+  "es": {
+   "capital": "San Marino",
+   "country": "San Marino"
+  },
+  "fr": {
+   "capital": "Saint-Marin",
+   "country": "Saint-Marin"
+  },
+  "it": {
+   "capital": "San Marino",
+   "country": "San Marino"
+  },
+  "ko": {
+   "capital": "산마리노",
+   "country": "산마리노"
+  },
+  "pt": {
+   "capital": "San Marino",
+   "country": "San Marino"
+  }
+ },
+ "SN": {
+  "de": {
+   "capital": "Dakar",
+   "country": "Senegal"
+  },
+  "es": {
+   "capital": "Dakar",
+   "country": "Senegal"
+  },
+  "fr": {
+   "capital": "Dakar",
+   "country": "Sénégal"
+  },
+  "it": {
+   "capital": "Dakar",
+   "country": "Senegal"
+  },
+  "ko": {
+   "capital": "다카르",
+   "country": "세네갈"
+  },
+  "pt": {
+   "capital": "Dacar",
+   "country": "Senegal"
+  }
+ },
+ "SO": {
+  "de": {
+   "capital": "Mogadischu",
+   "country": "Somalia"
+  },
+  "es": {
+   "capital": "Mogadiscio",
+   "country": "Somalia"
+  },
+  "fr": {
+   "capital": "Mogadiscio",
+   "country": "Somalie"
+  },
+  "it": {
+   "capital": "Mogadiscio",
+   "country": "Somalia"
+  },
+  "ko": {
+   "capital": "모가디슈",
+   "country": "소말리아"
+  },
+  "pt": {
+   "capital": "Mogadixo",
+   "country": "Somália"
+  }
+ },
+ "SR": {
+  "de": {
+   "capital": "Paramaribo",
+   "country": "Suriname"
+  },
+  "es": {
+   "capital": "Paramaribo",
+   "country": "Surinam"
+  },
+  "fr": {
+   "capital": "Paramaribo",
+   "country": "Suriname"
+  },
+  "it": {
+   "capital": "Paramaribo",
+   "country": "Suriname"
+  },
+  "ko": {
+   "capital": "파라마리보",
+   "country": "수리남"
+  },
+  "pt": {
+   "capital": "Paramaribo",
+   "country": "Suriname"
+  }
+ },
+ "SS": {
+  "de": {
+   "capital": "Juba",
+   "country": "Südsudan"
+  },
+  "es": {
+   "capital": "Yuba",
+   "country": "Sudán del Sur"
+  },
+  "fr": {
+   "capital": "Djouba",
+   "country": "Soudan du Sud"
+  },
+  "it": {
+   "capital": "Giuba",
+   "country": "Sudan del Sud"
+  },
+  "ko": {
+   "capital": "주바",
+   "country": "남수단"
+  },
+  "pt": {
+   "capital": "Juba",
+   "country": "Sudão do Sul"
+  }
+ },
+ "ST": {
+  "de": {
+   "capital": "São Tomé",
+   "country": "São Tomé und Príncipe"
+  },
+  "es": {
+   "capital": "Santo Tomé",
+   "country": "Santo Tomé y Príncipe"
+  },
+  "fr": {
+   "capital": "São Tomé",
+   "country": "Sao Tomé-et-Principe"
+  },
+  "it": {
+   "capital": "São Tomé",
+   "country": "São Tomé e Príncipe"
+  },
+  "ko": {
+   "capital": "상투메",
+   "country": "상투메 프린시페"
+  },
+  "pt": {
+   "capital": "São Tomé",
+   "country": "São Tomé e Príncipe"
+  }
+ },
+ "SV": {
+  "de": {
+   "capital": "San Salvador",
+   "country": "El Salvador"
+  },
+  "es": {
+   "capital": "San Salvador",
+   "country": "El Salvador"
+  },
+  "fr": {
+   "capital": "San Salvador",
+   "country": "Salvador"
+  },
+  "it": {
+   "capital": "San Salvador",
+   "country": "El Salvador"
+  },
+  "ko": {
+   "capital": "산살바도르",
+   "country": "엘살바도르"
+  },
+  "pt": {
+   "capital": "San Salvador",
+   "country": "El Salvador"
+  }
+ },
+ "SX": {
+  "de": {
+   "capital": "Philipsburg",
+   "country": "Sint Maarten"
+  },
+  "es": {
+   "capital": "Philipsburg",
+   "country": "San Martín"
+  },
+  "fr": {
+   "capital": "Philipsburg",
+   "country": "Saint-Martin"
+  },
+  "it": {
+   "capital": "Philipsburg",
+   "country": "Sint Maarten"
+  },
+  "ko": {
+   "capital": "필립스뷔르흐",
+   "country": "신트마르턴"
+  },
+  "pt": {
+   "capital": "Philipsburg",
+   "country": "São Martinho"
+  }
+ },
+ "SY": {
+  "de": {
+   "capital": "Damaskus",
+   "country": "Syrien"
+  },
+  "es": {
+   "capital": "Damasco",
+   "country": "Siria"
+  },
+  "fr": {
+   "capital": "Damas",
+   "country": "Syrie"
+  },
+  "it": {
+   "capital": "Damasco",
+   "country": "Siria"
+  },
+  "ko": {
+   "capital": "다마스쿠스",
+   "country": "시리아"
+  },
+  "pt": {
+   "capital": "Damasco",
+   "country": "Síria"
+  }
+ },
+ "SZ": {
+  "de": {
+   "capital": "Mbabane",
+   "country": "Eswatini"
+  },
+  "es": {
+   "capital": "Mbabane",
+   "country": "Suazilandia"
+  },
+  "fr": {
+   "capital": "Mbabane",
+   "country": "Eswatini"
+  },
+  "it": {
+   "capital": "Lobamba",
+   "country": "Eswatini"
+  },
+  "ko": {
+   "capital": "로밤바",
+   "country": "에스와티니"
+  },
+  "pt": {
+   "capital": "Mebabane",
+   "country": "Essuatíni"
+  }
+ },
+ "TD": {
+  "de": {
+   "capital": "N’Djamena",
+   "country": "Tschad"
+  },
+  "es": {
+   "capital": "Yamena",
+   "country": "Chad"
+  },
+  "fr": {
+   "capital": "N'Djaména",
+   "country": "Tchad"
+  },
+  "it": {
+   "capital": "N’Djamena",
+   "country": "Ciad"
+  },
+  "ko": {
+   "capital": "은자메나",
+   "country": "차드"
+  },
+  "pt": {
+   "capital": "Jamena",
+   "country": "Chade"
+  }
+ },
+ "TG": {
+  "de": {
+   "capital": "Lomé",
+   "country": "Togo"
+  },
+  "es": {
+   "capital": "Lomé",
+   "country": "Togo"
+  },
+  "fr": {
+   "capital": "Lomé",
+   "country": "Togo"
+  },
+  "it": {
+   "capital": "Lomé",
+   "country": "Togo"
+  },
+  "ko": {
+   "capital": "로메",
+   "country": "토고"
+  },
+  "pt": {
+   "capital": "Lomé",
+   "country": "Togo"
+  }
+ },
+ "TH": {
+  "de": {
+   "capital": "Bangkok",
+   "country": "Thailand"
+  },
+  "es": {
+   "capital": "Bangkok",
+   "country": "Tailandia"
+  },
+  "fr": {
+   "capital": "Bangkok",
+   "country": "Thaïlande"
+  },
+  "it": {
+   "capital": "Bangkok",
+   "country": "Tailandia"
+  },
+  "ko": {
+   "capital": "방콕",
+   "country": "태국"
+  },
+  "pt": {
+   "capital": "Banguecoque",
+   "country": "Tailândia"
+  }
+ },
+ "TJ": {
+  "de": {
+   "capital": "Duschanbe",
+   "country": "Tadschikistan"
+  },
+  "es": {
+   "capital": "Dusambé",
+   "country": "Tayikistán"
+  },
+  "fr": {
+   "capital": "Douchanbé",
+   "country": "Tadjikistan"
+  },
+  "it": {
+   "capital": "Dušanbe",
+   "country": "Tagikistan"
+  },
+  "ko": {
+   "capital": "두샨베",
+   "country": "타지키스탄"
+  },
+  "pt": {
+   "capital": "Duchambe",
+   "country": "Tajiquistão"
+  }
+ },
+ "TL": {
+  "de": {
+   "capital": "Dili",
+   "country": "Osttimor"
+  },
+  "es": {
+   "capital": "Dili",
+   "country": "Timor Oriental"
+  },
+  "fr": {
+   "capital": "Dili",
+   "country": "Timor oriental"
+  },
+  "it": {
+   "capital": "Dili",
+   "country": "Timor Est"
+  },
+  "ko": {
+   "capital": "딜리",
+   "country": "동티모르"
+  },
+  "pt": {
+   "capital": "Díli",
+   "country": "Timor-Leste"
+  }
+ },
+ "TM": {
+  "de": {
+   "capital": "Aşgabat",
+   "country": "Turkmenistan"
+  },
+  "es": {
+   "capital": "Asjabad",
+   "country": "Turkmenistán"
+  },
+  "fr": {
+   "capital": "Achgabat",
+   "country": "Turkménistan"
+  },
+  "it": {
+   "capital": "Aşgabat",
+   "country": "Turkmenistan"
+  },
+  "ko": {
+   "capital": "아시가바트",
+   "country": "투르크메니스탄"
+  },
+  "pt": {
+   "capital": "Asgabate",
+   "country": "Turquemenistão"
+  }
+ },
+ "TN": {
+  "de": {
+   "capital": "Tunis",
+   "country": "Tunesien"
+  },
+  "es": {
+   "capital": "Túnez",
+   "country": "Túnez"
+  },
+  "fr": {
+   "capital": "Tunis",
+   "country": "Tunisie"
+  },
+  "it": {
+   "capital": "Tunisi",
+   "country": "Tunisia"
+  },
+  "ko": {
+   "capital": "튀니스",
+   "country": "튀니지"
+  },
+  "pt": {
+   "capital": "Tunes",
+   "country": "Tunísia"
+  }
+ },
+ "TO": {
+  "de": {
+   "capital": "Nukuʻalofa",
+   "country": "Tonga"
+  },
+  "es": {
+   "capital": "Nukualofa",
+   "country": "Tonga"
+  },
+  "fr": {
+   "capital": "Nukuʻalofa",
+   "country": "Tonga"
+  },
+  "it": {
+   "capital": "Nukuʻalofa",
+   "country": "Tonga"
+  },
+  "ko": {
+   "capital": "누쿠알로파",
+   "country": "통가"
+  },
+  "pt": {
+   "capital": "Nuku'alofa",
+   "country": "Tonga"
+  }
+ },
+ "TR": {
+  "de": {
+   "capital": "Ankara",
+   "country": "Türkei"
+  },
+  "es": {
+   "capital": "Ankara",
+   "country": "Turquía"
+  },
+  "fr": {
+   "capital": "Ankara",
+   "country": "Turquie"
+  },
+  "it": {
+   "capital": "Ankara",
+   "country": "Turchia"
+  },
+  "ko": {
+   "capital": "앙카라",
+   "country": "튀르키예"
+  },
+  "pt": {
+   "capital": "Ancara",
+   "country": "Turquia"
+  }
+ },
+ "TT": {
+  "de": {
+   "capital": "Port of Spain",
+   "country": "Trinidad und Tobago"
+  },
+  "es": {
+   "capital": "Puerto España",
+   "country": "Trinidad y Tobago"
+  },
+  "fr": {
+   "capital": "Port-d'Espagne",
+   "country": "Trinité-et-Tobago"
+  },
+  "it": {
+   "capital": "Port of Spain",
+   "country": "Trinidad e Tobago"
+  },
+  "ko": {
+   "capital": "포트오브스페인",
+   "country": "트리니다드 토바고"
+  },
+  "pt": {
+   "capital": "Port of Spain",
+   "country": "Trindade e Tobago"
+  }
+ },
+ "TV": {
+  "de": {
+   "capital": "Funafuti",
+   "country": "Tuvalu"
+  },
+  "es": {
+   "capital": "Funafuti",
+   "country": "Tuvalu"
+  },
+  "fr": {
+   "capital": "Funafuti",
+   "country": "Tuvalu"
+  },
+  "it": {
+   "capital": "Funafuti",
+   "country": "Tuvalu"
+  },
+  "ko": {
+   "capital": "푸나푸티",
+   "country": "투발루"
+  },
+  "pt": {
+   "capital": "Funafuti",
+   "country": "Tuvalu"
+  }
+ },
+ "TW": {
+  "de": {
+   "capital": "Taipeh",
+   "country": "Taiwan"
+  },
+  "es": {
+   "capital": "Taipéi",
+   "country": "República de China"
+  },
+  "fr": {
+   "capital": "Taipei",
+   "country": "Taïwan"
+  },
+  "it": {
+   "capital": "Taipei",
+   "country": "Taiwan"
+  },
+  "ko": {
+   "capital": "타이베이시",
+   "country": "중화민국"
+  },
+  "pt": {
+   "capital": "Taipé",
+   "country": "Taiwan"
+  }
+ },
+ "TZ": {
+  "de": {
+   "capital": "Dodoma",
+   "country": "Tansania"
+  },
+  "es": {
+   "capital": "Dodoma",
+   "country": "Tanzania"
+  },
+  "fr": {
+   "capital": "Dodoma",
+   "country": "Tanzanie"
+  },
+  "it": {
+   "capital": "Dodoma",
+   "country": "Tanzania"
+  },
+  "ko": {
+   "capital": "도도마",
+   "country": "탄자니아"
+  },
+  "pt": {
+   "capital": "Dodoma",
+   "country": "Tanzânia"
+  }
+ },
+ "UA": {
+  "de": {
+   "capital": "Kiew",
+   "country": "Ukraine"
+  },
+  "es": {
+   "capital": "Kiev",
+   "country": "Ucrania"
+  },
+  "fr": {
+   "capital": "Kiev",
+   "country": "Ukraine"
+  },
+  "it": {
+   "capital": "Kiev",
+   "country": "Ucraina"
+  },
+  "ko": {
+   "capital": "키이우",
+   "country": "우크라이나"
+  },
+  "pt": {
+   "capital": "Kiev",
+   "country": "Ucrânia"
+  }
+ },
+ "UG": {
+  "de": {
+   "capital": "Kampala",
+   "country": "Uganda"
+  },
+  "es": {
+   "capital": "Kampala",
+   "country": "Uganda"
+  },
+  "fr": {
+   "capital": "Kampala",
+   "country": "Ouganda"
+  },
+  "it": {
+   "capital": "Kampala",
+   "country": "Uganda"
+  },
+  "ko": {
+   "capital": "캄팔라",
+   "country": "우간다"
+  },
+  "pt": {
+   "capital": "Campala",
+   "country": "Uganda"
+  }
+ },
+ "US": {
+  "de": {
+   "capital": "Washington, D.C.",
+   "country": "Vereinigte Staaten"
+  },
+  "es": {
+   "capital": "Washington D. C.",
+   "country": "Estados Unidos"
+  },
+  "fr": {
+   "capital": "Washington",
+   "country": "États-Unis"
+  },
+  "it": {
+   "capital": "Washington D.C.",
+   "country": "Stati Uniti"
+  },
+  "ko": {
+   "capital": "워싱턴 D.C.",
+   "country": "미국"
+  },
+  "pt": {
+   "capital": "Washington, D.C.",
+   "country": "Estados Unidos"
+  }
+ },
+ "UY": {
+  "de": {
+   "capital": "Montevideo",
+   "country": "Uruguay"
+  },
+  "es": {
+   "capital": "Montevideo",
+   "country": "Uruguay"
+  },
+  "fr": {
+   "capital": "Montevideo",
+   "country": "Uruguay"
+  },
+  "it": {
+   "capital": "Montevideo",
+   "country": "Uruguay"
+  },
+  "ko": {
+   "capital": "몬테비데오",
+   "country": "우루과이"
+  },
+  "pt": {
+   "capital": "Montevidéu",
+   "country": "Uruguai"
+  }
+ },
+ "UZ": {
+  "de": {
+   "capital": "Taschkent",
+   "country": "Usbekistan"
+  },
+  "es": {
+   "capital": "Taskent",
+   "country": "Uzbekistán"
+  },
+  "fr": {
+   "capital": "Tachkent",
+   "country": "Ouzbékistan"
+  },
+  "it": {
+   "capital": "Tashkent",
+   "country": "Uzbekistan"
+  },
+  "ko": {
+   "capital": "타슈켄트",
+   "country": "우즈베키스탄"
+  },
+  "pt": {
+   "capital": "Tasquente",
+   "country": "Usbequistão"
+  }
+ },
+ "VA": {
+  "de": {
+   "capital": "Vatikanstadt",
+   "country": "Vatikanstadt"
+  },
+  "es": {
+   "capital": "Ciudad del Vaticano",
+   "country": "Ciudad del Vaticano"
+  },
+  "fr": {
+   "capital": "Vatican",
+   "country": "Vatican"
+  },
+  "it": {
+   "capital": "Città del Vaticano",
+   "country": "Città del Vaticano"
+  },
+  "ko": {
+   "capital": "바티칸 시국",
+   "country": "바티칸 시국"
+  },
+  "pt": {
+   "capital": "Vaticano",
+   "country": "Vaticano"
+  }
+ },
+ "VC": {
+  "de": {
+   "capital": "Kingstown",
+   "country": "St. Vincent und die Grenadinen"
+  },
+  "es": {
+   "capital": "Kingstown",
+   "country": "San Vicente y las Granadinas"
+  },
+  "fr": {
+   "capital": "Kingstown",
+   "country": "Saint-Vincent-et-les-Grenadines"
+  },
+  "it": {
+   "capital": "Kingstown",
+   "country": "Saint Vincent e Grenadine"
+  },
+  "ko": {
+   "capital": "킹스타운",
+   "country": "세인트빈센트 그레나딘"
+  },
+  "pt": {
+   "capital": "Kingstown",
+   "country": "São Vicente e Granadinas"
+  }
+ },
+ "VE": {
+  "de": {
+   "capital": "Caracas",
+   "country": "Venezuela"
+  },
+  "es": {
+   "capital": "Caracas",
+   "country": "Venezuela"
+  },
+  "fr": {
+   "capital": "Caracas",
+   "country": "Venezuela"
+  },
+  "it": {
+   "capital": "Caracas",
+   "country": "Venezuela"
+  },
+  "ko": {
+   "capital": "카라카스",
+   "country": "베네수엘라"
+  },
+  "pt": {
+   "capital": "Caracas",
+   "country": "Venezuela"
+  }
+ },
+ "VN": {
+  "de": {
+   "capital": "Hanoi",
+   "country": "Vietnam"
+  },
+  "es": {
+   "capital": "Hanói",
+   "country": "Vietnam"
+  },
+  "fr": {
+   "capital": "Hanoï",
+   "country": "Vietnam"
+  },
+  "it": {
+   "capital": "Hanoi",
+   "country": "Vietnam"
+  },
+  "ko": {
+   "capital": "하노이",
+   "country": "베트남"
+  },
+  "pt": {
+   "capital": "Hanói",
+   "country": "Vietname"
+  }
+ },
+ "VU": {
+  "de": {
+   "capital": "Port Vila",
+   "country": "Vanuatu"
+  },
+  "es": {
+   "capital": "Port Vila",
+   "country": "Vanuatu"
+  },
+  "fr": {
+   "capital": "Port-Vila",
+   "country": "Vanuatu"
+  },
+  "it": {
+   "capital": "Port Vila",
+   "country": "Vanuatu"
+  },
+  "ko": {
+   "capital": "포트빌라",
+   "country": "바누아투"
+  },
+  "pt": {
+   "capital": "Porto Vila",
+   "country": "Vanuatu"
+  }
+ },
+ "WS": {
+  "de": {
+   "capital": "Apia",
+   "country": "Samoa"
+  },
+  "es": {
+   "capital": "Apia",
+   "country": "Samoa"
+  },
+  "fr": {
+   "capital": "Apia",
+   "country": "Samoa"
+  },
+  "it": {
+   "capital": "Apia",
+   "country": "Samoa"
+  },
+  "ko": {
+   "capital": "아피아",
+   "country": "사모아"
+  },
+  "pt": {
+   "capital": "Apia",
+   "country": "Samoa"
+  }
+ },
+ "XK": {
+  "de": {
+   "capital": "Pristina",
+   "country": "Kosovo"
+  },
+  "es": {
+   "capital": "Pristina",
+   "country": "Kosovo"
+  },
+  "fr": {
+   "capital": "Pristina",
+   "country": "Kosovo"
+  },
+  "it": {
+   "capital": "Priština",
+   "country": "Kosovo"
+  },
+  "ko": {
+   "capital": "프리슈티나",
+   "country": "코소보"
+  },
+  "pt": {
+   "capital": "Pristina",
+   "country": "Kosovo"
+  }
+ },
+ "YE": {
+  "de": {
+   "capital": "Sanaa",
+   "country": "Jemen"
+  },
+  "es": {
+   "capital": "Saná",
+   "country": "Yemen"
+  },
+  "fr": {
+   "capital": "Sanaa",
+   "country": "Yémen"
+  },
+  "it": {
+   "capital": "Sana'a",
+   "country": "Yemen"
+  },
+  "ko": {
+   "capital": "사나",
+   "country": "예멘"
+  },
+  "pt": {
+   "capital": "Sana",
+   "country": "Iémen"
+  }
+ },
+ "ZA": {
+  "de": {
+   "capital": "Pretoria",
+   "country": "Südafrika"
+  },
+  "es": {
+   "capital": "Pretoria",
+   "country": "Sudáfrica"
+  },
+  "fr": {
+   "capital": "Pretoria",
+   "country": "Afrique du Sud"
+  },
+  "it": {
+   "capital": "Pretoria",
+   "country": "Sudafrica"
+  },
+  "ko": {
+   "capital": "프리토리아",
+   "country": "남아프리카 공화국"
+  },
+  "pt": {
+   "capital": "Pretória",
+   "country": "África do Sul"
+  }
+ },
+ "ZM": {
+  "de": {
+   "capital": "Lusaka",
+   "country": "Sambia"
+  },
+  "es": {
+   "capital": "Lusaka",
+   "country": "Zambia"
+  },
+  "fr": {
+   "capital": "Lusaka",
+   "country": "Zambie"
+  },
+  "it": {
+   "capital": "Lusaka",
+   "country": "Zambia"
+  },
+  "ko": {
+   "capital": "루사카",
+   "country": "잠비아"
+  },
+  "pt": {
+   "capital": "Lusaca",
+   "country": "Zâmbia"
+  }
+ },
+ "ZW": {
+  "de": {
+   "capital": "Harare",
+   "country": "Simbabwe"
+  },
+  "es": {
+   "capital": "Harare",
+   "country": "Zimbabue"
+  },
+  "fr": {
+   "capital": "Harare",
+   "country": "Zimbabwe"
+  },
+  "it": {
+   "capital": "Harare",
+   "country": "Zimbabwe"
+  },
+  "ko": {
+   "capital": "하라레",
+   "country": "짐바브웨"
+  },
+  "pt": {
+   "capital": "Harare",
+   "country": "Zimbábue"
+  }
+ }
+}

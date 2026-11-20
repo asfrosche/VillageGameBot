@@ -1,0 +1,4226 @@
+[
+ {
+  "code": "aa",
+  "name": "Aruba",
+  "slices": [
+   {
+    "hex": "#5881bb",
+    "percent": 88.5
+   },
+   {
+    "hex": "#f9d616",
+    "percent": 10.2
+   },
+   {
+    "hex": "#ef2b2d",
+    "percent": 1.3
+   }
+  ]
+ },
+ {
+  "code": "ac",
+  "name": "Antigua and Barbuda",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 50.5
+   },
+   {
+    "hex": "#000000",
+    "percent": 25.3
+   },
+   {
+    "hex": "#0072c6",
+    "percent": 10.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 7.7
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 5.7
+   }
+  ]
+ },
+ {
+  "code": "ae",
+  "name": "United Arab Emirates",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 25.3
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 25.3
+   },
+   {
+    "hex": "#000000",
+    "percent": 25.0
+   },
+   {
+    "hex": "#009a00",
+    "percent": 24.3
+   }
+  ]
+ },
+ {
+  "code": "af",
+  "name": "Afghanistan",
+  "slices": [
+   {
+    "hex": "#009900",
+    "percent": 35.0
+   },
+   {
+    "hex": "#000000",
+    "percent": 34.2
+   },
+   {
+    "hex": "#bf0000",
+    "percent": 28.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 2.3
+   }
+  ]
+ },
+ {
+  "code": "ag",
+  "name": "Algeria",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 48.1
+   },
+   {
+    "hex": "#008638",
+    "percent": 46.6
+   },
+   {
+    "hex": "#ed0000",
+    "percent": 5.3
+   }
+  ]
+ },
+ {
+  "code": "aj",
+  "name": "Azerbaijan",
+  "slices": [
+   {
+    "hex": "#009645",
+    "percent": 34.1
+   },
+   {
+    "hex": "#008ccc",
+    "percent": 33.7
+   },
+   {
+    "hex": "#d12421",
+    "percent": 30.9
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 1.3
+   }
+  ]
+ },
+ {
+  "code": "al",
+  "name": "Albania",
+  "slices": [
+   {
+    "hex": "#d81126",
+    "percent": 89.1
+   },
+   {
+    "hex": "#000000",
+    "percent": 10.9
+   }
+  ]
+ },
+ {
+  "code": "am",
+  "name": "Armenia",
+  "slices": [
+   {
+    "hex": "#ff0000",
+    "percent": 34.0
+   },
+   {
+    "hex": "#ff9900",
+    "percent": 33.7
+   },
+   {
+    "hex": "#0000aa",
+    "percent": 32.4
+   }
+  ]
+ },
+ {
+  "code": "an",
+  "name": "Andorra",
+  "slices": [
+   {
+    "hex": "#d81c3f",
+    "percent": 35.2
+   },
+   {
+    "hex": "#380096",
+    "percent": 34.1
+   },
+   {
+    "hex": "#fce016",
+    "percent": 26.5
+   },
+   {
+    "hex": "#d1bf91",
+    "percent": 4.1
+   }
+  ]
+ },
+ {
+  "code": "ao",
+  "name": "Angola",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 48.7
+   },
+   {
+    "hex": "#000000",
+    "percent": 47.0
+   },
+   {
+    "hex": "#f9d616",
+    "percent": 4.3
+   }
+  ]
+ },
+ {
+  "code": "aq",
+  "name": "American Samoa",
+  "slices": [
+   {
+    "hex": "#000066",
+    "percent": 51.9
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 32.9
+   },
+   {
+    "hex": "#bd1021",
+    "percent": 9.9
+   },
+   {
+    "hex": "#9c3900",
+    "percent": 4.0
+   },
+   {
+    "hex": "#ffc221",
+    "percent": 1.3
+   }
+  ]
+ },
+ {
+  "code": "ar",
+  "name": "Argentina",
+  "slices": [
+   {
+    "hex": "#75aadb",
+    "percent": 68.3
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.7
+   }
+  ]
+ },
+ {
+  "code": "as",
+  "name": "Australia",
+  "slices": [
+   {
+    "hex": "#00008b",
+    "percent": 79.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 11.1
+   },
+   {
+    "hex": "#ff0000",
+    "percent": 9.1
+   }
+  ]
+ },
+ {
+  "code": "au",
+  "name": "Austria",
+  "slices": [
+   {
+    "hex": "#d81e05",
+    "percent": 66.6
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 33.4
+   }
+  ]
+ },
+ {
+  "code": "av",
+  "name": "Anguilla",
+  "slices": [
+   {
+    "hex": "#000066",
+    "percent": 76.3
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 12.9
+   },
+   {
+    "hex": "#cc0000",
+    "percent": 9.6
+   },
+   {
+    "hex": "#ff9900",
+    "percent": 1.2
+   }
+  ]
+ },
+ {
+  "code": "ba",
+  "name": "Bahrain",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 68.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.6
+   }
+  ]
+ },
+ {
+  "code": "bb",
+  "name": "Barbados",
+  "slices": [
+   {
+    "hex": "#00267f",
+    "percent": 67.9
+   },
+   {
+    "hex": "#ffc726",
+    "percent": 28.6
+   },
+   {
+    "hex": "#000000",
+    "percent": 3.5
+   }
+  ]
+ },
+ {
+  "code": "bc",
+  "name": "Botswana",
+  "slices": [
+   {
+    "hex": "#75aadb",
+    "percent": 76.3
+   },
+   {
+    "hex": "#000000",
+    "percent": 15.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 7.9
+   }
+  ]
+ },
+ {
+  "code": "bd",
+  "name": "Bermuda",
+  "slices": [
+   {
+    "hex": "#cc0000",
+    "percent": 79.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 12.4
+   },
+   {
+    "hex": "#000066",
+    "percent": 6.7
+   },
+   {
+    "hex": "#017a0f",
+    "percent": 1.6
+   }
+  ]
+ },
+ {
+  "code": "be",
+  "name": "Belgium",
+  "slices": [
+   {
+    "hex": "#f31830",
+    "percent": 33.8
+   },
+   {
+    "hex": "#ffda0c",
+    "percent": 33.4
+   },
+   {
+    "hex": "#000000",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "bf",
+  "name": "Bahamas, The",
+  "slices": [
+   {
+    "hex": "#00abc9",
+    "percent": 57.6
+   },
+   {
+    "hex": "#fae042",
+    "percent": 21.6
+   },
+   {
+    "hex": "#000000",
+    "percent": 20.8
+   }
+  ]
+ },
+ {
+  "code": "bg",
+  "name": "Bangladesh",
+  "slices": [
+   {
+    "hex": "#006a4e",
+    "percent": 79.2
+   },
+   {
+    "hex": "#f42a41",
+    "percent": 20.8
+   }
+  ]
+ },
+ {
+  "code": "bh",
+  "name": "Belize",
+  "slices": [
+   {
+    "hex": "#003f87",
+    "percent": 60.1
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 21.6
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 14.8
+   },
+   {
+    "hex": "#289400",
+    "percent": 1.9
+   },
+   {
+    "hex": "#007f00",
+    "percent": 1.6
+   }
+  ]
+ },
+ {
+  "code": "bk",
+  "name": "Bosnia and Herzegovina",
+  "slices": [
+   {
+    "hex": "#171796",
+    "percent": 70.8
+   },
+   {
+    "hex": "#f7d117",
+    "percent": 25.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 3.8
+   }
+  ]
+ },
+ {
+  "code": "bl",
+  "name": "Bolivia",
+  "slices": [
+   {
+    "hex": "#d81e05",
+    "percent": 35.0
+   },
+   {
+    "hex": "#007a3d",
+    "percent": 34.1
+   },
+   {
+    "hex": "#f7e214",
+    "percent": 30.9
+   }
+  ]
+ },
+ {
+  "code": "bm",
+  "name": "Burma",
+  "slices": [
+   {
+    "hex": "#da2d1c",
+    "percent": 79.8
+   },
+   {
+    "hex": "#2042a1",
+    "percent": 17.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 2.7
+   }
+  ]
+ },
+ {
+  "code": "bn",
+  "name": "Benin",
+  "slices": [
+   {
+    "hex": "#008751",
+    "percent": 41.0
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 29.8
+   },
+   {
+    "hex": "#e8112d",
+    "percent": 29.2
+   }
+  ]
+ },
+ {
+  "code": "bo",
+  "name": "Belarus",
+  "slices": [
+   {
+    "hex": "#ed1c24",
+    "percent": 64.8
+   },
+   {
+    "hex": "#00a651",
+    "percent": 29.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 6.0
+   }
+  ]
+ },
+ {
+  "code": "bp",
+  "name": "Solomon Islands",
+  "slices": [
+   {
+    "hex": "#215b33",
+    "percent": 45.2
+   },
+   {
+    "hex": "#0051ba",
+    "percent": 42.7
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 9.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 2.9
+   }
+  ]
+ },
+ {
+  "code": "br",
+  "name": "Brazil",
+  "slices": [
+   {
+    "hex": "#00923f",
+    "percent": 70.4
+   },
+   {
+    "hex": "#f8c300",
+    "percent": 17.7
+   },
+   {
+    "hex": "#28166f",
+    "percent": 11.9
+   }
+  ]
+ },
+ {
+  "code": "bt",
+  "name": "Bhutan",
+  "slices": [
+   {
+    "hex": "#efb22d",
+    "percent": 46.2
+   },
+   {
+    "hex": "#e23d28",
+    "percent": 42.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 11.7
+   }
+  ]
+ },
+ {
+  "code": "bu",
+  "name": "Bulgaria",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 33.8
+   },
+   {
+    "hex": "#d62612",
+    "percent": 33.4
+   },
+   {
+    "hex": "#00966e",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "bx",
+  "name": "Brunei",
+  "slices": [
+   {
+    "hex": "#f7e017",
+    "percent": 56.9
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 21.4
+   },
+   {
+    "hex": "#000000",
+    "percent": 16.9
+   },
+   {
+    "hex": "#cf1126",
+    "percent": 4.8
+   }
+  ]
+ },
+ {
+  "code": "by",
+  "name": "Burundi",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 34.8
+   },
+   {
+    "hex": "#1eb53a",
+    "percent": 34.0
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 31.2
+   }
+  ]
+ },
+ {
+  "code": "ca",
+  "name": "Canada",
+  "slices": [
+   {
+    "hex": "#ff0000",
+    "percent": 63.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 36.8
+   }
+  ]
+ },
+ {
+  "code": "cb",
+  "name": "Cambodia",
+  "slices": [
+   {
+    "hex": "#000099",
+    "percent": 52.5
+   },
+   {
+    "hex": "#cc0000",
+    "percent": 36.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 10.7
+   }
+  ]
+ },
+ {
+  "code": "cd",
+  "name": "Chad",
+  "slices": [
+   {
+    "hex": "#ffce00",
+    "percent": 33.8
+   },
+   {
+    "hex": "#002569",
+    "percent": 33.4
+   },
+   {
+    "hex": "#d21034",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "ce",
+  "name": "Sri Lanka",
+  "slices": [
+   {
+    "hex": "#ffce00",
+    "percent": 36.8
+   },
+   {
+    "hex": "#9c1e3d",
+    "percent": 35.7
+   },
+   {
+    "hex": "#007229",
+    "percent": 14.2
+   },
+   {
+    "hex": "#ff7300",
+    "percent": 13.4
+   }
+  ]
+ },
+ {
+  "code": "cf",
+  "name": "Congo, Republic of the",
+  "slices": [
+   {
+    "hex": "#009543",
+    "percent": 33.7
+   },
+   {
+    "hex": "#fbde4a",
+    "percent": 33.5
+   },
+   {
+    "hex": "#dc241f",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "cg",
+  "name": "Congo, Democratic Republic of the",
+  "slices": [
+   {
+    "hex": "#00a3dd",
+    "percent": 68.0
+   },
+   {
+    "hex": "#ce1021",
+    "percent": 20.2
+   },
+   {
+    "hex": "#f7d618",
+    "percent": 11.8
+   }
+  ]
+ },
+ {
+  "code": "ch",
+  "name": "China",
+  "slices": [
+   {
+    "hex": "#ff0000",
+    "percent": 97.9
+   },
+   {
+    "hex": "#ffff00",
+    "percent": 2.1
+   }
+  ]
+ },
+ {
+  "code": "ci",
+  "name": "Chile",
+  "slices": [
+   {
+    "hex": "#d42e12",
+    "percent": 50.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 34.8
+   },
+   {
+    "hex": "#0035ad",
+    "percent": 14.7
+   }
+  ]
+ },
+ {
+  "code": "cj",
+  "name": "Cayman Islands",
+  "slices": [
+   {
+    "hex": "#000066",
+    "percent": 78.0
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 10.9
+   },
+   {
+    "hex": "#cc0000",
+    "percent": 10.0
+   },
+   {
+    "hex": "#db161c",
+    "percent": 1.1
+   }
+  ]
+ },
+ {
+  "code": "cm",
+  "name": "Cameroon",
+  "slices": [
+   {
+    "hex": "#fcd116",
+    "percent": 35.0
+   },
+   {
+    "hex": "#007a5e",
+    "percent": 32.8
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 32.2
+   }
+  ]
+ },
+ {
+  "code": "cn",
+  "name": "Comoros",
+  "slices": [
+   {
+    "hex": "#ffc61e",
+    "percent": 22.4
+   },
+   {
+    "hex": "#3d8e33",
+    "percent": 22.0
+   },
+   {
+    "hex": "#3a75c4",
+    "percent": 21.1
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 18.8
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 15.8
+   }
+  ]
+ },
+ {
+  "code": "co",
+  "name": "Colombia",
+  "slices": [
+   {
+    "hex": "#fcd116",
+    "percent": 50.0
+   },
+   {
+    "hex": "#003893",
+    "percent": 25.0
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 25.0
+   }
+  ]
+ },
+ {
+  "code": "cq",
+  "name": "Northern Mariana Islands",
+  "slices": [
+   {
+    "hex": "#0071bc",
+    "percent": 84.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 11.0
+   },
+   {
+    "hex": "#8c8a8c",
+    "percent": 4.8
+   }
+  ]
+ },
+ {
+  "code": "cs",
+  "name": "Costa Rica",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 34.7
+   },
+   {
+    "hex": "#002b7f",
+    "percent": 34.1
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 31.2
+   }
+  ]
+ },
+ {
+  "code": "ct",
+  "name": "Central African Republic",
+  "slices": [
+   {
+    "hex": "#ffce00",
+    "percent": 22.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 20.8
+   },
+   {
+    "hex": "#289728",
+    "percent": 20.8
+   },
+   {
+    "hex": "#003082",
+    "percent": 20.1
+   },
+   {
+    "hex": "#d21034",
+    "percent": 15.8
+   }
+  ]
+ },
+ {
+  "code": "cu",
+  "name": "Cuba",
+  "slices": [
+   {
+    "hex": "#002a8f",
+    "percent": 49.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.2
+   },
+   {
+    "hex": "#cf142b",
+    "percent": 19.5
+   }
+  ]
+ },
+ {
+  "code": "cv",
+  "name": "Cape Verde",
+  "slices": [
+   {
+    "hex": "#003893",
+    "percent": 75.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 15.9
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 8.3
+   }
+  ]
+ },
+ {
+  "code": "cw",
+  "name": "Cook Islands",
+  "slices": [
+   {
+    "hex": "#00247d",
+    "percent": 78.6
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 12.7
+   },
+   {
+    "hex": "#cf142b",
+    "percent": 8.7
+   }
+  ]
+ },
+ {
+  "code": "cy",
+  "name": "Cyprus",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 93.3
+   },
+   {
+    "hex": "#ed8000",
+    "percent": 5.6
+   },
+   {
+    "hex": "#006651",
+    "percent": 1.1
+   }
+  ]
+ },
+ {
+  "code": "da",
+  "name": "Denmark",
+  "slices": [
+   {
+    "hex": "#d00c33",
+    "percent": 77.3
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 22.7
+   }
+  ]
+ },
+ {
+  "code": "dj",
+  "name": "Djibouti",
+  "slices": [
+   {
+    "hex": "#6ab2e7",
+    "percent": 36.7
+   },
+   {
+    "hex": "#12ad2b",
+    "percent": 36.0
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 27.4
+   }
+  ]
+ },
+ {
+  "code": "do",
+  "name": "Dominica",
+  "slices": [
+   {
+    "hex": "#009543",
+    "percent": 67.6
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 8.7
+   },
+   {
+    "hex": "#ffce00",
+    "percent": 8.4
+   },
+   {
+    "hex": "#ea0437",
+    "percent": 7.7
+   },
+   {
+    "hex": "#000000",
+    "percent": 7.6
+   }
+  ]
+ },
+ {
+  "code": "dr",
+  "name": "Dominican Republic",
+  "slices": [
+   {
+    "hex": "#002d62",
+    "percent": 34.8
+   },
+   {
+    "hex": "#d21034",
+    "percent": 34.0
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.2
+   }
+  ]
+ },
+ {
+  "code": "ec",
+  "name": "Ecuador",
+  "slices": [
+   {
+    "hex": "#fcd116",
+    "percent": 50.4
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 27.2
+   },
+   {
+    "hex": "#003893",
+    "percent": 22.4
+   }
+  ]
+ },
+ {
+  "code": "eg",
+  "name": "Egypt",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 34.2
+   },
+   {
+    "hex": "#000000",
+    "percent": 33.1
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.5
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 1.2
+   }
+  ]
+ },
+ {
+  "code": "ei",
+  "name": "Ireland",
+  "slices": [
+   {
+    "hex": "#009e60",
+    "percent": 33.8
+   },
+   {
+    "hex": "#f77f00",
+    "percent": 33.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "ek",
+  "name": "Equatorial Guinea",
+  "slices": [
+   {
+    "hex": "#3e9a00",
+    "percent": 29.8
+   },
+   {
+    "hex": "#e32118",
+    "percent": 29.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 21.5
+   },
+   {
+    "hex": "#0073ce",
+    "percent": 17.5
+   },
+   {
+    "hex": "#cccccc",
+    "percent": 2.0
+   }
+  ]
+ },
+ {
+  "code": "en",
+  "name": "Estonia",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 33.8
+   },
+   {
+    "hex": "#3a75c4",
+    "percent": 33.4
+   },
+   {
+    "hex": "#000000",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "er",
+  "name": "Eritrea",
+  "slices": [
+   {
+    "hex": "#ea0437",
+    "percent": 44.8
+   },
+   {
+    "hex": "#12ad2b",
+    "percent": 25.3
+   },
+   {
+    "hex": "#4189dd",
+    "percent": 24.3
+   },
+   {
+    "hex": "#ffc726",
+    "percent": 5.6
+   }
+  ]
+ },
+ {
+  "code": "es",
+  "name": "El Salvador",
+  "slices": [
+   {
+    "hex": "#00209f",
+    "percent": 68.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.5
+   }
+  ]
+ },
+ {
+  "code": "et",
+  "name": "Ethiopia",
+  "slices": [
+   {
+    "hex": "#006b3f",
+    "percent": 33.3
+   },
+   {
+    "hex": "#e23d28",
+    "percent": 32.7
+   },
+   {
+    "hex": "#f9dd16",
+    "percent": 26.2
+   },
+   {
+    "hex": "#00a5db",
+    "percent": 7.8
+   }
+  ]
+ },
+ {
+  "code": "ez",
+  "name": "Czech Republic",
+  "slices": [
+   {
+    "hex": "#d7141a",
+    "percent": 38.3
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 37.7
+   },
+   {
+    "hex": "#11457e",
+    "percent": 24.0
+   }
+  ]
+ },
+ {
+  "code": "fi",
+  "name": "Finland",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 60.7
+   },
+   {
+    "hex": "#003580",
+    "percent": 39.3
+   }
+  ]
+ },
+ {
+  "code": "fj",
+  "name": "Fiji",
+  "slices": [
+   {
+    "hex": "#5b97b1",
+    "percent": 69.5
+   },
+   {
+    "hex": "#d21034",
+    "percent": 12.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 10.9
+   },
+   {
+    "hex": "#00267f",
+    "percent": 6.8
+   }
+  ]
+ },
+ {
+  "code": "fk",
+  "name": "Falkland Islands (Islas Malvinas)",
+  "slices": [
+   {
+    "hex": "#000066",
+    "percent": 75.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 11.8
+   },
+   {
+    "hex": "#cc0000",
+    "percent": 9.5
+   },
+   {
+    "hex": "#0071c3",
+    "percent": 3.3
+   }
+  ]
+ },
+ {
+  "code": "fm",
+  "name": "Micronesia, Federated States of",
+  "slices": [
+   {
+    "hex": "#75b2dd",
+    "percent": 97.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 2.2
+   }
+  ]
+ },
+ {
+  "code": "fo",
+  "name": "Faroe Islands",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 61.5
+   },
+   {
+    "hex": "#ef2b2d",
+    "percent": 20.7
+   },
+   {
+    "hex": "#0072c6",
+    "percent": 17.8
+   }
+  ]
+ },
+ {
+  "code": "fp",
+  "name": "French Polynesia",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 53.1
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 43.5
+   },
+   {
+    "hex": "#ff9c10",
+    "percent": 2.1
+   },
+   {
+    "hex": "#083d9c",
+    "percent": 1.3
+   }
+  ]
+ },
+ {
+  "code": "fr",
+  "name": "France",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 33.8
+   },
+   {
+    "hex": "#ef2b2d",
+    "percent": 33.4
+   },
+   {
+    "hex": "#0c1c8c",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "ga",
+  "name": "Gambia, The",
+  "slices": [
+   {
+    "hex": "#d21034",
+    "percent": 33.4
+   },
+   {
+    "hex": "#12ad2b",
+    "percent": 32.8
+   },
+   {
+    "hex": "#0047b6",
+    "percent": 22.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 11.4
+   }
+  ]
+ },
+ {
+  "code": "gb",
+  "name": "Gabon",
+  "slices": [
+   {
+    "hex": "#fcd116",
+    "percent": 33.8
+   },
+   {
+    "hex": "#3a75c4",
+    "percent": 33.4
+   },
+   {
+    "hex": "#009e60",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "gg",
+  "name": "Georgia",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 64.9
+   },
+   {
+    "hex": "#e8112d",
+    "percent": 35.1
+   }
+  ]
+ },
+ {
+  "code": "gh",
+  "name": "Ghana",
+  "slices": [
+   {
+    "hex": "#006b3f",
+    "percent": 34.4
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 33.7
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 29.9
+   },
+   {
+    "hex": "#000000",
+    "percent": 2.0
+   }
+  ]
+ },
+ {
+  "code": "gi",
+  "name": "Gibraltar",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 56.5
+   },
+   {
+    "hex": "#da000c",
+    "percent": 40.7
+   },
+   {
+    "hex": "#000000",
+    "percent": 2.8
+   }
+  ]
+ },
+ {
+  "code": "gj",
+  "name": "Grenada",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 40.9
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 31.5
+   },
+   {
+    "hex": "#007a5e",
+    "percent": 27.5
+   }
+  ]
+ },
+ {
+  "code": "gk",
+  "name": "Guernsey",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 63.2
+   },
+   {
+    "hex": "#e8112d",
+    "percent": 29.2
+   },
+   {
+    "hex": "#f9dd16",
+    "percent": 7.6
+   }
+  ]
+ },
+ {
+  "code": "gl",
+  "name": "Greenland",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 50.0
+   },
+   {
+    "hex": "#d00c33",
+    "percent": 50.0
+   }
+  ]
+ },
+ {
+  "code": "gm",
+  "name": "Germany",
+  "slices": [
+   {
+    "hex": "#ffce00",
+    "percent": 33.8
+   },
+   {
+    "hex": "#dd0000",
+    "percent": 33.4
+   },
+   {
+    "hex": "#000000",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "gq",
+  "name": "Guam",
+  "slices": [
+   {
+    "hex": "#0050c8",
+    "percent": 72.5
+   },
+   {
+    "hex": "#d53848",
+    "percent": 25.7
+   },
+   {
+    "hex": "#66afeb",
+    "percent": 1.8
+   }
+  ]
+ },
+ {
+  "code": "gr",
+  "name": "Greece",
+  "slices": [
+   {
+    "hex": "#101f8a",
+    "percent": 56.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 43.2
+   }
+  ]
+ },
+ {
+  "code": "gt",
+  "name": "Guatemala",
+  "slices": [
+   {
+    "hex": "#86c7e3",
+    "percent": 69.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 30.2
+   }
+  ]
+ },
+ {
+  "code": "gv",
+  "name": "Guinea",
+  "slices": [
+   {
+    "hex": "#fcd116",
+    "percent": 33.8
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 33.4
+   },
+   {
+    "hex": "#009460",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "gy",
+  "name": "Guyana",
+  "slices": [
+   {
+    "hex": "#009e49",
+    "percent": 50.9
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 20.2
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 16.6
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 7.4
+   },
+   {
+    "hex": "#000000",
+    "percent": 4.9
+   }
+  ]
+ },
+ {
+  "code": "ha",
+  "name": "Haiti",
+  "slices": [
+   {
+    "hex": "#00209f",
+    "percent": 48.7
+   },
+   {
+    "hex": "#d21034",
+    "percent": 48.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 2.6
+   }
+  ]
+ },
+ {
+  "code": "ho",
+  "name": "Honduras",
+  "slices": [
+   {
+    "hex": "#0047ba",
+    "percent": 67.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 32.5
+   }
+  ]
+ },
+ {
+  "code": "hr",
+  "name": "Croatia",
+  "slices": [
+   {
+    "hex": "#021272",
+    "percent": 33.7
+   },
+   {
+    "hex": "#d61517",
+    "percent": 33.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.7
+   },
+   {
+    "hex": "#00a7bd",
+    "percent": 1.1
+   }
+  ]
+ },
+ {
+  "code": "hu",
+  "name": "Hungary",
+  "slices": [
+   {
+    "hex": "#008d46",
+    "percent": 34.0
+   },
+   {
+    "hex": "#d2232c",
+    "percent": 33.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 32.4
+   }
+  ]
+ },
+ {
+  "code": "ic",
+  "name": "Iceland",
+  "slices": [
+   {
+    "hex": "#003897",
+    "percent": 66.0
+   },
+   {
+    "hex": "#d72828",
+    "percent": 18.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 15.8
+   }
+  ]
+ },
+ {
+  "code": "id",
+  "name": "Indonesia",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 50.0
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 50.0
+   }
+  ]
+ },
+ {
+  "code": "im",
+  "name": "Isle of Man",
+  "slices": [
+   {
+    "hex": "#e8112d",
+    "percent": 97.9
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 2.1
+   }
+  ]
+ },
+ {
+  "code": "in",
+  "name": "India",
+  "slices": [
+   {
+    "hex": "#ff9933",
+    "percent": 34.7
+   },
+   {
+    "hex": "#138808",
+    "percent": 33.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.8
+   }
+  ]
+ },
+ {
+  "code": "ir",
+  "name": "Iran",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 36.8
+   },
+   {
+    "hex": "#da0000",
+    "percent": 33.0
+   },
+   {
+    "hex": "#239f40",
+    "percent": 30.2
+   }
+  ]
+ },
+ {
+  "code": "is",
+  "name": "Israel",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 65.6
+   },
+   {
+    "hex": "#0048c8",
+    "percent": 34.4
+   }
+  ]
+ },
+ {
+  "code": "it",
+  "name": "Italy",
+  "slices": [
+   {
+    "hex": "#d2232c",
+    "percent": 33.8
+   },
+   {
+    "hex": "#008d46",
+    "percent": 33.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "iv",
+  "name": "Cote d'Ivoire",
+  "slices": [
+   {
+    "hex": "#009e60",
+    "percent": 33.8
+   },
+   {
+    "hex": "#f77f00",
+    "percent": 33.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "iz",
+  "name": "Iraq",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 34.3
+   },
+   {
+    "hex": "#000000",
+    "percent": 32.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 29.8
+   },
+   {
+    "hex": "#009e60",
+    "percent": 3.1
+   }
+  ]
+ },
+ {
+  "code": "ja",
+  "name": "Japan",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 82.2
+   },
+   {
+    "hex": "#cf142b",
+    "percent": 17.8
+   }
+  ]
+ },
+ {
+  "code": "je",
+  "name": "Jersey",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 75.2
+   },
+   {
+    "hex": "#ff0000",
+    "percent": 24.8
+   }
+  ]
+ },
+ {
+  "code": "jm",
+  "name": "Jamaica",
+  "slices": [
+   {
+    "hex": "#308a2a",
+    "percent": 33.8
+   },
+   {
+    "hex": "#f9da00",
+    "percent": 33.4
+   },
+   {
+    "hex": "#000000",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "jo",
+  "name": "Jordan",
+  "slices": [
+   {
+    "hex": "#007a3d",
+    "percent": 28.3
+   },
+   {
+    "hex": "#000000",
+    "percent": 27.2
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 24.3
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 20.2
+   }
+  ]
+ },
+ {
+  "code": "ke",
+  "name": "Kenya",
+  "slices": [
+   {
+    "hex": "#bb0000",
+    "percent": 30.6
+   },
+   {
+    "hex": "#000000",
+    "percent": 29.6
+   },
+   {
+    "hex": "#006600",
+    "percent": 29.1
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 10.7
+   }
+  ]
+ },
+ {
+  "code": "kg",
+  "name": "Kyrgyzstan",
+  "slices": [
+   {
+    "hex": "#e8112d",
+    "percent": 93.0
+   },
+   {
+    "hex": "#f9d616",
+    "percent": 7.0
+   }
+  ]
+ },
+ {
+  "code": "kn",
+  "name": "Korea, North",
+  "slices": [
+   {
+    "hex": "#ed1d25",
+    "percent": 57.0
+   },
+   {
+    "hex": "#034da2",
+    "percent": 32.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 10.2
+   }
+  ]
+ },
+ {
+  "code": "kr",
+  "name": "Kiribati",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 48.3
+   },
+   {
+    "hex": "#003f87",
+    "percent": 25.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 21.7
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 4.1
+   }
+  ]
+ },
+ {
+  "code": "ks",
+  "name": "Korea, South",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 80.2
+   },
+   {
+    "hex": "#000000",
+    "percent": 7.2
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 6.5
+   },
+   {
+    "hex": "#003f87",
+    "percent": 6.1
+   }
+  ]
+ },
+ {
+  "code": "kt",
+  "name": "Christmas Island",
+  "slices": [
+   {
+    "hex": "#0021ad",
+    "percent": 47.4
+   },
+   {
+    "hex": "#1c8a42",
+    "percent": 46.3
+   },
+   {
+    "hex": "#ffc639",
+    "percent": 6.4
+   }
+  ]
+ },
+ {
+  "code": "ku",
+  "name": "Kuwait",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 29.5
+   },
+   {
+    "hex": "#009977",
+    "percent": 29.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 25.0
+   },
+   {
+    "hex": "#000000",
+    "percent": 16.0
+   }
+  ]
+ },
+ {
+  "code": "kz",
+  "name": "Kazakhstan",
+  "slices": [
+   {
+    "hex": "#00b0c7",
+    "percent": 93.0
+   },
+   {
+    "hex": "#ffc91c",
+    "percent": 7.0
+   }
+  ]
+ },
+ {
+  "code": "la",
+  "name": "Laos",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 50.6
+   },
+   {
+    "hex": "#002868",
+    "percent": 41.0
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 8.4
+   }
+  ]
+ },
+ {
+  "code": "le",
+  "name": "Lebanon",
+  "slices": [
+   {
+    "hex": "#f93f26",
+    "percent": 50.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 43.5
+   },
+   {
+    "hex": "#009e3f",
+    "percent": 6.3
+   }
+  ]
+ },
+ {
+  "code": "lg",
+  "name": "Latvia",
+  "slices": [
+   {
+    "hex": "#87002f",
+    "percent": 79.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 20.2
+   }
+  ]
+ },
+ {
+  "code": "lh",
+  "name": "Lithuania",
+  "slices": [
+   {
+    "hex": "#0e5a3f",
+    "percent": 33.8
+   },
+   {
+    "hex": "#e8a60d",
+    "percent": 33.4
+   },
+   {
+    "hex": "#ab2034",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "li",
+  "name": "Liberia",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 47.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 41.6
+   },
+   {
+    "hex": "#00337f",
+    "percent": 9.4
+   },
+   {
+    "hex": "#efb0b7",
+    "percent": 1.3
+   }
+  ]
+ },
+ {
+  "code": "lo",
+  "name": "Slovakia",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 38.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 34.1
+   },
+   {
+    "hex": "#0038a8",
+    "percent": 27.5
+   }
+  ]
+ },
+ {
+  "code": "ls",
+  "name": "Liechtenstein",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 51.5
+   },
+   {
+    "hex": "#002b7f",
+    "percent": 46.5
+   },
+   {
+    "hex": "#ffd83d",
+    "percent": 2.0
+   }
+  ]
+ },
+ {
+  "code": "lt",
+  "name": "Lesotho",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 36.8
+   },
+   {
+    "hex": "#00209f",
+    "percent": 30.8
+   },
+   {
+    "hex": "#009543",
+    "percent": 29.2
+   },
+   {
+    "hex": "#000000",
+    "percent": 3.2
+   }
+  ]
+ },
+ {
+  "code": "lu",
+  "name": "Luxembourg",
+  "slices": [
+   {
+    "hex": "#ef2b2d",
+    "percent": 33.8
+   },
+   {
+    "hex": "#00a3dd",
+    "percent": 33.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "ly",
+  "name": "Libya",
+  "slices": [
+   {
+    "hex": "#009530",
+    "percent": 100.0
+   }
+  ]
+ },
+ {
+  "code": "ma",
+  "name": "Madagascar",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 33.8
+   },
+   {
+    "hex": "#007e3a",
+    "percent": 33.4
+   },
+   {
+    "hex": "#fc3d32",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "mc",
+  "name": "Macau",
+  "slices": [
+   {
+    "hex": "#00785e",
+    "percent": 92.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 7.5
+   }
+  ]
+ },
+ {
+  "code": "md",
+  "name": "Moldova",
+  "slices": [
+   {
+    "hex": "#e32110",
+    "percent": 34.5
+   },
+   {
+    "hex": "#0000b3",
+    "percent": 33.5
+   },
+   {
+    "hex": "#f7d900",
+    "percent": 30.3
+   },
+   {
+    "hex": "#996633",
+    "percent": 1.6
+   }
+  ]
+ },
+ {
+  "code": "mf",
+  "name": "Mayotte",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 79.7
+   },
+   {
+    "hex": "#dfdfdf",
+    "percent": 8.8
+   },
+   {
+    "hex": "#d42e12",
+    "percent": 5.8
+   },
+   {
+    "hex": "#171796",
+    "percent": 3.9
+   },
+   {
+    "hex": "#000000",
+    "percent": 1.8
+   }
+  ]
+ },
+ {
+  "code": "mh",
+  "name": "Montserrat",
+  "slices": [
+   {
+    "hex": "#000066",
+    "percent": 74.5
+   },
+   {
+    "hex": "#cc0000",
+    "percent": 9.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 8.8
+   },
+   {
+    "hex": "#00a2bd",
+    "percent": 4.8
+   },
+   {
+    "hex": "#a53d08",
+    "percent": 1.5
+   },
+   {
+    "hex": "#008021",
+    "percent": 1.0
+   }
+  ]
+ },
+ {
+  "code": "mi",
+  "name": "Malawi",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 39.4
+   },
+   {
+    "hex": "#339e35",
+    "percent": 34.1
+   },
+   {
+    "hex": "#000000",
+    "percent": 26.5
+   }
+  ]
+ },
+ {
+  "code": "mj",
+  "name": "Montenegro",
+  "slices": [
+   {
+    "hex": "#c40308",
+    "percent": 80.4
+   },
+   {
+    "hex": "#d3ae3b",
+    "percent": 19.6
+   }
+  ]
+ },
+ {
+  "code": "mk",
+  "name": "Macedonia",
+  "slices": [
+   {
+    "hex": "#d20000",
+    "percent": 68.5
+   },
+   {
+    "hex": "#ffe600",
+    "percent": 31.5
+   }
+  ]
+ },
+ {
+  "code": "ml",
+  "name": "Mali",
+  "slices": [
+   {
+    "hex": "#fcd116",
+    "percent": 33.8
+   },
+   {
+    "hex": "#14b53a",
+    "percent": 33.4
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "mn",
+  "name": "Monaco",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 50.0
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 50.0
+   }
+  ]
+ },
+ {
+  "code": "mo",
+  "name": "Morocco",
+  "slices": [
+   {
+    "hex": "#de3131",
+    "percent": 98.5
+   },
+   {
+    "hex": "#008400",
+    "percent": 1.5
+   }
+  ]
+ },
+ {
+  "code": "mp",
+  "name": "Mauritius",
+  "slices": [
+   {
+    "hex": "#fceb0f",
+    "percent": 25.7
+   },
+   {
+    "hex": "#dc181e",
+    "percent": 25.3
+   },
+   {
+    "hex": "#169253",
+    "percent": 25.0
+   },
+   {
+    "hex": "#012a87",
+    "percent": 24.0
+   }
+  ]
+ },
+ {
+  "code": "mr",
+  "name": "Mauritania",
+  "slices": [
+   {
+    "hex": "#1eb53a",
+    "percent": 94.8
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 5.2
+   }
+  ]
+ },
+ {
+  "code": "mt",
+  "name": "Malta",
+  "slices": [
+   {
+    "hex": "#cf142b",
+    "percent": 50.6
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 48.1
+   },
+   {
+    "hex": "#cccccc",
+    "percent": 1.3
+   }
+  ]
+ },
+ {
+  "code": "mu",
+  "name": "Oman",
+  "slices": [
+   {
+    "hex": "#fc3d32",
+    "percent": 49.0
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 25.9
+   },
+   {
+    "hex": "#009543",
+    "percent": 25.0
+   }
+  ]
+ },
+ {
+  "code": "mv",
+  "name": "Maldives",
+  "slices": [
+   {
+    "hex": "#d21034",
+    "percent": 67.8
+   },
+   {
+    "hex": "#007e3a",
+    "percent": 30.9
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 1.3
+   }
+  ]
+ },
+ {
+  "code": "mx",
+  "name": "Mexico",
+  "slices": [
+   {
+    "hex": "#cd142b",
+    "percent": 35.2
+   },
+   {
+    "hex": "#016549",
+    "percent": 34.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 30.3
+   }
+  ]
+ },
+ {
+  "code": "my",
+  "name": "Malaysia",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 36.5
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 35.7
+   },
+   {
+    "hex": "#002b7f",
+    "percent": 24.0
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 3.8
+   }
+  ]
+ },
+ {
+  "code": "mz",
+  "name": "Mozambique",
+  "slices": [
+   {
+    "hex": "#fce100",
+    "percent": 29.0
+   },
+   {
+    "hex": "#007168",
+    "percent": 27.7
+   },
+   {
+    "hex": "#000000",
+    "percent": 20.1
+   },
+   {
+    "hex": "#d21034",
+    "percent": 18.3
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 4.8
+   }
+  ]
+ },
+ {
+  "code": "ne",
+  "name": "Niue",
+  "slices": [
+   {
+    "hex": "#f7e017",
+    "percent": 77.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 7.9
+   },
+   {
+    "hex": "#00247d",
+    "percent": 7.5
+   },
+   {
+    "hex": "#cf142b",
+    "percent": 7.2
+   }
+  ]
+ },
+ {
+  "code": "nf",
+  "name": "Norfolk Island",
+  "slices": [
+   {
+    "hex": "#198200",
+    "percent": 69.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 30.5
+   }
+  ]
+ },
+ {
+  "code": "ng",
+  "name": "Niger",
+  "slices": [
+   {
+    "hex": "#e05206",
+    "percent": 38.2
+   },
+   {
+    "hex": "#0db02b",
+    "percent": 33.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 28.2
+   }
+  ]
+ },
+ {
+  "code": "nh",
+  "name": "Vanuatu",
+  "slices": [
+   {
+    "hex": "#d21034",
+    "percent": 32.8
+   },
+   {
+    "hex": "#009543",
+    "percent": 31.6
+   },
+   {
+    "hex": "#000000",
+    "percent": 25.6
+   },
+   {
+    "hex": "#ffce00",
+    "percent": 10.0
+   }
+  ]
+ },
+ {
+  "code": "ni",
+  "name": "Nigeria",
+  "slices": [
+   {
+    "hex": "#008751",
+    "percent": 66.6
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 33.4
+   }
+  ]
+ },
+ {
+  "code": "nl",
+  "name": "Netherlands",
+  "slices": [
+   {
+    "hex": "#ae1c28",
+    "percent": 33.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 33.4
+   },
+   {
+    "hex": "#21468b",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "no",
+  "name": "Norway",
+  "slices": [
+   {
+    "hex": "#ef2b2d",
+    "percent": 62.6
+   },
+   {
+    "hex": "#002868",
+    "percent": 20.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 16.9
+   }
+  ]
+ },
+ {
+  "code": "np",
+  "name": "Nepal",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 63.2
+   },
+   {
+    "hex": "#003893",
+    "percent": 23.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 13.4
+   }
+  ]
+ },
+ {
+  "code": "nr",
+  "name": "Nauru",
+  "slices": [
+   {
+    "hex": "#002b7f",
+    "percent": 89.8
+   },
+   {
+    "hex": "#ffc61e",
+    "percent": 8.0
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 2.2
+   }
+  ]
+ },
+ {
+  "code": "ns",
+  "name": "Suriname",
+  "slices": [
+   {
+    "hex": "#007229",
+    "percent": 40.6
+   },
+   {
+    "hex": "#d21034",
+    "percent": 36.3
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 19.8
+   },
+   {
+    "hex": "#ffce00",
+    "percent": 3.4
+   }
+  ]
+ },
+ {
+  "code": "nt",
+  "name": "Netherlands Antilles",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 53.1
+   },
+   {
+    "hex": "#00007b",
+    "percent": 31.9
+   },
+   {
+    "hex": "#dc171d",
+    "percent": 15.0
+   }
+  ]
+ },
+ {
+  "code": "nu",
+  "name": "Nicaragua",
+  "slices": [
+   {
+    "hex": "#0067c6",
+    "percent": 68.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.3
+   }
+  ]
+ },
+ {
+  "code": "nz",
+  "name": "New Zealand",
+  "slices": [
+   {
+    "hex": "#00247d",
+    "percent": 81.8
+   },
+   {
+    "hex": "#cf142b",
+    "percent": 9.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 8.8
+   }
+  ]
+ },
+ {
+  "code": "pa",
+  "name": "Paraguay",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 35.2
+   },
+   {
+    "hex": "#0038a8",
+    "percent": 33.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.5
+   }
+  ]
+ },
+ {
+  "code": "pc",
+  "name": "Pitcairn Islands",
+  "slices": [
+   {
+    "hex": "#00247d",
+    "percent": 72.8
+   },
+   {
+    "hex": "#cf142b",
+    "percent": 9.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 8.8
+   },
+   {
+    "hex": "#337321",
+    "percent": 4.1
+   },
+   {
+    "hex": "#f7e017",
+    "percent": 3.1
+   },
+   {
+    "hex": "#006ec7",
+    "percent": 2.0
+   }
+  ]
+ },
+ {
+  "code": "pe",
+  "name": "Peru",
+  "slices": [
+   {
+    "hex": "#cc0000",
+    "percent": 66.6
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 33.4
+   }
+  ]
+ },
+ {
+  "code": "pk",
+  "name": "Pakistan",
+  "slices": [
+   {
+    "hex": "#006600",
+    "percent": 69.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 30.6
+   }
+  ]
+ },
+ {
+  "code": "pl",
+  "name": "Poland",
+  "slices": [
+   {
+    "hex": "#d4213d",
+    "percent": 50.0
+   },
+   {
+    "hex": "#e9e8e7",
+    "percent": 50.0
+   }
+  ]
+ },
+ {
+  "code": "pm",
+  "name": "Panama",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 47.8
+   },
+   {
+    "hex": "#d21034",
+    "percent": 26.9
+   },
+   {
+    "hex": "#0067c6",
+    "percent": 25.3
+   }
+  ]
+ },
+ {
+  "code": "po",
+  "name": "Portugal",
+  "slices": [
+   {
+    "hex": "#dc241f",
+    "percent": 59.6
+   },
+   {
+    "hex": "#006233",
+    "percent": 36.1
+   },
+   {
+    "hex": "#ffe805",
+    "percent": 2.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 1.6
+   }
+  ]
+ },
+ {
+  "code": "pp",
+  "name": "Papua New Guinea",
+  "slices": [
+   {
+    "hex": "#000000",
+    "percent": 48.3
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 44.9
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 5.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 1.6
+   }
+  ]
+ },
+ {
+  "code": "ps",
+  "name": "Palau",
+  "slices": [
+   {
+    "hex": "#4aadd6",
+    "percent": 82.2
+   },
+   {
+    "hex": "#ffde00",
+    "percent": 17.8
+   }
+  ]
+ },
+ {
+  "code": "pu",
+  "name": "Guinea-Bissau",
+  "slices": [
+   {
+    "hex": "#fcd116",
+    "percent": 33.8
+   },
+   {
+    "hex": "#009e49",
+    "percent": 32.8
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 32.0
+   },
+   {
+    "hex": "#000000",
+    "percent": 1.4
+   }
+  ]
+ },
+ {
+  "code": "qa",
+  "name": "Qatar",
+  "slices": [
+   {
+    "hex": "#70193d",
+    "percent": 68.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.3
+   }
+  ]
+ },
+ {
+  "code": "rb",
+  "name": "Serbia",
+  "slices": [
+   {
+    "hex": "#c63d42",
+    "percent": 37.6
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 35.4
+   },
+   {
+    "hex": "#00579c",
+    "percent": 26.9
+   }
+  ]
+ },
+ {
+  "code": "rm",
+  "name": "Marshall Islands",
+  "slices": [
+   {
+    "hex": "#003893",
+    "percent": 76.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 13.5
+   },
+   {
+    "hex": "#dd7500",
+    "percent": 9.8
+   }
+  ]
+ },
+ {
+  "code": "ro",
+  "name": "Romania",
+  "slices": [
+   {
+    "hex": "#fcd116",
+    "percent": 33.8
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 33.4
+   },
+   {
+    "hex": "#002b7f",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "rp",
+  "name": "Philippines",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 39.8
+   },
+   {
+    "hex": "#0038a8",
+    "percent": 39.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 17.3
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 3.4
+   }
+  ]
+ },
+ {
+  "code": "rq",
+  "name": "Puerto Rico",
+  "slices": [
+   {
+    "hex": "#ed0000",
+    "percent": 45.0
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 28.2
+   },
+   {
+    "hex": "#0050f0",
+    "percent": 26.8
+   }
+  ]
+ },
+ {
+  "code": "rs",
+  "name": "Russia",
+  "slices": [
+   {
+    "hex": "#ff0000",
+    "percent": 33.8
+   },
+   {
+    "hex": "#0000ff",
+    "percent": 33.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "rw",
+  "name": "Rwanda",
+  "slices": [
+   {
+    "hex": "#0084c9",
+    "percent": 47.1
+   },
+   {
+    "hex": "#007c59",
+    "percent": 25.3
+   },
+   {
+    "hex": "#f9d616",
+    "percent": 24.5
+   },
+   {
+    "hex": "#eaaf0f",
+    "percent": 3.1
+   }
+  ]
+ },
+ {
+  "code": "sa",
+  "name": "Saudi Arabia",
+  "slices": [
+   {
+    "hex": "#009530",
+    "percent": 95.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 4.3
+   }
+  ]
+ },
+ {
+  "code": "sb",
+  "name": "Saint Pierre and Miquelon",
+  "slices": [
+   {
+    "hex": "#0092c8",
+    "percent": 48.1
+   },
+   {
+    "hex": "#ffcf00",
+    "percent": 17.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 14.5
+   },
+   {
+    "hex": "#000000",
+    "percent": 6.9
+   },
+   {
+    "hex": "#ca0000",
+    "percent": 6.5
+   },
+   {
+    "hex": "#009543",
+    "percent": 3.5
+   },
+   {
+    "hex": "#dc241f",
+    "percent": 3.0
+   }
+  ]
+ },
+ {
+  "code": "sc",
+  "name": "Saint Kitts and Nevis",
+  "slices": [
+   {
+    "hex": "#000000",
+    "percent": 29.2
+   },
+   {
+    "hex": "#009e49",
+    "percent": 28.5
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 28.0
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 11.1
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 3.2
+   }
+  ]
+ },
+ {
+  "code": "se",
+  "name": "Seychelles",
+  "slices": [
+   {
+    "hex": "#d62828",
+    "percent": 33.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 16.9
+   },
+   {
+    "hex": "#003f87",
+    "percent": 16.8
+   },
+   {
+    "hex": "#fcd856",
+    "percent": 16.6
+   },
+   {
+    "hex": "#007a3d",
+    "percent": 16.0
+   }
+  ]
+ },
+ {
+  "code": "sf",
+  "name": "South Africa",
+  "slices": [
+   {
+    "hex": "#007c59",
+    "percent": 31.5
+   },
+   {
+    "hex": "#e23d28",
+    "percent": 21.1
+   },
+   {
+    "hex": "#0c1c8c",
+    "percent": 20.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 12.3
+   },
+   {
+    "hex": "#000000",
+    "percent": 8.5
+   },
+   {
+    "hex": "#fcb514",
+    "percent": 6.0
+   }
+  ]
+ },
+ {
+  "code": "sg",
+  "name": "Senegal",
+  "slices": [
+   {
+    "hex": "#009146",
+    "percent": 35.7
+   },
+   {
+    "hex": "#dc171d",
+    "percent": 32.8
+   },
+   {
+    "hex": "#f7f708",
+    "percent": 31.5
+   }
+  ]
+ },
+ {
+  "code": "sh",
+  "name": "Saint Helena",
+  "slices": [
+   {
+    "hex": "#000066",
+    "percent": 78.5
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 9.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 8.8
+   },
+   {
+    "hex": "#ffff00",
+    "percent": 1.9
+   },
+   {
+    "hex": "#8fc5ff",
+    "percent": 1.3
+   }
+  ]
+ },
+ {
+  "code": "si",
+  "name": "Slovenia",
+  "slices": [
+   {
+    "hex": "#005ce6",
+    "percent": 34.4
+   },
+   {
+    "hex": "#ff0000",
+    "percent": 33.1
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 32.5
+   }
+  ]
+ },
+ {
+  "code": "sl",
+  "name": "Sierra Leone",
+  "slices": [
+   {
+    "hex": "#0072c6",
+    "percent": 33.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 33.4
+   },
+   {
+    "hex": "#1eb53a",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "sm",
+  "name": "San Marino",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 50.5
+   },
+   {
+    "hex": "#0082d1",
+    "percent": 48.2
+   },
+   {
+    "hex": "#00ab39",
+    "percent": 1.3
+   }
+  ]
+ },
+ {
+  "code": "sn",
+  "name": "Singapore",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 53.0
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 47.0
+   }
+  ]
+ },
+ {
+  "code": "so",
+  "name": "Somalia",
+  "slices": [
+   {
+    "hex": "#4189dd",
+    "percent": 97.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 2.6
+   }
+  ]
+ },
+ {
+  "code": "sp",
+  "name": "Spain",
+  "slices": [
+   {
+    "hex": "#db000d",
+    "percent": 52.1
+   },
+   {
+    "hex": "#fbea0e",
+    "percent": 46.2
+   },
+   {
+    "hex": "#ad1519",
+    "percent": 1.6
+   }
+  ]
+ },
+ {
+  "code": "st",
+  "name": "Saint Lucia",
+  "slices": [
+   {
+    "hex": "#63ceff",
+    "percent": 86.9
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 6.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 3.2
+   },
+   {
+    "hex": "#000000",
+    "percent": 3.1
+   }
+  ]
+ },
+ {
+  "code": "su",
+  "name": "Sudan",
+  "slices": [
+   {
+    "hex": "#000000",
+    "percent": 30.1
+   },
+   {
+    "hex": "#d21034",
+    "percent": 29.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 23.4
+   },
+   {
+    "hex": "#007229",
+    "percent": 16.7
+   }
+  ]
+ },
+ {
+  "code": "sw",
+  "name": "Sweden",
+  "slices": [
+   {
+    "hex": "#005b99",
+    "percent": 70.2
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 29.8
+   }
+  ]
+ },
+ {
+  "code": "sx",
+  "name": "South Georgia and the South Sandwich Islands",
+  "slices": [
+   {
+    "hex": "#000066",
+    "percent": 79.9
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 10.2
+   },
+   {
+    "hex": "#cc0000",
+    "percent": 9.9
+   }
+  ]
+ },
+ {
+  "code": "sy",
+  "name": "Syria",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 33.8
+   },
+   {
+    "hex": "#000000",
+    "percent": 32.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 31.5
+   },
+   {
+    "hex": "#009e60",
+    "percent": 1.9
+   }
+  ]
+ },
+ {
+  "code": "sz",
+  "name": "Switzerland",
+  "slices": [
+   {
+    "hex": "#d81e05",
+    "percent": 77.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 22.8
+   }
+  ]
+ },
+ {
+  "code": "td",
+  "name": "Trinidad and Tobago",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 70.5
+   },
+   {
+    "hex": "#000000",
+    "percent": 19.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 10.0
+   }
+  ]
+ },
+ {
+  "code": "th",
+  "name": "Thailand",
+  "slices": [
+   {
+    "hex": "#002649",
+    "percent": 34.3
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 33.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 32.4
+   }
+  ]
+ },
+ {
+  "code": "ti",
+  "name": "Tajikistan",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 41.9
+   },
+   {
+    "hex": "#cc0000",
+    "percent": 28.8
+   },
+   {
+    "hex": "#006600",
+    "percent": 27.8
+   },
+   {
+    "hex": "#ffcc00",
+    "percent": 1.4
+   }
+  ]
+ },
+ {
+  "code": "tk",
+  "name": "Turks and Caicos Islands",
+  "slices": [
+   {
+    "hex": "#000066",
+    "percent": 78.1
+   },
+   {
+    "hex": "#cc0000",
+    "percent": 9.5
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 9.0
+   },
+   {
+    "hex": "#fdc301",
+    "percent": 3.5
+   }
+  ]
+ },
+ {
+  "code": "tn",
+  "name": "Tonga",
+  "slices": [
+   {
+    "hex": "#c10000",
+    "percent": 84.0
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 16.0
+   }
+  ]
+ },
+ {
+  "code": "to",
+  "name": "Togo",
+  "slices": [
+   {
+    "hex": "#006a4e",
+    "percent": 45.0
+   },
+   {
+    "hex": "#ffce00",
+    "percent": 32.7
+   },
+   {
+    "hex": "#d21034",
+    "percent": 19.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 2.6
+   }
+  ]
+ },
+ {
+  "code": "tp",
+  "name": "Sao Tome and Principe",
+  "slices": [
+   {
+    "hex": "#12ad2b",
+    "percent": 53.5
+   },
+   {
+    "hex": "#ffce00",
+    "percent": 32.0
+   },
+   {
+    "hex": "#d21034",
+    "percent": 12.7
+   },
+   {
+    "hex": "#000000",
+    "percent": 1.8
+   }
+  ]
+ },
+ {
+  "code": "ts",
+  "name": "Tunisia",
+  "slices": [
+   {
+    "hex": "#e70013",
+    "percent": 90.9
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 9.1
+   }
+  ]
+ },
+ {
+  "code": "tt",
+  "name": "East Timor",
+  "slices": [
+   {
+    "hex": "#dc241f",
+    "percent": 75.8
+   },
+   {
+    "hex": "#000000",
+    "percent": 14.2
+   },
+   {
+    "hex": "#ffc726",
+    "percent": 8.4
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 1.6
+   }
+  ]
+ },
+ {
+  "code": "tu",
+  "name": "Turkey",
+  "slices": [
+   {
+    "hex": "#e30a17",
+    "percent": 94.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 5.8
+   }
+  ]
+ },
+ {
+  "code": "tv",
+  "name": "Tuvalu",
+  "slices": [
+   {
+    "hex": "#5b97b1",
+    "percent": 72.1
+   },
+   {
+    "hex": "#d21034",
+    "percent": 8.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 8.4
+   },
+   {
+    "hex": "#00267f",
+    "percent": 6.6
+   },
+   {
+    "hex": "#ffce00",
+    "percent": 4.2
+   }
+  ]
+ },
+ {
+  "code": "tw",
+  "name": "Taiwan",
+  "slices": [
+   {
+    "hex": "#ff0000",
+    "percent": 76.0
+   },
+   {
+    "hex": "#000099",
+    "percent": 20.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 3.2
+   }
+  ]
+ },
+ {
+  "code": "tx",
+  "name": "Turkmenistan",
+  "slices": [
+   {
+    "hex": "#006a4e",
+    "percent": 87.0
+   },
+   {
+    "hex": "#b31b34",
+    "percent": 11.0
+   },
+   {
+    "hex": "#ff9a00",
+    "percent": 2.0
+   }
+  ]
+ },
+ {
+  "code": "tz",
+  "name": "Tanzania",
+  "slices": [
+   {
+    "hex": "#000000",
+    "percent": 30.0
+   },
+   {
+    "hex": "#00a3dd",
+    "percent": 29.8
+   },
+   {
+    "hex": "#1eb53a",
+    "percent": 28.6
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 11.6
+   }
+  ]
+ },
+ {
+  "code": "ug",
+  "name": "Uganda",
+  "slices": [
+   {
+    "hex": "#ffe700",
+    "percent": 34.1
+   },
+   {
+    "hex": "#de3908",
+    "percent": 31.1
+   },
+   {
+    "hex": "#000000",
+    "percent": 30.9
+   },
+   {
+    "hex": "#fffdff",
+    "percent": 3.8
+   }
+  ]
+ },
+ {
+  "code": "uk",
+  "name": "United Kingdom",
+  "slices": [
+   {
+    "hex": "#cf142b",
+    "percent": 37.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 34.7
+   },
+   {
+    "hex": "#00247d",
+    "percent": 27.5
+   }
+  ]
+ },
+ {
+  "code": "up",
+  "name": "Ukraine",
+  "slices": [
+   {
+    "hex": "#3a75c4",
+    "percent": 50.0
+   },
+   {
+    "hex": "#f9dd16",
+    "percent": 50.0
+   }
+  ]
+ },
+ {
+  "code": "us",
+  "name": "United States",
+  "slices": [
+   {
+    "hex": "#bf0a30",
+    "percent": 42.8
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 39.3
+   },
+   {
+    "hex": "#002868",
+    "percent": 17.8
+   }
+  ]
+ },
+ {
+  "code": "uv",
+  "name": "Burkina Faso",
+  "slices": [
+   {
+    "hex": "#009e49",
+    "percent": 49.2
+   },
+   {
+    "hex": "#ef2b2d",
+    "percent": 49.1
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 1.8
+   }
+  ]
+ },
+ {
+  "code": "uy",
+  "name": "Uruguay",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 61.0
+   },
+   {
+    "hex": "#0038a8",
+    "percent": 36.5
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 2.5
+   }
+  ]
+ },
+ {
+  "code": "uz",
+  "name": "Uzbekistan",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 33.4
+   },
+   {
+    "hex": "#1eb53a",
+    "percent": 31.3
+   },
+   {
+    "hex": "#0099b5",
+    "percent": 31.0
+   },
+   {
+    "hex": "#ce1126",
+    "percent": 4.3
+   }
+  ]
+ },
+ {
+  "code": "vc",
+  "name": "Saint Vincent and the Grenadines",
+  "slices": [
+   {
+    "hex": "#fcd116",
+    "percent": 44.5
+   },
+   {
+    "hex": "#009e60",
+    "percent": 29.6
+   },
+   {
+    "hex": "#0072c6",
+    "percent": 25.9
+   }
+  ]
+ },
+ {
+  "code": "ve",
+  "name": "Venezuela",
+  "slices": [
+   {
+    "hex": "#cf142b",
+    "percent": 34.1
+   },
+   {
+    "hex": "#f7d117",
+    "percent": 33.7
+   },
+   {
+    "hex": "#0033ab",
+    "percent": 30.9
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 1.3
+   }
+  ]
+ },
+ {
+  "code": "vi",
+  "name": "British Virgin Islands",
+  "slices": [
+   {
+    "hex": "#000066",
+    "percent": 73.1
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 10.3
+   },
+   {
+    "hex": "#cc0000",
+    "percent": 9.8
+   },
+   {
+    "hex": "#006129",
+    "percent": 5.2
+   },
+   {
+    "hex": "#f7c600",
+    "percent": 1.6
+   }
+  ]
+ },
+ {
+  "code": "vm",
+  "name": "Vietnam",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 92.4
+   },
+   {
+    "hex": "#fcd116",
+    "percent": 7.6
+   }
+  ]
+ },
+ {
+  "code": "vt",
+  "name": "Holy See (Vatican City)",
+  "slices": [
+   {
+    "hex": "#ffe000",
+    "percent": 52.9
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 47.1
+   }
+  ]
+ },
+ {
+  "code": "wa",
+  "name": "Namibia",
+  "slices": [
+   {
+    "hex": "#009543",
+    "percent": 32.8
+   },
+   {
+    "hex": "#003580",
+    "percent": 29.3
+   },
+   {
+    "hex": "#d21034",
+    "percent": 27.2
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 7.9
+   },
+   {
+    "hex": "#ffce00",
+    "percent": 2.7
+   }
+  ]
+ },
+ {
+  "code": "wf",
+  "name": "Wallis and Futuna",
+  "slices": [
+   {
+    "hex": "#ce1126",
+    "percent": 85.6
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 9.8
+   },
+   {
+    "hex": "#002654",
+    "percent": 4.6
+   }
+  ]
+ },
+ {
+  "code": "ws",
+  "name": "Samoa",
+  "slices": [
+   {
+    "hex": "#d21034",
+    "percent": 76.4
+   },
+   {
+    "hex": "#003580",
+    "percent": 23.6
+   }
+  ]
+ },
+ {
+  "code": "wz",
+  "name": "Swaziland",
+  "slices": [
+   {
+    "hex": "#3e5eb9",
+    "percent": 38.5
+   },
+   {
+    "hex": "#b10c0c",
+    "percent": 34.1
+   },
+   {
+    "hex": "#ffd900",
+    "percent": 15.2
+   },
+   {
+    "hex": "#000000",
+    "percent": 6.3
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 6.0
+   }
+  ]
+ },
+ {
+  "code": "ym",
+  "name": "Yemen",
+  "slices": [
+   {
+    "hex": "#ffffff",
+    "percent": 33.8
+   },
+   {
+    "hex": "#ef2b2d",
+    "percent": 33.4
+   },
+   {
+    "hex": "#000000",
+    "percent": 32.8
+   }
+  ]
+ },
+ {
+  "code": "za",
+  "name": "Zambia",
+  "slices": [
+   {
+    "hex": "#198a00",
+    "percent": 76.0
+   },
+   {
+    "hex": "#ef7d00",
+    "percent": 9.2
+   },
+   {
+    "hex": "#de2010",
+    "percent": 7.5
+   },
+   {
+    "hex": "#000000",
+    "percent": 7.3
+   }
+  ]
+ },
+ {
+  "code": "zi",
+  "name": "Zimbabwe",
+  "slices": [
+   {
+    "hex": "#319208",
+    "percent": 27.3
+   },
+   {
+    "hex": "#ffd200",
+    "percent": 27.1
+   },
+   {
+    "hex": "#de2010",
+    "percent": 22.7
+   },
+   {
+    "hex": "#ffffff",
+    "percent": 12.3
+   },
+   {
+    "hex": "#000000",
+    "percent": 10.7
+   }
+  ]
+ }
+]

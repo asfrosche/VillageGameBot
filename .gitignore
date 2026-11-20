@@ -9,6 +9,7 @@ venv/
 config/analytics_secrets.py
 config/cookies.txt
 .env
+geo_scores.sqlite3
 
 # Runtime databases and generated data
 runtime/
