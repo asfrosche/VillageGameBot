@@ -27,6 +27,14 @@ HOUSES = [
 
 
 class TestHouseMatch:
+    def test_number_uses_guild_house_prefix(self):
+        rift = [house("🦋|rift-1"), house("🦋|rift-11"), house("🏡│house-1")]
+        with patch("cogs.data_utils.load_guild_data", return_value={"house_prefix": "🦋|rift-"}):
+            assert house_match(rift, "1")[0] is rift[0]
+            assert house_match(rift, "11")[0] is rift[1]
+        with patch("cogs.data_utils.load_guild_data", return_value=None):
+            assert house_match(rift, "1")[0] is rift[2]  # no stored prefix: default house-
+
     def test_number_matches_house_dash_number(self):
         ch, err = house_match(HOUSES, "23")
         assert err is None and ch.name == "🏡│house-23"

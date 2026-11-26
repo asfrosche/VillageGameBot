@@ -6,6 +6,7 @@ Players can type a house number (`23`) or a name (`tower`). House channels are n
 from __future__ import annotations
 
 import difflib
+import re
 
 NO_MATCH = "No house matches"
 
@@ -15,19 +16,30 @@ def _short(name: str) -> str:
     return name.split("│")[-1].strip().lower()
 
 
+def _house_prefix(channels) -> str:
+    """The guild's stored house prefix (set by `.houseprefix`), or the default `house-`."""
+    channels = list(channels)
+    if not channels:
+        return "house-"
+    from cogs.data_utils import load_guild_data  # imported here to keep utils free of a cogs import at load time
+    return (load_guild_data(channels[0].guild.id) or {}).get("house_prefix") or "house-"
+
+
 def house_match(channels, query: str):
     """Return (channel, error). Exactly one of them is set.
 
-    A number matches `house-<n>`. A name matches a house whose short name equals it, or else
-    contains it when that is unambiguous. Several matches return an error listing them.
+    A number matches a house named `<guild house prefix><n>`. A name matches a house whose short name
+    equals it, or else contains it when that is unambiguous. Several matches return an error listing them.
     """
     q = (query or "").strip().lstrip("#").lower()
     if not q:
         return None, "Give a house number or name, e.g. `.knock 23` or `.knock tower`."
 
     if q.isdigit():
-        wanted = {q, f"house-{q}"}
-        exact = [ch for ch in channels if _short(ch.name) in wanted]
+        prefix = _house_prefix(channels)
+        # (?<!\d) keeps "1" from matching "...11" when the prefix is empty.
+        num_pat = re.compile(re.escape((prefix or "").lower()) + r"(?<!\d)" + q + r"$")
+        exact = [ch for ch in channels if _short(ch.name) == q or num_pat.search(ch.name.lower())]
     else:
         exact = [ch for ch in channels if _short(ch.name) == q]
     if len(exact) == 1:
