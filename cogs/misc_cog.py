@@ -515,6 +515,7 @@ class OSQuestions(commands.Cog):
             log_embed=log_message,
             user_embed_obj=embed_log.copy(),
             log_embed_obj=embed_log.copy(),
+            asker=ctx.author,
         )
         user_view = CancelOnlyView(
             user_embed=user_message,

@@ -93,17 +93,31 @@ class ActionButtons(ui.View):
 
 
 class AskosActionButtons(ActionButtons):
+    def __init__(self, *args, asker=None, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.asker = asker
+
+    async def _ping_asker(self, answer: str):
+        if self.asker is None:
+            return
+        await self.user_embed.channel.send(
+            f"{self.asker.mention} your question to the Overseers was answered: **{answer}**",
+            allowed_mentions=discord.AllowedMentions(users=[self.asker]),
+        )
+
     @ui.button(label="Yes", style=discord.ButtonStyle.success, emoji="✅")
     async def yes_button(self, interaction: discord.Interaction, button: ui.Button):
         if not await self._check_permission(interaction):
             return
         await self.update_embed(interaction, "✅ Yes", 0x00FF00, track=True)
+        await self._ping_asker("Yes")
 
     @ui.button(label="No", style=discord.ButtonStyle.danger, emoji="❌")
     async def no_button(self, interaction: discord.Interaction, button: ui.Button):
         if not await self._check_permission(interaction):
             return
         await self.update_embed(interaction, "❌ No", 0xFF0000)
+        await self._ping_asker("No")
 
 
 class CancelOnlyView(ui.View):
