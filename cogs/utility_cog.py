@@ -874,13 +874,53 @@ class Utility(commands.Cog):
                 await ctx.send(f"Log generated and sent to {send_channel.mention}.")
             return
 
+        if len(args) >= 2 and args[0].isdigit() and args[1].isdigit():
+            # Two message IDs (both included). Optional source channel; the file goes to the author's role chat.
+            source_channel = ctx.channel
+            if len(args) == 3:
+                source_channel = self._extract_channel_from_arg(ctx, args[2])
+                if source_channel is None:
+                    return await ctx.send("Invalid source channel mention.")
+            try:
+                first = await source_channel.fetch_message(int(args[0]))
+                second = await source_channel.fetch_message(int(args[1]))
+            except discord.HTTPException:
+                return await ctx.send("One or both message IDs were not found in that channel.")
+            if not source_channel.permissions_for(ctx.author).read_messages:
+                return await ctx.send("You do not have permission to read messages in that channel.")
+
+            start_message, end_message = sorted([first, second], key=lambda m: m.created_at)
+            messages_to_log = [start_message]
+            try:
+                async for message in source_channel.history(after=start_message, before=end_message, oldest_first=True, limit=None):
+                    messages_to_log.append(message)
+            except (discord.Forbidden, discord.HTTPException):
+                return await ctx.send("Could not read the message history in that channel.")
+            if end_message != start_message:
+                messages_to_log.append(end_message)
+
+            rc_category = discord.utils.get(ctx.guild.categories, name=(load_guild_data(ctx.guild.id) or {}).get("rc_category_name"))
+            send_channel = next(
+                (c for c in (rc_category.channels if rc_category else [])
+                 if isinstance(c, discord.TextChannel) and c.permissions_for(ctx.author).read_messages),
+                None,
+            )
+            if send_channel is None:
+                await ctx.send("No role chat found for you, so the log is posted here.")
+                send_channel = ctx.channel
+            await self._write_and_send_log(send_channel, source_channel, messages_to_log)
+            if send_channel != ctx.channel:
+                await ctx.send("Log generated and sent to your role chat.")
+            return
+
         if not args:
             return await ctx.send(
                 "Usage:\n"
                 "`.log 25`\n"
                 "`.log 25 #source-channel`\n"
                 "`.log 25 #source-channel #send-channel`\n"
-                "`.log #source-channel 25`"
+                "`.log #source-channel 25`\n"
+                "`.log <start_message_id> <end_message_id> [#source-channel]`"
             )
 
         if args[0].isdigit():

@@ -535,3 +535,35 @@ class TestResolveMember:
         """Unresolvable tokens return None instead of raising."""
         guild = self._guild()
         assert utility_cog.Utility._resolve_member(guild, 'nobody') is None
+
+
+class TestLogMessageIdRange:
+    """`.log <start_id> <end_id>` logs both endpoints and everything between, oldest first."""
+
+    @pytest.mark.asyncio
+    async def test_range_logs_endpoints_and_middle_in_order(self):
+        base = datetime(2026, 1, 1, tzinfo=timezone.utc)
+        start = MagicMock(id=10, created_at=base)
+        middle = MagicMock(id=11, created_at=base + timedelta(minutes=1))
+        end = MagicMock(id=12, created_at=base + timedelta(minutes=2))
+        by_id = {10: start, 12: end}
+
+        async def history_between(*args, **kwargs):
+            yield middle
+
+        ctx = MagicMock()
+        ctx.message.reference = None
+        ctx.channel.fetch_message = AsyncMock(side_effect=lambda mid: by_id[mid])
+        ctx.channel.history = MagicMock(side_effect=history_between)
+        ctx.send = AsyncMock()
+        ctx.guild.categories = []  # no role chat: falls back to the current channel
+
+        cog = utility_cog.Utility(MagicMock())
+        cog._write_and_send_log = AsyncMock()
+        # Passed end first: the command must still order them by time.
+        await utility_cog.Utility.log.callback(cog, ctx, "12", "10")
+
+        cog._write_and_send_log.assert_awaited_once()
+        assert cog._write_and_send_log.await_args.args[0] is ctx.channel
+        logged = cog._write_and_send_log.await_args.args[2]
+        assert logged == [start, middle, end]

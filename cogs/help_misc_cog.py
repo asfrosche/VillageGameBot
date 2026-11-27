@@ -359,6 +359,7 @@ COMMAND_INDEX = [
     (".setupguide", "Two-page guide to setting up a game, with example commands", "Setup", ["guide", "tutorial", "steps", "how", "setup"]),
     (".roleset <key> @role", "Assign a role for the bot", "Setup", ["config", "permission"]),
     (".channelset <key> #ch", "Assign a channel (mention, ID or name)", "Setup", ["config", "channel"]),
+    (".channelunset <key>", "Clear a channel key set with .channelset", "Setup", ["config", "channel"]),
     (".addch <text>", "Append text to the current channel name (admin)", "Setup", ["channel", "rename", "append", "add", "admin"]),
     (".addch rename <name> [#channel]", "Fully rename a channel, optionally a different one (admin)", "Setup", ["channel", "rename", "add", "admin"]),
     (".channelstats", "List all categories with channel counts (admin)", "Setup", ["category", "channels", "list", "admin"]),
@@ -508,7 +509,7 @@ COMMAND_INDEX = [
     (".pins", "Reorder or delete pinned messages (Manage Messages)", "Utility", ["pin", "pins", "reorder", "manage"]),
     (".unpinall [#channel]", "Remove every pin from a channel after confirming", "Utility", ["pin", "unpin", "unpinall", "clear"]),
     (".fbroom", "Force-delete messages including pinned (logs kept)", "Utility", ["fbroom", "force", "broom", "delete", "pinned"]),
-    (".log", "Export messages to file: .log <count> [#source] [#destination]", "Utility", ["log", "message", "export"]),
+    (".log", "Export messages to file: .log <count> [#source] [#destination] or .log <start_id> <end_id> [#source]", "Utility", ["log", "message", "export"]),
     (".housecheck [hours]", "List quiet houses (default 24h)", "Utility", ["house", "quiet", "check", "inactive"]),
     (".whisper #RC <msg>", "Send anonymous whisper", "Utility", ["whisper", "anonymous", "message"]),
     (".switch", "Toggle Player/Sponsor role", "Utility", ["switch", "role", "toggle", "sponsor"]),
@@ -2962,6 +2963,7 @@ class Other(commands.Cog):
             "**`.setup <houses> <rcs>`** ─ Setup roles, channels & categories\n"
             "**`.roleset <key> @role`** ─ Assign a role for the bot\n"
             "**`.channelset <key> #ch`** ─ Assign a channel (mention, ID or name)\n"
+            "**`.channelunset <key>`** ─ Clear a channel key\n"
             "**`.addch <text>`** ─ Append text to the current channel name (admin)\n"
             "**`.addch rename <name> [#ch]`** ─ Fully rename a channel (admin)\n"
             "**`.rename <name> [#ch]`** ─ Rename a channel (admin)\n"
@@ -3258,6 +3260,7 @@ class Other(commands.Cog):
         ), inline=False)
         embedu.add_field(name="Utility (cont.)", value=(
             "**`.log <count> [#source] [#dest]`** ─ Export messages to a text file\n"
+            "**`.log <start_id> <end_id> [#source]`** ─ Send messages between two IDs to your role chat\n"
             "**`.housecheck [hours]`** ─ List quiet houses (default 24h)\n"
             "━━━━━━━━━━━━━━━━\n"
             "**`.whisper #RC <msg>`** ─ Send anonymous whisper\n"
