@@ -7,7 +7,7 @@ from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 from discord.ext import commands
 from discord.ui import Button, View, Select
-from cogs.data_utils import load_guild_data, save_guild_data, base_variables, set_lynch_channel, lynch_end_enabled
+from cogs.data_utils import load_guild_data, save_guild_data, base_variables, set_lynch_channel, lynch_end_enabled, LYNCH_CHANNEL_ID_KEYS
 from cogs.help_misc_cog import COMMON_TIMEZONES
 
 def _utc_offset_str(tz_name: str) -> str:
@@ -519,6 +519,48 @@ class Setup(commands.Cog):
                 await ctx.send("Guild data not loaded.")
         else:
             await ctx.send("You don't have enough permissions to use this command")
+
+    # Same keys as .channelset, mapped to the guild_data fields it writes.
+    _CHANNEL_KEY_FIELDS = {
+        'daydiscussion': ('daydiscussion_channel_name',),
+        'megaphone': ('megaphone_channel_name',),
+        'lynchsession1': ('lynch_channel_name1',),
+        'lynchsession2': ('lynch_channel_name2',),
+        'lynchsession3': ('lynch_channel_name3',),
+        'lynchsession4': ('lynch_channel_name4',),
+        'lynchsession5': ('lynch_channel_name5',),
+        'lynchsession6': ('lynch_channel_name6',),
+        'leaderelection': ('leader_channel_name',),
+        'leaderelection2': ('leader_channel_name2',),
+        'votecount': ('vote_count_name',),
+        'logchannel': ('log_channel_name',),
+        'actionslogchannel': ('actions_log_channel_name',),
+        'announcements': ('announcements_channel_name',),
+        'map': ('map_channel_name',),
+        'whisperlogs': ('whisper_logs_channel_name',),
+        'editdellogs': ('edit_del_logs',),
+        'joinleavelogs': ('join_and_leave_logs',),
+        'narrationlog': ('narration_log_channel_name',),
+    }
+
+    @commands.command()
+    async def channelunset(self, ctx, channel: str = None):
+        """Clear a channel key set with .channelset (e.g. `.channelunset editdellogs`)."""
+        if not ctx.author.guild_permissions.administrator:
+            return await ctx.send("You don't have enough permissions to use this command")
+        guild_data = load_guild_data(ctx.guild.id)
+        if not guild_data:
+            return await ctx.send("Guild data not loaded.")
+        key = channel.lower() if channel else ''
+        fields = self._CHANNEL_KEY_FIELDS.get(key)
+        if fields is None:
+            return await ctx.send("Usage: `.channelunset <key>`. Keys: " + ", ".join(self._CHANNEL_KEY_FIELDS))
+        for field in fields:
+            guild_data[field] = None
+            if field in LYNCH_CHANNEL_ID_KEYS:
+                guild_data[LYNCH_CHANNEL_ID_KEYS[field]] = None
+        save_guild_data(ctx.guild.id, guild_data)
+        await ctx.send(f"{key.capitalize()} channel unset.")
 
     # Add text to the current channel name, or rename the channel
     @commands.group(invoke_without_command=True)
