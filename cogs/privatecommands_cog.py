@@ -6,6 +6,7 @@ from datetime import datetime, timezone, timedelta
 from discord.ext import commands
 from zoneinfo import ZoneInfo
 from cogs.data_utils import load_guild_data
+from cogs.library_cog import LIBRARIAN_IDS
 from utils.discord_safe import MESSAGE_CONTENT_LIMIT, split_text
 
 class Privatecommands(commands.Cog):
@@ -206,7 +207,7 @@ class Privatecommands(commands.Cog):
 
     @commands.command()
     async def invites(self, ctx):
-        if ctx.author.id != OWNER_ID_BIDET:
+        if ctx.author.id != OWNER_ID_BIDET and ctx.author.id not in LIBRARIAN_IDS:
             return
         hearthside = self.bot.get_guild(1074546612887638086)
         village = self.bot.get_guild(1072964790546350102)
