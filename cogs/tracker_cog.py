@@ -5,13 +5,33 @@ from datetime import datetime, timezone
 from cogs.data_utils import load_guild_data, save_guild_data
 
 
-ROLE_INFO = [
-    {"name": "Alive", "emoji": "🟢"},
-    {"name": "Sponsor", "emoji": "💰"},
-    {"name": "Dead", "emoji": "💀"},
-    {"name": "Overseer", "emoji": "👑"},
-    {"name": "Spectator", "emoji": "👁️"},
+# Role categories in display/priority order. The actual role name comes from
+# each server's guild data, because servers may rename these roles (e.g. an
+# Italian server using "Piloti" instead of "Alive").
+ROLE_SPECS = [
+    {"key": "alive_role_name", "default": "Alive", "emoji": "🟢"},
+    {"key": "sponsor_role_name", "default": "Sponsor", "emoji": "💰"},
+    {"key": "dead_role_name", "default": "Dead", "emoji": "💀"},
+    {"key": "overseer_role_name", "default": "Overseer", "emoji": "👑"},
+    {"key": "spectator_role_name", "default": "Spectator", "emoji": "👁️"},
 ]
+
+
+def _role_info(guild_data) -> list:
+    """Build role categories using the role names configured for this server.
+
+    Falls back to the historical defaults when a guild has no custom name, so
+    servers with renamed roles (Piloti, Mafia Host, ...) are grouped correctly
+    instead of silently matching nobody.
+    """
+    guild_data = guild_data or {}
+    return [
+        {
+            "name": guild_data.get(spec["key"]) or spec["default"],
+            "emoji": spec["emoji"],
+        }
+        for spec in ROLE_SPECS
+    ]
 
 
 def _total_messages(counts) -> int:
@@ -111,116 +131,21 @@ class MessageTracker(commands.Cog):
         ]
         return channel.category.name in rc_categories
 
-    @commands.command()
-    async def statss(self, ctx):
-        """Show message counts for the day discussion channel (when tracking is enabled) grouped by role priority."""
-        data = load_guild_data(ctx.guild.id) or {}
-        counts = data.get("tracked_message_counts") or {}
-        if not counts:
-            await ctx.send("No stats available for this server. Enable tracking with `.setmessagetracking true` (day discussion channel must be set in setup).")
-            return
+    async def _grouped_stats_lines(self, guild, counts, guild_data=None):
+        """Group message counts by role priority and format them for an embed.
 
-        # 1. Define the role priority order with corresponding emojis
-        # Check roles in this exact order: first matching role determines the user's section.
-        role_info = [
-            {"name": "Alive", "emoji": "🟢"},
-            {"name": "Sponsor", "emoji": "💰"},
-            {"name": "Dead", "emoji": "💀"},
-            {"name": "Overseer", "emoji": "👑"},
-            {"name": "Spectator", "emoji": "👁️"}
-        ]
+        Role names come from *guild_data* so servers that renamed their roles
+        (e.g. Piloti/Ingegneri, or Mafia Host) are grouped correctly.
+        """
+        role_info = _role_info(guild_data)
         role_priority = [info["name"] for info in role_info]
-        
-        # 2. Grouping behavior: Initialize dictionary to map each category to lists of members and their counts
-        grouped_stats = {role: [] for role in role_priority}
-        
-        # 3. Process each tracked user
-        for user_id_str, count in counts.items():
-            try:
-                user_id = int(user_id_str)
-            except ValueError:
-                continue
-            
-            # Fetch Discord Member object (try cache first, fallback to API)
-            member = ctx.guild.get_member(user_id)
-            if not member:
-                try:
-                    member = await ctx.guild.fetch_member(user_id)
-                except (discord.NotFound, discord.HTTPException):
-                    # Ignore users that no longer exist or cannot be fetched
-                    continue
-
-            # Inspect roles and assign to the first matching category using priority order
-            assigned_role = None
-            member_role_names = {role.name for role in member.roles}
-            for role_name in role_priority:
-                if role_name in member_role_names:
-                    assigned_role = role_name
-                    break  # Stop checking after first match to ensure each user appears ONLY ONCE
-            
-            # If the user has none of the tracked roles, ignore them
-            if assigned_role:
-                grouped_stats[assigned_role].append((member.display_name, int(count)))
-
-        # 4. Sorting inside each category and formatting output sections
-        list_str = []
-        for info in role_info:
-            role_name = info["name"]
-            emoji = info["emoji"]
-            users_list = grouped_stats[role_name]
-            if not users_list:
-                continue
-            
-            # Sort users inside each category by: highest message count first
-            users_list.sort(key=lambda x: x[1], reverse=True)
-            
-            # Calculate section totals (subtle clean stats)
-            total_members = len(users_list)
-            total_msgs = sum(count for _, count in users_list)
-            
-            member_suffix = "member" if total_members == 1 else "members"
-            msg_suffix = "msg" if total_msgs == 1 else "msgs"
-            
-            # Add category section header using Discord native small header markdown (###) for size and weight distinction
-            list_str.append(f"### {emoji} {role_name} ({total_members} {member_suffix} • {total_msgs} {msg_suffix})")
-            
-            # Add each user under that section formatted cleanly: Name — Count
-            for name, count in users_list:
-                list_str.append(f"{name} — {count}")
-                
-            # Add empty line as readable spacing between sections
-            list_str.append("")
-
-        # Remove the trailing empty line if it exists
-        if list_str and list_str[-1] == "":
-            list_str.pop()
-
-        if not list_str:
-            await ctx.send("No tracked users currently have any of the required roles.")
-            return
-
-        embed = discord.Embed(title="📊 Message Stats", color=0xff3fb9, timestamp=datetime.now())
-        embed.set_footer(text="Village Game")
-        
-        description_text = "\n".join(list_str)
-        if len(description_text) > 2000:
-            chunks = _split_message(description_text)
-            await ctx.send("Message Stats:\n" + chunks[0])
-            for chunk in chunks[1:]:
-                await ctx.send(chunk)
-        else:
-            embed.description = description_text
-            await ctx.send(embed=embed)
-
-    async def _grouped_stats_lines(self, guild, counts):
-        """Group message counts by role priority and format them for an embed."""
-        role_priority = [info["name"] for info in ROLE_INFO]
         grouped_stats = {role: [] for role in role_priority}
 
         for user_id_str, count in counts.items():
             try:
                 user_id = int(user_id_str)
-            except ValueError:
+                count = int(count)
+            except (TypeError, ValueError):
                 continue
             member = guild.get_member(user_id)
             if not member:
@@ -228,17 +153,15 @@ class MessageTracker(commands.Cog):
                     member = await guild.fetch_member(user_id)
                 except (discord.NotFound, discord.HTTPException):
                     continue
-            assigned_role = None
             member_role_names = {role.name for role in member.roles}
-            for role_name in role_priority:
-                if role_name in member_role_names:
-                    assigned_role = role_name
-                    break
+            assigned_role = next(
+                (name for name in role_priority if name in member_role_names), None
+            )
             if assigned_role:
-                grouped_stats[assigned_role].append((member.display_name, int(count)))
+                grouped_stats[assigned_role].append((member.display_name, count))
 
         list_str = []
-        for info in ROLE_INFO:
+        for info in role_info:
             role_name = info["name"]
             emoji = info["emoji"]
             users_list = grouped_stats[role_name]
@@ -258,9 +181,73 @@ class MessageTracker(commands.Cog):
             list_str.pop()
         return list_str
 
-    async def _send_stats(self, ctx, counts, title, footer):
+    @commands.command()
+    async def statss(self, ctx):
+        """Show message counts for the day discussion channel (when tracking is enabled) grouped by role priority."""
+        data = load_guild_data(ctx.guild.id) or {}
+        counts = data.get("tracked_message_counts") or {}
+        if not counts:
+            await ctx.send("No stats available for this server. Enable tracking with `.setmessagetracking true` (day discussion channel must be set in setup).")
+            return
+
+        list_str = await self._grouped_stats_lines(ctx.guild, counts, data)
+
+        if not list_str:
+            # No tracked user holds one of the configured roles. Never dead-end:
+            # fall back to the raw counts (the same data the end-of-day report
+            # uses) and say which roles were checked so setup can be fixed.
+            role_names = [info["name"] for info in _role_info(data)]
+            ordered = []
+            for user_id_str, count in counts.items():
+                try:
+                    ordered.append((int(user_id_str), int(count)))
+                except (TypeError, ValueError):
+                    continue
+            ordered.sort(key=lambda item: item[1], reverse=True)
+            lines = []
+            for user_id, count in ordered:
+                member = ctx.guild.get_member(user_id)
+                name = member.display_name if member else f"User {user_id}"
+                lines.append(f"{name} — {count}")
+            note = (
+                "Role grouping found no matches. Checked roles: "
+                + ", ".join(f"`{name}`" for name in role_names)
+            )
+            if lines:
+                lines.extend(("", note))
+            description_text = "\n".join(lines) or note
+            if len(description_text) > 2000:
+                chunks = _split_message(description_text)
+                await ctx.send("Message Stats:\n" + chunks[0])
+                for chunk in chunks[1:]:
+                    await ctx.send(chunk)
+                return
+            embed = discord.Embed(
+                title="📊 Message Stats",
+                description=description_text,
+                color=0xff3fb9,
+                timestamp=datetime.now(),
+            )
+            embed.set_footer(text="Village Game")
+            await ctx.send(embed=embed)
+            return
+
+        embed = discord.Embed(title="📊 Message Stats", color=0xff3fb9, timestamp=datetime.now())
+        embed.set_footer(text="Village Game")
+
+        description_text = "\n".join(list_str)
+        if len(description_text) > 2000:
+            chunks = _split_message(description_text)
+            await ctx.send("Message Stats:\n" + chunks[0])
+            for chunk in chunks[1:]:
+                await ctx.send(chunk)
+        else:
+            embed.description = description_text
+            await ctx.send(embed=embed)
+
+    async def _send_stats(self, ctx, counts, title, footer, guild_data=None):
         """Render one set of message counts, grouped by role, as an embed."""
-        list_str = await self._grouped_stats_lines(ctx.guild, counts)
+        list_str = await self._grouped_stats_lines(ctx.guild, counts, guild_data)
         total = _total_messages(counts)
         if list_str:
             list_str.append("")
@@ -327,6 +314,7 @@ class MessageTracker(commands.Cog):
                 ctx, current,
                 "📊 Server-Wide Message Stats",
                 f"Village Game — current lap • {_total_messages(current)} msgs",
+                data,
             )
             return
 
@@ -352,6 +340,7 @@ class MessageTracker(commands.Cog):
                 ctx, totals,
                 "📊 Server-Wide Message Stats — Total",
                 f"Village Game — {lap_count} {lap_word} + current • {_total_messages(totals)} msgs",
+                data,
             )
             return
 
