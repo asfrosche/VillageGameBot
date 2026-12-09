@@ -9,6 +9,27 @@ from cogs.moving_cog import _find_house
 from cogs.status_cog import check_visitblock_warning, check_channel_warning
 
 
+def _set_updated_field(embed: Embed, ts: int) -> None:
+    # Discord renders <t:...> in descriptions and field values, not footers.
+    for i in reversed(range(len(embed.fields))):
+        if embed.fields[i].name == "Updated":
+            embed.remove_field(i)
+    embed.add_field(name="Updated", value=f"<t:{ts}:R> • <t:{ts}:T>", inline=False)
+
+
+# Player visit requests (.move, .renmove, .knock, .renknock, .home) use a shorter button set.
+# .pcadd is admin-only and keeps the full set.
+PLAYER_VISIT_TYPES = ("move", "renmove", "knock", "renknock", "home")
+PLAYER_VISIT_LOG_BUTTONS = ("Confirm Visit", "Cancel")
+PLAYER_VISIT_RC_BUTTONS = ("Cancel",)
+
+
+def _keep_buttons(view: ui.View, labels) -> None:
+    for child in list(view.children):
+        if child.label not in labels:
+            view.remove_item(child)
+
+
 class ActionButtons(ui.View):
     def __init__(
         self,
@@ -26,8 +47,9 @@ class ActionButtons(ui.View):
 
     async def update_embed(self, interaction: discord.Interaction, status_text: str, color: int, track: bool = False):
         ts = int(datetime.now(timezone.utc).timestamp())
-        timestamp = f"<t:{ts}:R> • <t:{ts}:T>"
-        footer_text = f"{status_text} • {timestamp} by {interaction.user.display_name}"
+        footer_text = f"{status_text} • by {interaction.user.display_name}"
+        _set_updated_field(self.user_embed_obj, ts)
+        _set_updated_field(self.log_embed_obj, ts)
 
         self.user_embed_obj.set_footer(text=footer_text)
         self.user_embed_obj.color = discord.Color(color)
@@ -121,17 +143,20 @@ class AskosActionButtons(ActionButtons):
 
 
 class CancelOnlyView(ui.View):
-    def __init__(self, user_embed: discord.Message, log_embed: discord.Message, user_embed_obj: Embed, log_embed_obj: Embed, timeout=86400):
+    def __init__(self, user_embed: discord.Message, log_embed: discord.Message, user_embed_obj: Embed, log_embed_obj: Embed, timeout=86400, keep_buttons=None):
         super().__init__(timeout=timeout)
         self.user_embed = user_embed
         self.log_embed = log_embed
         self.user_embed_obj = user_embed_obj
         self.log_embed_obj = log_embed_obj
+        if keep_buttons is not None:
+            _keep_buttons(self, keep_buttons)
 
     async def update_embed(self, interaction: discord.Interaction, status_text: str, color: int, track: bool = False):
         ts = int(datetime.now(timezone.utc).timestamp())
-        timestamp = f"<t:{ts}:R> • <t:{ts}:T>"
-        footer_text = f"{status_text} • {timestamp} by {interaction.user.display_name}"
+        footer_text = f"{status_text} • by {interaction.user.display_name}"
+        _set_updated_field(self.user_embed_obj, ts)
+        _set_updated_field(self.log_embed_obj, ts)
 
         self.user_embed_obj.set_footer(text=footer_text)
         self.user_embed_obj.color = discord.Color(color)
@@ -225,7 +250,7 @@ class CancelOnlyView(ui.View):
         await self.update_embed(interaction, "❌ No", 0xFF0000)
 
 class VisitActionView(ActionButtons):
-    def __init__(self, *args, target_house=None, house_number=None, action_type=None, requester=None, approver_only=False, is_stealth=False, **kwargs):
+    def __init__(self, *args, target_house=None, house_number=None, action_type=None, requester=None, approver_only=False, is_stealth=False, keep_buttons=None, **kwargs):
         super().__init__(*args, **kwargs)
         self.target_house = target_house
         self.house_number = house_number
@@ -235,6 +260,8 @@ class VisitActionView(ActionButtons):
         self.is_stealth = is_stealth
         self.executed = False
         self._busy = False  # set while a visit is being carried out, so a second click cannot run it again
+        if keep_buttons is not None:
+            _keep_buttons(self, keep_buttons)
 
     async def _execute_visit(self, interaction: discord.Interaction):
         guild = interaction.guild
@@ -481,12 +508,14 @@ class ActionsLogging(commands.Cog):
             requester=ctx.author,
             approver_only=True,
             is_stealth=is_stealth,
+            keep_buttons=PLAYER_VISIT_LOG_BUTTONS,
         )
         user_view = CancelOnlyView(
             user_embed=user_message,
             log_embed=log_message,
             user_embed_obj=embed_user,
             log_embed_obj=embed_log,
+            keep_buttons=PLAYER_VISIT_RC_BUTTONS,
         )
         await log_message.edit(view=log_view)
         await user_message.edit(view=user_view)
@@ -644,12 +673,14 @@ class ActionsLogging(commands.Cog):
                 target_house=visit_info['house'],
                 house_number=visit_info['num'],
                 action_type=visit_info['type'],
+                keep_buttons=PLAYER_VISIT_LOG_BUTTONS if visit_info['type'] in PLAYER_VISIT_TYPES else None,
             )
             user_view = CancelOnlyView(
                 user_embed=user_message,
                 log_embed=log_message,
                 user_embed_obj=embed_user,
                 log_embed_obj=embed_log,
+                keep_buttons=PLAYER_VISIT_RC_BUTTONS if visit_info['type'] in PLAYER_VISIT_TYPES else None,
             )
         else:
             log_view = ActionButtons(

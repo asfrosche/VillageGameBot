@@ -2350,10 +2350,10 @@ class Utility(commands.Cog):
             )
             try:
                 dt = datetime.fromisoformat(entry.get("logged_at", "")).astimezone(timezone.utc)
-                footer_ts = f"<t:{int(dt.timestamp())}:f>"
+                # Discord doesn't render <t:...> in footers, so it goes in the description.
+                embed.description += f"\n**Logged:** <t:{int(dt.timestamp())}:f>"
             except Exception:
-                footer_ts = ""
-            embed.set_footer(text=footer_ts)
+                pass
             await ctx.send(embed=embed, ephemeral=True)
         else:
             if not kill_log:
